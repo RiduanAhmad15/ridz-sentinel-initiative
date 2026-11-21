@@ -1,0 +1,14 @@
+{
+ "updated": "2026-11-21T15:29:21Z",
+ "sample": false,
+ "sources": {
+  "kev": "ok",
+  "nvd": "ok",
+  "epss": "ok",
+  "news:CISA Advisories": "ok",
+  "news:The Hacker News": "ok",
+  "news:BleepingComputer": "ok",
+  "news:SANS ISC": "ok",
+  "news:Krebs on Security": "ok"
+ }
+}
