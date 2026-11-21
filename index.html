@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ridz' // THE SENTINEL INITIATIVE — Threat Modelling Lab</title>
+<meta name="description" content="Threat modelling tools: risk statement builder, STRIDE-LM, MITRE ATT&CK mapping and a live CVE and cyber news pulse.">
+<meta property="og:title" content="Ridz' // THE SENTINEL INITIATIVE">
+<meta property="og:description" content="Craft risk statements, model threats with STRIDE-LM and ATT&CK, and track live CVEs.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<main>
+  <section class="hero">
+    <div>
+      <div class="kicker">Cybersecurity Threat Modelling Lab</div>
+      <h1><span class="who">Ridz'</span> <span class="slash">//</span><br>THE SENTINEL INITIATIVE</h1>
+      <p class="lead">Turn messy security findings into clear, defensible risk statements. Model threats with STRIDE-LM, anchor them to MITRE ATT&amp;CK, and stay current with a live CVE and cyber news pulse.</p>
+      <div class="pac-trail" aria-hidden="true">
+        <span class="pacman"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="ghost">👻</span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="ghost">👾</span>
+      </div>
+      <div class="row" style="max-width:420px">
+        <a class="btn primary" href="builder.html">🧱 Build a risk statement</a>
+        <a class="btn" href="intel.html">Live threat intel →</a>
+      </div>
+    </div>
+    <div class="terminal" aria-label="Example risk statement">
+      <div><span class="p">sentinel@lab</span>:~$ <span class="y">craft</span> --risk</div>
+      <div class="c"># Asset → Threat → Vulnerability → Impact → Consequence</div>
+      <br>
+      <div>Due to <b style="color:var(--pac)">an unpatched VPN appliance</b> in the <b style="color:var(--pac)">corporate network</b>, there is a risk of an external threat actor gaining remote access, resulting in unauthorised access to sensitive data. This may lead to regulatory penalties and reputational damage.</div>
+      <br>
+      <div class="c"># STRIDE-LM: E · ATT&amp;CK: T1190 · Rating: <span style="color:var(--crit)">CRITICAL (4×5)</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="grid grid-4" id="stats">
+      <div class="panel stat"><div class="v" id="st-cve">—</div><div class="l">High/critical CVEs tracked</div></div>
+      <div class="panel stat"><div class="v" id="st-kev">—</div><div class="l">Known-exploited (KEV) in feed</div></div>
+      <div class="panel stat"><div class="v" id="st-news">—</div><div class="l">Headlines this cycle</div></div>
+      <div class="panel stat"><div class="v" id="st-risk">0</div><div class="l">Risks in your register</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>Toolkit</h2><span class="muted small">Pick a block. Snap them together.</span></div>
+    <div class="grid grid-3">
+      <a class="tile" href="builder.html"><span class="studs"><i></i><i></i><i></i></span>
+        <div class="ico">🧱</div><h3>Risk Statement Builder</h3>
+        <p>Guided Asset → Threat → Vulnerability → Impact → Consequence, with STRIDE-LM, ATT&amp;CK, CVE links and 5×5 scoring.</p></a>
+      <a class="tile" href="register.html"><span class="studs"><i></i><i></i><i></i></span>
+        <div class="ico">📋</div><h3>Risk Register</h3>
+        <p>Everything you've saved, with a heatmap, sorting and CSV/JSON export.</p></a>
+      <a class="tile" href="intel.html"><span class="studs"><i></i><i></i><i></i></span>
+        <div class="ico">👾</div><h3>Threat Intel</h3>
+        <p>Recent high-severity CVEs, CISA KEV additions, EPSS scores and cyber headlines — refreshed every 6 hours.</p></a>
+      <div class="tile disabled"><span class="studs"><i></i><i></i><i></i></span>
+        <div class="ico">🛡️</div><h3>STRIDE-LM Workbench <span class="tag-soon">SOON</span></h3>
+        <p>Model components, data flows and trust boundaries, then generate threats per element.</p></div>
+      <div class="tile disabled"><span class="studs"><i></i><i></i><i></i></span>
+        <div class="ico">🗺️</div><h3>ATT&amp;CK Explorer <span class="tag-soon">SOON</span></h3>
+        <p>Search tactics and techniques, see mitigations and detections, mapped to STRIDE-LM.</p></div>
+      <div class="tile disabled"><span class="studs"><i></i><i></i><i></i></span>
+        <div class="ico">📚</div><h3>Resources <span class="tag-soon">SOON</span></h3>
+        <p>Glossary, worked examples and templates for threat modelling.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>Threat Pulse</h2>
+      <span class="muted small mono" id="updated">Loading…</span>
+    </div>
+    <div id="sample-note"></div>
+    <div class="grid grid-3">
+      <div class="panel">
+        <h3>🔥 Latest critical CVEs</h3>
+        <ul class="feed" id="pulse-cve"><li class="empty">Loading…</li></ul>
+        <a class="small" href="intel.html#cve">All CVEs →</a>
+      </div>
+      <div class="panel">
+        <h3>🎯 New in CISA KEV</h3>
+        <ul class="feed" id="pulse-kev"><li class="empty">Loading…</li></ul>
+        <a class="small" href="intel.html#kev">Full KEV list →</a>
+      </div>
+      <div class="panel">
+        <h3>📰 Headlines</h3>
+        <ul class="feed" id="pulse-news"><li class="empty">Loading…</li></ul>
+        <a class="small" href="intel.html#news">All news →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>From the blog</h2><a class="small" id="li-link" href="#" target="_blank" rel="noopener">Follow on LinkedIn →</a></div>
+    <div class="grid grid-3" id="posts"></div>
+  </section>
+</main>
+
+<script src="assets/js/common.js"></script>
+<script>
+(async () => {
+  const S = Sentinel; S.mountChrome("home");
+  document.getElementById("li-link").href = S.config.linkedin;
+  document.getElementById("st-risk").textContent = S.getRisks().length;
+
+  const [meta, cves, kev, news, posts] = await Promise.all([
+    S.loadJSON("data/meta.json", {}), S.loadJSON("data/cves.json", { items: [] }),
+    S.loadJSON("data/kev.json", { items: [] }), S.loadJSON("data/news.json", { items: [] }),
+    S.loadJSON("data/posts.json", { items: [] }),
+  ]);
+
+  document.getElementById("updated").textContent = meta.updated ? `Updated ${S.ago(meta.updated)} · ${S.fmtDate(meta.updated)}` : "Not yet refreshed";
+  if (meta.sample) document.getElementById("sample-note").innerHTML =
+    `<div class="notice">Showing sample data (well-known past CVEs). Live data appears after the <span class="mono">Update threat feeds</span> GitHub Action runs for the first time.</div>`;
+
+  document.getElementById("st-cve").textContent = cves.items.length;
+  document.getElementById("st-kev").textContent = kev.items.length;
+  document.getElementById("st-news").textContent = news.items.length;
+
+  const crit = cves.items.filter(c => c.score >= 9).slice(0, 5);
+  document.getElementById("pulse-cve").innerHTML = crit.length ? crit.map(c => `
+    <li><span class="meta">${S.esc(c.id)} · ${S.fmtDate(c.published)}</span>
+      <a class="t" href="${S.esc(c.url)}" target="_blank" rel="noopener">${S.esc(c.vendor || "")} ${S.esc(c.product || "")}</a>
+      <span class="badge ${S.cvssClass(c.score)}">CVSS ${c.score}</span> ${c.kev ? '<span class="badge b-kev">KEV</span>' : ""}</li>`).join("")
+    : `<li class="empty">No critical CVEs in this cycle.</li>`;
+
+  document.getElementById("pulse-kev").innerHTML = kev.items.length ? kev.items.slice(0, 5).map(k => `
+    <li><span class="meta">${S.esc(k.cveID)} · added ${S.fmtDate(k.dateAdded)}</span>
+      <a class="t" href="https://nvd.nist.gov/vuln/detail/${S.esc(k.cveID)}" target="_blank" rel="noopener">${S.esc(k.vendorProject)} ${S.esc(k.product)}</a>
+      ${k.ransomware === "Known" ? '<span class="badge b-kev">Ransomware</span>' : ""}</li>`).join("")
+    : `<li class="empty">No KEV data yet.</li>`;
+
+  document.getElementById("pulse-news").innerHTML = news.items.length ? news.items.slice(0, 5).map(n => `
+    <li><span class="meta">${S.esc(n.source)} · ${S.ago(n.published)}</span>
+      <a class="t" href="${S.esc(n.link)}" target="_blank" rel="noopener">${S.esc(n.title)}</a></li>`).join("")
+    : `<li class="empty">Headlines load after the first feed update.</li>`;
+
+  document.getElementById("posts").innerHTML = posts.items.map(p => `
+    <a class="tile" href="${S.esc(p.url)}" target="_blank" rel="noopener"><span class="studs"><i></i><i></i><i></i></span>
+      <span class="meta muted small mono">${S.fmtDate(p.date)}</span><h3>${S.esc(p.title)}</h3><p>${S.esc(p.summary || "")}</p></a>`).join("");
+})();
+</script>
+</body>
+</html>

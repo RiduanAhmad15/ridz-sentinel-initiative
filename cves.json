@@ -1,0 +1,88 @@
+{
+ "items": [
+  {
+   "id": "CVE-2024-3400",
+   "published": "2024-04-12T00:00:00Z",
+   "score": 10.0,
+   "severity": "CRITICAL",
+   "description": "Command injection in the GlobalProtect feature of PAN-OS allows an unauthenticated attacker to run code as root on the firewall.",
+   "vendor": "Palo Alto Networks",
+   "product": "PAN-OS",
+   "kev": true,
+   "epss": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400"
+  },
+  {
+   "id": "CVE-2024-21762",
+   "published": "2024-02-09T00:00:00Z",
+   "score": 9.8,
+   "severity": "CRITICAL",
+   "description": "Out-of-bounds write in the FortiOS SSL VPN allows a remote unauthenticated attacker to execute code via crafted HTTP requests.",
+   "vendor": "Fortinet",
+   "product": "FortiOS",
+   "kev": true,
+   "epss": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21762"
+  },
+  {
+   "id": "CVE-2024-3094",
+   "published": "2024-03-29T00:00:00Z",
+   "score": 10.0,
+   "severity": "CRITICAL",
+   "description": "Malicious code inserted into upstream xz release tarballs (5.6.0, 5.6.1) can interfere with SSH authentication on affected systems.",
+   "vendor": "Tukaani",
+   "product": "xz / liblzma",
+   "kev": false,
+   "epss": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3094"
+  },
+  {
+   "id": "CVE-2023-20198",
+   "published": "2023-10-16T00:00:00Z",
+   "score": 10.0,
+   "severity": "CRITICAL",
+   "description": "Web UI flaw lets a remote unauthenticated attacker create a privileged account and take control of the device.",
+   "vendor": "Cisco",
+   "product": "IOS XE",
+   "kev": true,
+   "epss": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-20198"
+  },
+  {
+   "id": "CVE-2023-4966",
+   "published": "2023-10-10T00:00:00Z",
+   "score": 9.4,
+   "severity": "CRITICAL",
+   "description": "Sensitive information disclosure (\"Citrix Bleed\") allowing session token theft when configured as a gateway or AAA virtual server.",
+   "vendor": "Citrix",
+   "product": "NetScaler ADC / Gateway",
+   "kev": true,
+   "epss": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4966"
+  },
+  {
+   "id": "CVE-2023-34362",
+   "published": "2023-06-02T00:00:00Z",
+   "score": 9.8,
+   "severity": "CRITICAL",
+   "description": "SQL injection in the MOVEit Transfer web application allows an unauthenticated attacker to access the database and exfiltrate data.",
+   "vendor": "Progress",
+   "product": "MOVEit Transfer",
+   "kev": true,
+   "epss": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-34362"
+  },
+  {
+   "id": "CVE-2021-44228",
+   "published": "2021-12-10T00:00:00Z",
+   "score": 10.0,
+   "severity": "CRITICAL",
+   "description": "JNDI lookup feature (\"Log4Shell\") allows remote code execution when attacker-controlled strings are logged.",
+   "vendor": "Apache",
+   "product": "Log4j2",
+   "kev": true,
+   "epss": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-44228"
+  }
+ ]
+}

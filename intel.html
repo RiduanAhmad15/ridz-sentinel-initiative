@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Threat Intel — Ridz' // THE SENTINEL INITIATIVE</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<main>
+  <div class="kicker">Tool 03</div>
+  <h1>👾 Threat Intel</h1>
+  <p class="muted">Recent high/critical CVEs from NVD, CISA's Known Exploited Vulnerabilities (KEV) catalogue, FIRST EPSS exploit-likelihood scores, and security headlines. Refreshed automatically every 6 hours. <span class="mono small" id="updated"></span></p>
+  <div id="sample-note"></div>
+
+  <div class="tabs" role="tablist">
+    <button data-tab="cve" class="on">CVEs</button>
+    <button data-tab="kev">CISA KEV</button>
+    <button data-tab="news">News</button>
+  </div>
+
+  <section id="tab-cve" class="panel">
+    <div class="row" style="align-items:end; margin-bottom:10px">
+      <div style="flex:2 1 220px"><label for="q" style="margin-top:0">Search</label><input id="q" type="search" placeholder="Vendor, product, CVE ID, keyword…"></div>
+      <div><label for="min" style="margin-top:0">Min CVSS</label><select id="min"><option value="7">7.0+ High</option><option value="9">9.0+ Critical</option><option value="0">All in feed</option></select></div>
+      <div><label for="sort" style="margin-top:0">Sort by</label><select id="sort"><option value="published">Newest</option><option value="score">CVSS</option><option value="epss">EPSS</option></select></div>
+      <div style="flex:0 0 auto" class="checks"><label><input type="checkbox" id="kevOnly"> KEV only</label></div>
+    </div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>CVE</th><th>Affected / description</th><th>CVSS</th><th>EPSS</th><th></th></tr></thead>
+      <tbody id="cveRows"></tbody></table></div>
+  </section>
+
+  <section id="tab-kev" class="panel" hidden>
+    <div class="row" style="margin-bottom:10px"><input id="kq" type="search" placeholder="Filter KEV by vendor, product or CVE…"></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>CVE</th><th>Vendor / product</th><th>Added</th><th>Due</th><th>Ransomware</th><th></th></tr></thead>
+      <tbody id="kevRows"></tbody></table></div>
+  </section>
+
+  <section id="tab-news" class="panel" hidden>
+    <div class="chips" id="srcChips" style="margin-bottom:10px"></div>
+    <ul class="feed" id="newsList"></ul>
+  </section>
+</main>
+
+<script src="assets/js/common.js"></script>
+<script>
+(async () => {
+  const S = Sentinel; S.mountChrome("intel");
+  const $ = id => document.getElementById(id);
+  const [meta, cves, kev, news] = await Promise.all([
+    S.loadJSON("data/meta.json", {}), S.loadJSON("data/cves.json", { items: [] }),
+    S.loadJSON("data/kev.json", { items: [] }), S.loadJSON("data/news.json", { items: [] }),
+  ]);
+  $("updated").textContent = meta.updated ? `Last update: ${S.fmtDate(meta.updated)} (${S.ago(meta.updated)}).` : "";
+  if (meta.sample) $("sample-note").innerHTML = `<div class="notice">Sample data shown. Live feeds appear after the first run of the <span class="mono">Update threat feeds</span> GitHub Action.</div>`;
+  const failed = Object.entries(meta.sources || {}).filter(([, s]) => s !== "ok");
+  if (failed.length) $("sample-note").innerHTML += `<div class="notice">Some sources failed on the last refresh and are showing older data: ${failed.map(([k]) => S.esc(k)).join(", ")}</div>`;
+
+  /* tabs */
+  function show(tab) {
+    document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
+    ["cve", "kev", "news"].forEach(t => $("tab-" + t).hidden = t !== tab);
+  }
+  document.querySelector(".tabs").addEventListener("click", e => {
+    const t = e.target.dataset.tab; if (t) { show(t); history.replaceState(null, "", "#" + t); }
+  });
+  if (["cve", "kev", "news"].includes(location.hash.slice(1))) show(location.hash.slice(1));
+
+  /* CVEs */
+  function renderCves() {
+    const q = $("q").value.trim().toLowerCase(), min = +$("min").value, k = $("sort").value, kevOnly = $("kevOnly").checked;
+    const list = cves.items
+      .filter(c => c.score >= min && (!kevOnly || c.kev))
+      .filter(c => !q || `${c.id} ${c.vendor} ${c.product} ${c.description}`.toLowerCase().includes(q))
+      .sort((a, b) => k === "published" ? String(b.published).localeCompare(String(a.published)) : (b[k] ?? -1) - (a[k] ?? -1));
+    $("cveRows").innerHTML = list.length ? list.map(c => `<tr>
+      <td class="mono"><a href="${S.esc(c.url)}" target="_blank" rel="noopener">${S.esc(c.id)}</a><div class="desc">${S.fmtDate(c.published)}</div>
+        ${c.kev ? '<span class="badge b-kev">KEV</span>' : ""}</td>
+      <td><b>${S.esc([c.vendor, c.product].filter(Boolean).join(" ") || "—")}</b><div class="desc">${S.esc(c.description)}</div></td>
+      <td><span class="badge ${S.cvssClass(c.score)}">${c.score} ${S.cvssLabel(c.score)}</span></td>
+      <td class="mono">${c.epss != null ? (c.epss * 100).toFixed(1) + "%" : "—"}</td>
+      <td><a class="btn sm" href="builder.html?cve=${encodeURIComponent(c.id)}">🧱 Use</a></td></tr>`).join("")
+      : `<tr><td colspan="5" class="empty">No CVEs match.</td></tr>`;
+  }
+  ["q", "min", "sort", "kevOnly"].forEach(id => $(id).addEventListener("input", renderCves));
+
+  /* KEV */
+  function renderKev() {
+    const q = $("kq").value.trim().toLowerCase();
+    const list = kev.items.filter(x => !q || `${x.cveID} ${x.vendorProject} ${x.product} ${x.vulnerabilityName}`.toLowerCase().includes(q));
+    $("kevRows").innerHTML = list.length ? list.map(x => `<tr>
+      <td class="mono"><a href="https://nvd.nist.gov/vuln/detail/${S.esc(x.cveID)}" target="_blank" rel="noopener">${S.esc(x.cveID)}</a></td>
+      <td><b>${S.esc(x.vendorProject)} ${S.esc(x.product)}</b><div class="desc">${S.esc(x.vulnerabilityName)}</div></td>
+      <td class="mono">${S.fmtDate(x.dateAdded)}</td><td class="mono">${S.fmtDate(x.dueDate)}</td>
+      <td>${x.ransomware === "Known" ? '<span class="badge b-kev">Known</span>' : '<span class="muted small">Unknown</span>'}</td>
+      <td><a class="btn sm" href="builder.html?cve=${encodeURIComponent(x.cveID)}">🧱 Use</a></td></tr>`).join("")
+      : `<tr><td colspan="6" class="empty">No KEV entries match.</td></tr>`;
+  }
+  $("kq").addEventListener("input", renderKev);
+
+  /* News */
+  let src = "";
+  function renderNews() {
+    const sources = [...new Set(news.items.map(n => n.source))];
+    $("srcChips").innerHTML = [`<button class="chip ${!src ? "on" : ""}" data-v="">All</button>`,
+      ...sources.map(s => `<button class="chip ${src === s ? "on" : ""}" data-v="${S.esc(s)}">${S.esc(s)}</button>`)].join("");
+    const list = news.items.filter(n => !src || n.source === src);
+    $("newsList").innerHTML = list.length ? list.map(n => `<li><span class="meta">${S.esc(n.source)} · ${S.fmtDate(n.published)} · ${S.ago(n.published)}</span>
+      <a class="t" href="${S.esc(n.link)}" target="_blank" rel="noopener">${S.esc(n.title)}</a></li>`).join("")
+      : `<li class="empty">Headlines appear after the first feed update.</li>`;
+  }
+  $("srcChips").addEventListener("click", e => { const c = e.target.closest(".chip"); if (c) { src = c.dataset.v; renderNews(); } });
+
+  renderCves(); renderKev(); renderNews();
+})();
+</script>
+</body>
+</html>

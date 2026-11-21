@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Risk Statement Builder — Ridz' // THE SENTINEL INITIATIVE</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<main>
+  <div class="kicker">Tool 01</div>
+  <h1>🧱 Risk Statement Builder</h1>
+  <p class="muted" style="max-width:75ch">Snap the blocks together: <b>Asset → Threat → Vulnerability → Impact → Consequence</b>. Add STRIDE-LM, MITRE ATT&amp;CK and CVE references, then rate it on a 5×5 matrix. The statement updates as you type.</p>
+  <div id="edit-note"></div>
+
+  <div class="builder" style="margin-top:20px">
+    <form id="f" onsubmit="return false">
+      <!-- 1 ASSET -->
+      <div class="panel step" data-step="asset">
+        <div class="step-head"><span class="step-num">1</span><h3>Asset — what are we protecting?</h3></div>
+        <div class="row">
+          <div style="flex:2 1 260px"><label for="asset">Asset</label>
+            <input id="asset" type="text" placeholder="e.g. the customer payments API">
+            <div class="hint">Be specific: a system, data set, service or process.</div></div>
+          <div><label for="assetType">Asset type</label>
+            <select id="assetType"><option value="">—</option><option>Application</option><option>Data</option><option>Infrastructure</option><option>Cloud service</option><option>Endpoint</option><option>People</option><option>Process</option><option>OT / ICS</option></select></div>
+        </div>
+      </div>
+
+      <!-- 2 THREAT -->
+      <div class="panel step" data-step="threat">
+        <div class="step-head"><span class="step-num">2</span><h3>Threat — who or what could cause harm?</h3></div>
+        <label>STRIDE-LM category <span class="muted small">(pick one or more)</span></label>
+        <div class="chips" id="stride-chips"></div>
+        <div class="hint" id="stride-hint">Each category maps to a security property you are protecting.</div>
+        <div class="row">
+          <div><label for="threatSource">Threat source</label>
+            <select id="threatSource"><option value="">—</option><option>External threat actor</option><option>Organised cybercrime</option><option>Nation-state actor</option><option>Malicious insider</option><option>Negligent insider</option><option>Third-party / supplier</option><option>Hacktivist</option><option>Accidental / environmental</option></select></div>
+        </div>
+        <label for="threat">Threat event</label>
+        <textarea id="threat" placeholder="e.g. an external threat actor impersonating a legitimate user with stolen credentials"></textarea>
+        <div class="chips" id="threat-sugg"></div>
+        <label for="tech">MITRE ATT&amp;CK technique <span class="muted small">(filtered by STRIDE-LM)</span></label>
+        <select id="tech"><option value="">Add a technique…</option></select>
+        <div class="chips" id="tech-on"></div>
+      </div>
+
+      <!-- 3 VULNERABILITY -->
+      <div class="panel step" data-step="vuln">
+        <div class="step-head"><span class="step-num">3</span><h3>Vulnerability — why could it happen?</h3></div>
+        <label for="vuln">Weakness or gap</label>
+        <textarea id="vuln" placeholder="e.g. the absence of multi-factor authentication"></textarea>
+        <div class="chips" id="vuln-sugg"></div>
+        <label for="cveIn">Link a CVE <span class="muted small">(optional — from the live feed or type any ID)</span></label>
+        <div class="row">
+          <input id="cveIn" type="text" list="cveList" placeholder="CVE-2024-3400" style="flex:3 1 200px">
+          <button class="btn" type="button" id="cveAdd" style="flex:0 0 auto">Link CVE</button>
+        </div>
+        <datalist id="cveList"></datalist>
+        <div class="chips" id="cve-on"></div>
+      </div>
+
+      <!-- 4 IMPACT -->
+      <div class="panel step" data-step="impact">
+        <div class="step-head"><span class="step-num">4</span><h3>Impact — what happens to the asset?</h3></div>
+        <div class="checks" id="cia">
+          <label><input type="checkbox" value="Confidentiality"> Confidentiality</label>
+          <label><input type="checkbox" value="Integrity"> Integrity</label>
+          <label><input type="checkbox" value="Availability"> Availability</label>
+        </div>
+        <label for="impact">Direct impact</label>
+        <textarea id="impact" placeholder="e.g. unauthorised access to customer payment records"></textarea>
+        <div class="chips" id="impact-sugg"></div>
+      </div>
+
+      <!-- 5 CONSEQUENCE -->
+      <div class="panel step" data-step="cons">
+        <div class="step-head"><span class="step-num">5</span><h3>Consequence — what does it mean for the business?</h3></div>
+        <label for="cons">Business consequence</label>
+        <textarea id="cons" placeholder="e.g. financial loss, regulatory penalties and loss of customer trust"></textarea>
+        <div class="chips" id="cons-sugg"></div>
+      </div>
+
+      <!-- 6 RATING -->
+      <div class="panel step" data-step="rate">
+        <div class="step-head"><span class="step-num">6</span><h3>Rate it — likelihood × impact</h3></div>
+        <div class="row">
+          <div><label for="L">Likelihood</label><select id="L"></select></div>
+          <div><label for="I">Impact severity</label><select id="I"></select></div>
+        </div>
+        <div style="margin-top:14px" class="matrix" id="matrix"></div>
+        <div class="hint">Click a cell to set both. Bands: Low 1–4 · Medium 5–9 · High 10–15 · Critical 16–25.</div>
+        <div class="row">
+          <div><label for="owner">Risk owner <span class="muted small">(optional)</span></label><input id="owner" type="text" placeholder="e.g. Head of IT"></div>
+          <div><label for="treat">Treatment</label><select id="treat"><option value="">—</option><option>Mitigate</option><option>Accept</option><option>Transfer</option><option>Avoid</option></select></div>
+        </div>
+        <label for="ctrl">Planned controls <span class="muted small">(optional)</span></label>
+        <textarea id="ctrl" placeholder="e.g. Enforce phishing-resistant MFA; apply vendor patch within 7 days"></textarea>
+      </div>
+    </form>
+
+    <aside class="preview">
+      <div class="panel">
+        <div class="section-head" style="margin-bottom:8px">
+          <h3 style="margin:0">Risk statement</h3>
+          <span id="ratingBadge" class="badge b-solid b-low">—</span>
+        </div>
+        <label for="opening" style="margin-top:0">Opening</label>
+        <select id="opening"><option>Due to</option><option>Owing to</option><option>As a result of</option><option>Given</option><option>In the presence of</option></select>
+        <div class="statement" id="out" style="margin-top:12px" aria-live="polite"></div>
+        <ul class="meta-list" id="meta"></ul>
+        <div class="row" style="gap:8px">
+          <button class="btn primary" id="save" type="button">💾 Save to register</button>
+          <button class="btn" id="copy" type="button">Copy</button>
+          <button class="btn" id="md" type="button">Export .md</button>
+          <button class="btn danger" id="reset" type="button">Reset</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<script src="assets/js/common.js"></script>
+<script>
+(async () => {
+  const S = Sentinel; S.mountChrome("builder");
+  const $ = id => document.getElementById(id);
+  const state = { stride: [], techniques: [], cves: [], id: null, created: null };
+
+  const [attack, cves] = await Promise.all([
+    S.loadJSON("data/attack-lite.json", { items: [] }),
+    S.loadJSON("data/cves.json", { items: [] }),
+  ]);
+  const techById = Object.fromEntries(attack.items.map(t => [t.id, t]));
+  const cveById = Object.fromEntries(cves.items.map(c => [c.id, c]));
+
+  /* ---------- static suggestion banks ---------- */
+  const VULN_SUGG = ["the absence of multi-factor authentication", "an unpatched internet-facing system", "weak or reused passwords",
+    "misconfigured cloud storage permissions", "insufficient network segmentation", "a lack of security awareness training",
+    "inadequate logging and monitoring", "excessive user privileges", "unencrypted data at rest", "no tested backup and recovery process"];
+  const IMPACT_SUGG = ["unauthorised access to sensitive data", "disruption of critical services", "unauthorised modification of records",
+    "loss of system availability", "compromise of administrative accounts", "exfiltration of personal data"];
+  const CONS_SUGG = ["financial loss", "regulatory penalties", "reputational damage", "loss of customer trust",
+    "operational disruption", "legal liability", "breach of contractual obligations", "safety incidents"];
+
+  /* ---------- builders ---------- */
+  const chip = (txt, on, data) => `<button type="button" class="chip ${on ? "on" : ""}" data-v="${S.esc(data ?? txt)}">${S.esc(txt)}</button>`;
+
+  function renderStride() {
+    $("stride-chips").innerHTML = Object.entries(S.STRIDE).map(([k, v]) =>
+      chip(`${k} · ${v.name}`, state.stride.includes(k), k)).join("");
+    $("stride-hint").textContent = state.stride.length
+      ? "Protecting: " + state.stride.map(k => S.STRIDE[k].prop).join(", ")
+      : "Each category maps to a security property you are protecting.";
+    const sugg = state.stride.length ? state.stride.flatMap(k => S.STRIDE[k].threats) : S.STRIDE.S.threats.concat(S.STRIDE.I.threats.slice(0, 1));
+    $("threat-sugg").innerHTML = sugg.map(t => chip(t.length > 60 ? t.slice(0, 58) + "…" : t, false, t)).join("");
+    const opts = attack.items.filter(t => !state.stride.length || t.stride.some(s => state.stride.includes(s)));
+    $("tech").innerHTML = `<option value="">Add a technique… (${opts.length})</option>` +
+      opts.map(t => `<option value="${t.id}">${t.id} — ${S.esc(t.name)} [${t.tactics[0]}]</option>`).join("");
+  }
+  function renderTech() {
+    $("tech-on").innerHTML = state.techniques.map(id => {
+      const t = techById[id]; return chip(`✕ ${id}${t ? " " + t.name : ""}`, true, id);
+    }).join("");
+  }
+  function renderCves() {
+    $("cve-on").innerHTML = state.cves.map(id => {
+      const c = cveById[id]; return chip(`✕ ${id}${c ? ` · CVSS ${c.score}${c.kev ? " · KEV" : ""}` : ""}`, true, id);
+    }).join("");
+  }
+  const fillChips = (el, list) => $(el).innerHTML = list.map(t => chip(t)).join("");
+  fillChips("vuln-sugg", VULN_SUGG); fillChips("impact-sugg", IMPACT_SUGG); fillChips("cons-sugg", CONS_SUGG);
+  $("cveList").innerHTML = cves.items.map(c => `<option value="${c.id}">${S.esc(c.vendor)} ${S.esc(c.product)} (CVSS ${c.score})</option>`).join("");
+  $("L").innerHTML = S.LIKELIHOOD.map((l, i) => `<option value="${i + 1}">${i + 1} · ${l}</option>`).join("");
+  $("I").innerHTML = S.IMPACT.map((l, i) => `<option value="${i + 1}">${i + 1} · ${l}</option>`).join("");
+  $("L").value = 3; $("I").value = 3;
+
+  function renderMatrix() {
+    const L = +$("L").value, I = +$("I").value; let h = "";
+    for (let l = 5; l >= 1; l--) {
+      h += `<div class="ax" title="${S.LIKELIHOOD[l - 1]}">L${l}</div>`;
+      for (let i = 1; i <= 5; i++) {
+        const r = S.rating(l * i);
+        h += `<div class="cell ${r.cell} ${l === L && i === I ? "sel" : ""}" data-l="${l}" data-i="${i}" title="${S.LIKELIHOOD[l - 1]} × ${S.IMPACT[i - 1]} = ${l * i}">${l * i}</div>`;
+      }
+    }
+    h += `<div></div>` + [1, 2, 3, 4, 5].map(i => `<div class="ax" title="${S.IMPACT[i - 1]}">I${i}</div>`).join("");
+    $("matrix").innerHTML = h;
+  }
+
+  /* ---------- statement ---------- */
+  const v = id => $(id).value.trim();
+  const strip = s => s.replace(/[.\s]+$/, "");
+  const listify = s => (/ and /.test(s) || !s.includes(", ")) ? s : s.replace(/, ([^,]*)$/, " and $1");
+  function compose(html) {
+    const ph = t => html ? `<span class="ph">[${t}]</span>` : `[${t}]`;
+    const b = t => html ? `<b>${S.esc(t)}</b>` : t;
+    const asset = v("asset"), threat = v("threat"), vuln = v("vuln"), impact = v("impact"), cons = v("cons");
+    let s = `${v("opening")} ${vuln ? b(strip(vuln)) : ph("vulnerability")} ${asset ? "in " + b(strip(asset)) : "in " + ph("asset")}, ` +
+      `there is a risk of ${threat ? b(strip(threat)) : ph("threat")}, ` +
+      `resulting in ${impact ? b(listify(strip(impact))) : ph("impact")}. ` +
+      `This may lead to ${cons ? b(listify(strip(cons))) : ph("consequence")}.`;
+    return s;
+  }
+  function current() {
+    const L = +$("L").value, I = +$("I").value, score = L * I;
+    return {
+      id: state.id || S.newId(), created: state.created || new Date().toISOString(), updated: new Date().toISOString(),
+      asset: v("asset"), assetType: v("assetType"), stride: [...state.stride], threatSource: v("threatSource"),
+      threat: v("threat"), techniques: [...state.techniques], vuln: v("vuln"), cves: [...state.cves],
+      cia: [...document.querySelectorAll("#cia input:checked")].map(x => x.value), impact: v("impact"), consequence: v("cons"),
+      L, I, score, rating: S.rating(score).label, owner: v("owner"), treatment: v("treat"), controls: v("ctrl"),
+      opening: v("opening"), statement: compose(false),
+    };
+  }
+  function render() {
+    $("out").innerHTML = compose(true);
+    const r = current(), rt = S.rating(r.score);
+    $("ratingBadge").className = `badge b-solid ${rt.cls}`;
+    $("ratingBadge").textContent = `${rt.label.toUpperCase()} · ${r.L}×${r.I}=${r.score}`;
+    $("meta").innerHTML = [
+      ["STRIDE-LM", r.stride.map(k => `${k} ${S.STRIDE[k].name}`).join(", ") || "—"],
+      ["ATT&CK", r.techniques.join(", ") || "—"],
+      ["CVE", r.cves.join(", ") || "—"],
+      ["CIA", r.cia.join(", ") || "—"],
+      ["Source", r.threatSource || "—"],
+      ["Treatment", [r.treatment, r.owner].filter(Boolean).join(" · ") || "—"],
+    ].map(([a, b]) => `<li><span>${a}</span><span>${S.esc(b)}</span></li>`).join("");
+    const done = { asset: r.asset, threat: r.threat, vuln: r.vuln, impact: r.impact, cons: r.consequence, rate: true };
+    document.querySelectorAll(".step").forEach(el => el.classList.toggle("done", !!done[el.dataset.step]));
+    renderMatrix();
+  }
+
+  function toMarkdown(r) {
+    return `# Risk ${r.id}\n\n> ${r.statement}\n\n| Field | Value |\n|---|---|\n` +
+      [["Asset", `${r.asset}${r.assetType ? ` (${r.assetType})` : ""}`], ["Threat source", r.threatSource], ["Threat", r.threat],
+       ["STRIDE-LM", r.stride.map(k => `${k} – ${S.STRIDE[k].name}`).join(", ")],
+       ["ATT&CK", r.techniques.map(id => `${id} ${techById[id]?.name || ""}`.trim()).join(", ")],
+       ["Vulnerability", r.vuln], ["CVE", r.cves.join(", ")], ["CIA", r.cia.join(", ")], ["Impact", r.impact],
+       ["Consequence", r.consequence], ["Likelihood", `${r.L} – ${S.LIKELIHOOD[r.L - 1]}`], ["Impact severity", `${r.I} – ${S.IMPACT[r.I - 1]}`],
+       ["Rating", `${r.rating} (${r.score})`], ["Owner", r.owner], ["Treatment", r.treatment], ["Planned controls", r.controls]]
+        .map(([a, b]) => `| ${a} | ${String(b || "—").replace(/\|/g, "\\|").replace(/\n/g, " ")} |`).join("\n") +
+      `\n\n_Generated with Ridz' // THE SENTINEL INITIATIVE_\n`;
+  }
+
+  function load(r) {
+    state.id = r.id; state.created = r.created;
+    state.stride = r.stride || []; state.techniques = r.techniques || []; state.cves = r.cves || [];
+    for (const [id, key] of [["asset","asset"],["assetType","assetType"],["threatSource","threatSource"],["threat","threat"],["vuln","vuln"],
+      ["impact","impact"],["cons","consequence"],["owner","owner"],["treat","treatment"],["ctrl","controls"],["opening","opening"]])
+      if (r[key] != null) $(id).value = r[key];
+    $("L").value = r.L || 3; $("I").value = r.I || 3;
+    document.querySelectorAll("#cia input").forEach(x => x.checked = (r.cia || []).includes(x.value));
+  }
+
+  /* ---------- events ---------- */
+  $("stride-chips").addEventListener("click", e => {
+    const k = e.target.closest(".chip")?.dataset.v; if (!k) return;
+    state.stride = state.stride.includes(k) ? state.stride.filter(x => x !== k) : [...state.stride, k];
+    renderStride(); render();
+  });
+  const appendTo = (field, sep) => e => {
+    const t = e.target.closest(".chip")?.dataset.v; if (!t) return;
+    const el = $(field), cur = el.value.trim();
+    el.value = sep && cur ? (cur.toLowerCase().includes(t.toLowerCase()) ? cur : `${cur}${sep}${t}`) : t;
+    render();
+  };
+  $("threat-sugg").addEventListener("click", appendTo("threat"));
+  $("vuln-sugg").addEventListener("click", appendTo("vuln"));
+  $("impact-sugg").addEventListener("click", appendTo("impact", ", "));
+  $("cons-sugg").addEventListener("click", appendTo("cons", ", "));
+  $("tech").addEventListener("change", e => {
+    const id = e.target.value; if (id && !state.techniques.includes(id)) state.techniques.push(id);
+    e.target.value = ""; renderTech(); render();
+  });
+  $("tech-on").addEventListener("click", e => {
+    const id = e.target.closest(".chip")?.dataset.v; if (!id) return;
+    state.techniques = state.techniques.filter(x => x !== id); renderTech(); render();
+  });
+  function linkCve(raw) {
+    const id = raw.trim().toUpperCase(); if (!id) return;
+    if (!/^CVE-\d{4}-\d{4,}$/.test(id)) { S.toast("Use the format CVE-YYYY-NNNN"); return; }
+    if (!state.cves.includes(id)) state.cves.push(id);
+    const c = cveById[id];
+    if (c && !v("vuln")) $("vuln").value = `an unpatched ${c.vendor} ${c.product} vulnerability (${id})`;
+    $("cveIn").value = ""; renderCves(); render();
+  }
+  $("cveAdd").addEventListener("click", () => linkCve($("cveIn").value));
+  $("cveIn").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); linkCve($("cveIn").value); } });
+  $("cve-on").addEventListener("click", e => {
+    const id = e.target.closest(".chip")?.dataset.v; if (!id) return;
+    state.cves = state.cves.filter(x => x !== id); renderCves(); render();
+  });
+  $("matrix").addEventListener("click", e => {
+    const c = e.target.closest(".cell"); if (!c) return;
+    $("L").value = c.dataset.l; $("I").value = c.dataset.i; render();
+  });
+  $("f").addEventListener("input", render);
+  $("opening").addEventListener("change", render);
+
+  $("save").addEventListener("click", () => {
+    const r = current();
+    if (!r.asset || !r.threat || !r.vuln) { S.toast("Fill in at least Asset, Threat and Vulnerability"); return; }
+    if (S.upsertRisk(r)) { state.id = r.id; state.created = r.created; S.toast(`Saved ${r.id} to register`); }
+  });
+  $("copy").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(compose(false)); S.toast("Statement copied"); }
+    catch (e) { S.toast("Copy not allowed here — select the text instead"); }
+  });
+  $("md").addEventListener("click", () => { const r = current(); S.download(`${r.id}.md`, toMarkdown(r), "text/markdown"); });
+  $("reset").addEventListener("click", () => {
+    $("f").reset(); Object.assign(state, { stride: [], techniques: [], cves: [], id: null, created: null });
+    $("L").value = 3; $("I").value = 3; $("edit-note").innerHTML = "";
+    history.replaceState(null, "", "builder.html"); renderStride(); renderTech(); renderCves(); render();
+  });
+
+  /* ---------- URL params: ?edit=ID  ?cve=CVE-…  ?tech=T1566 ---------- */
+  const editId = S.qs("edit");
+  if (editId) {
+    const r = S.getRisks().find(x => x.id === editId);
+    if (r) { load(r); $("edit-note").innerHTML = `<div class="notice">Editing <span class="mono">${S.esc(r.id)}</span> — saving will update it in your register.</div>`; }
+  }
+  renderStride(); renderTech(); renderCves();
+  if (S.qs("cve")) linkCve(S.qs("cve"));
+  if (S.qs("tech") && techById[S.qs("tech")]) { state.techniques.push(S.qs("tech")); renderTech(); }
+  render();
+})();
+</script>
+</body>
+</html>

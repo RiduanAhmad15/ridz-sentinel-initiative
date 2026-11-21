@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Risk Register — Ridz' // THE SENTINEL INITIATIVE</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<main>
+  <div class="kicker">Tool 02</div>
+  <h1>📋 Risk Register</h1>
+  <p class="muted">Saved in this browser only. Export to back up or share; import to restore.</p>
+
+  <div class="grid" style="grid-template-columns: minmax(0,1fr) 320px; align-items:start" id="layout">
+    <div class="panel">
+      <div class="row" style="align-items:end; margin-bottom:12px">
+        <div style="flex:2 1 220px"><label for="q" style="margin-top:0">Search</label><input id="q" type="search" placeholder="Asset, threat, CVE, technique…"></div>
+        <div><label for="fr" style="margin-top:0">Rating</label>
+          <select id="fr"><option value="">All</option><option>Critical</option><option>High</option><option>Medium</option><option>Low</option></select></div>
+        <div style="flex:0 0 auto"><a class="btn primary" href="builder.html">+ New risk</a></div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr>
+            <th data-k="id">ID</th><th data-k="asset">Risk</th><th data-k="score">Rating ▾</th><th data-k="stride">STRIDE-LM</th><th data-k="treatment">Treatment</th><th></th>
+          </tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </div>
+    <aside class="grid">
+      <div class="panel">
+        <h3>Heatmap</h3>
+        <div class="matrix" id="heat"></div>
+        <div class="hint">Number of risks per likelihood × impact cell.</div>
+      </div>
+      <div class="panel">
+        <h3>Summary</h3>
+        <ul class="meta-list" id="sum"></ul>
+      </div>
+      <div class="panel">
+        <h3>Backup</h3>
+        <div class="row" style="gap:8px">
+          <button class="btn sm" id="exJson">Export JSON</button>
+          <button class="btn sm" id="exCsv">Export CSV</button>
+          <label class="btn sm" style="margin:0; font-weight:600">Import JSON<input type="file" id="imp" accept="application/json" hidden></label>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+<style>@media (max-width: 960px){ #layout{ grid-template-columns:1fr !important; } }</style>
+
+<script src="assets/js/common.js"></script>
+<script>
+(() => {
+  const S = Sentinel; S.mountChrome("register");
+  const $ = id => document.getElementById(id);
+  let sortK = "score", sortDir = -1;
+
+  function filtered() {
+    const q = $("q").value.trim().toLowerCase(), fr = $("fr").value;
+    return S.getRisks()
+      .filter(r => !fr || r.rating === fr)
+      .filter(r => !q || [r.id, r.asset, r.threat, r.vuln, r.impact, r.consequence, ...(r.cves || []), ...(r.techniques || [])]
+        .join(" ").toLowerCase().includes(q))
+      .sort((a, b) => {
+        const x = a[sortK], y = b[sortK];
+        return (typeof x === "number" ? x - y : String(x ?? "").localeCompare(String(y ?? ""))) * sortDir;
+      });
+  }
+
+  function render() {
+    const all = S.getRisks(), list = filtered();
+    $("rows").innerHTML = list.length ? list.map(r => {
+      const rt = S.rating(r.score);
+      return `<tr>
+        <td class="mono small">${S.esc(r.id)}<div class="desc">${S.fmtDate(r.updated)}</div></td>
+        <td><b>${S.esc(r.asset)}</b><div class="desc">${S.esc(r.statement)}</div>
+          <div class="chips">${(r.techniques || []).map(t => `<span class="badge b-info">${S.esc(t)}</span>`).join("")}
+          ${(r.cves || []).map(c => `<span class="badge b-kev">${S.esc(c)}</span>`).join("")}</div></td>
+        <td><span class="badge b-solid ${rt.cls}">${rt.label}</span><div class="desc mono">${r.L}×${r.I}=${r.score}</div></td>
+        <td class="mono">${(r.stride || []).join(" ") || "—"}</td>
+        <td>${S.esc(r.treatment || "—")}<div class="desc">${S.esc(r.owner || "")}</div></td>
+        <td style="white-space:nowrap"><a class="btn sm" href="builder.html?edit=${encodeURIComponent(r.id)}">Edit</a>
+          <button class="btn sm danger" data-del="${S.esc(r.id)}" aria-label="Delete ${S.esc(r.id)}">✕</button></td></tr>`;
+    }).join("") : `<tr><td colspan="6" class="empty">${all.length ? "No risks match the filter." : 'No risks yet. <a href="builder.html">Build your first one →</a>'}</td></tr>`;
+
+    // heatmap
+    const counts = {}; all.forEach(r => { const k = `${r.L}-${r.I}`; counts[k] = (counts[k] || 0) + 1; });
+    let h = "";
+    for (let l = 5; l >= 1; l--) {
+      h += `<div class="ax">L${l}</div>`;
+      for (let i = 1; i <= 5; i++) { const n = counts[`${l}-${i}`] || 0;
+        h += `<div class="cell ${S.rating(l * i).cell} ${n ? "has" : ""}" title="${S.LIKELIHOOD[l - 1]} × ${S.IMPACT[i - 1]}">${n || ""}</div>`; }
+    }
+    h += `<div></div>` + [1, 2, 3, 4, 5].map(i => `<div class="ax">I${i}</div>`).join("");
+    $("heat").innerHTML = h;
+
+    const by = lab => all.filter(r => r.rating === lab).length;
+    const strideCount = {}; all.forEach(r => (r.stride || []).forEach(k => strideCount[k] = (strideCount[k] || 0) + 1));
+    const topStride = Object.entries(strideCount).sort((a, b) => b[1] - a[1])[0];
+    $("sum").innerHTML = [["Total", all.length], ["Critical", by("Critical")], ["High", by("High")], ["Medium", by("Medium")], ["Low", by("Low")],
+      ["Top STRIDE-LM", topStride ? `${topStride[0]} ${S.STRIDE[topStride[0]].name} (${topStride[1]})` : "—"]]
+      .map(([a, b]) => `<li><span>${a}</span><span class="mono">${S.esc(b)}</span></li>`).join("");
+  }
+
+  $("q").addEventListener("input", render);
+  $("fr").addEventListener("change", render);
+  document.querySelector("thead").addEventListener("click", e => {
+    const k = e.target.closest("th")?.dataset.k; if (!k) return;
+    sortDir = sortK === k ? -sortDir : (k === "score" ? -1 : 1); sortK = k; render();
+  });
+  $("rows").addEventListener("click", e => {
+    const id = e.target.closest("[data-del]")?.dataset.del; if (!id) return;
+    if (confirm(`Delete ${id}? This cannot be undone unless you have an export.`)) { S.deleteRisk(id); S.toast(`Deleted ${id}`); render(); }
+  });
+  $("exJson").addEventListener("click", () => S.download("sentinel-risk-register.json", JSON.stringify(S.getRisks(), null, 2), "application/json"));
+  $("exCsv").addEventListener("click", () => {
+    const cols = ["id", "asset", "assetType", "threatSource", "threat", "stride", "techniques", "vuln", "cves", "cia", "impact", "consequence", "L", "I", "score", "rating", "owner", "treatment", "controls", "statement", "updated"];
+    const cell = x => `"${String(Array.isArray(x) ? x.join("; ") : x ?? "").replace(/"/g, '""')}"`;
+    S.download("sentinel-risk-register.csv", [cols.join(","), ...S.getRisks().map(r => cols.map(c => cell(r[c])).join(","))].join("\r\n"), "text/csv");
+  });
+  $("imp").addEventListener("change", async e => {
+    const f = e.target.files[0]; if (!f) return;
+    try {
+      const data = JSON.parse(await f.text());
+      if (!Array.isArray(data)) throw new Error("Expected a list");
+      const cur = S.getRisks(), ids = new Set(cur.map(r => r.id));
+      const add = data.filter(r => r && r.id && !ids.has(r.id));
+      S.setRisks([...add, ...cur]); S.toast(`Imported ${add.length} risk(s)`); render();
+    } catch (err) { S.toast("Import failed — not a Sentinel JSON export"); }
+    e.target.value = "";
+  });
+  render();
+})();
+</script>
+</body>
+</html>
