@@ -1,7 +1,19 @@
 {
  "items": [
   {
-   "title": "BADBOX 3.0 botnet returns with record-breaking 40 billion daily ad requests",
+   "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
+   "link": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
+   "source": "BleepingComputer",
+   "published": "2026-11-21T22:59:58Z"
+  },
+  {
+   "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
+   "source": "BleepingComputer",
+   "published": "2026-11-21T18:01:58Z"
+  },
+  {
+   "title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
    "link": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
    "source": "BleepingComputer",
    "published": "2026-11-21T15:17:27Z"
@@ -185,18 +197,6 @@
    "link": "https://thehackernews.com/2026/11/threatsday-gpt-62-jailbreak-flaws.html",
    "source": "The Hacker News",
    "published": "2026-11-19T18:47:58Z"
-  },
-  {
-   "title": "Transport for London breach exposes 265,000 Oyster card users' data",
-   "link": "https://www.bleepingcomputer.com/news/security/transport-for-london-breach-exposes-265-000-oyster-card-users-data/",
-   "source": "BleepingComputer",
-   "published": "2026-11-19T18:20:01Z"
-  },
-  {
-   "title": "PHP security updates fix 18 flaws, including critical RCE bugs",
-   "link": "https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/",
-   "source": "BleepingComputer",
-   "published": "2026-11-19T16:28:23Z"
   },
   {
    "title": "Elecbrakes EB2, VM1, ELBC2000",
