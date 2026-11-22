@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
+   "link": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
+   "source": "The Hacker News",
+   "published": "2026-11-22T05:06:55Z"
+  },
+  {
+   "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
+   "link": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
+   "source": "The Hacker News",
+   "published": "2026-11-22T05:03:41Z"
+  },
+  {
    "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
    "link": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
    "source": "BleepingComputer",
@@ -163,12 +175,6 @@
    "published": "2026-11-20T07:11:39Z"
   },
   {
-   "title": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
-   "link": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
-   "source": "The Hacker News",
-   "published": "2026-11-20T05:30:01Z"
-  },
-  {
    "title": "ISC Stormcast For Friday, November 20th, 2026 https://isc.sans.edu/podcastdetail/10188, (Fri, Nov 20th)",
    "link": "https://isc.sans.edu/diary/rss/33538",
    "source": "SANS ISC",
@@ -191,12 +197,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express/",
    "source": "BleepingComputer",
    "published": "2026-11-19T21:15:59Z"
-  },
-  {
-   "title": "ThreatsDay: GPT-6.2 Jailbreak Flaws, BubbleLoader PNG Malware, $500M Ransom Demands + 17 More Stories",
-   "link": "https://thehackernews.com/2026/11/threatsday-gpt-62-jailbreak-flaws.html",
-   "source": "The Hacker News",
-   "published": "2026-11-19T18:47:58Z"
   },
   {
    "title": "Elecbrakes EB2, VM1, ELBC2000",
