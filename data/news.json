@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "title": "Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
+   "source": "BleepingComputer",
+   "published": "2026-11-22T18:45:37Z"
+  },
+  {
+   "title": "A brief history of syslog timestamps, (Sun, Nov 22nd)",
+   "link": "https://isc.sans.edu/diary/rss/33530",
+   "source": "SANS ISC",
+   "published": "2026-11-22T18:40:18Z"
+  },
+  {
+   "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
+   "link": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
+   "source": "BleepingComputer",
+   "published": "2026-11-22T15:43:04Z"
+  },
+  {
+   "title": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
+   "link": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
+   "source": "BleepingComputer",
+   "published": "2026-11-22T15:15:25Z"
+  },
+  {
    "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
    "link": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
    "source": "The Hacker News",
@@ -181,24 +205,6 @@
    "published": "2026-11-20T02:00:02Z"
   },
   {
-   "title": "VMware patches vCenter zero-day exploited in attacks since September",
-   "link": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
-   "source": "BleepingComputer",
-   "published": "2026-11-20T00:26:25Z"
-  },
-  {
-   "title": "Hackers steal data of 1.6 million SBC Medical Group customers",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers/",
-   "source": "BleepingComputer",
-   "published": "2026-11-19T22:25:42Z"
-  },
-  {
-   "title": "ASUS warns of critical hard-coded key flaw in Control Center Express",
-   "link": "https://www.bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express/",
-   "source": "BleepingComputer",
-   "published": "2026-11-19T21:15:59Z"
-  },
-  {
    "title": "Elecbrakes EB2, VM1, ELBC2000",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
    "source": "CISA Advisories",
@@ -335,12 +341,6 @@
    "link": "https://isc.sans.edu/diary/rss/33520",
    "source": "SANS ISC",
    "published": "2026-11-16T02:00:05Z"
-  },
-  {
-   "title": "YARA-X 1.23.0 Release, (Sun, Nov 15th)",
-   "link": "https://isc.sans.edu/diary/rss/33496",
-   "source": "SANS ISC",
-   "published": "2026-11-15T18:17:27Z"
   },
   {
    "title": "Who Runs the Ransomware Group Qilin?",
