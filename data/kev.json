@@ -1,7 +1,25 @@
 {
- "count": 1790,
- "catalogVersion": "2026.11.20",
+ "count": 1792,
+ "catalogVersion": "2026.11.23",
  "items": [
+  {
+   "cveID": "CVE-2026-133968",
+   "vendorProject": "Project MONAI",
+   "product": "MONAI Label",
+   "vulnerabilityName": "Project MONAI MONAI Label Path Traversal Vulnerability",
+   "dateAdded": "2026-11-23",
+   "dueDate": "2026-11-26",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-134624",
+   "vendorProject": "N-able",
+   "product": "MailAssure",
+   "vulnerabilityName": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
+   "dateAdded": "2026-11-23",
+   "dueDate": "2026-11-26",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-129448",
    "vendorProject": "Apache",
@@ -45,7 +63,7 @@
    "vulnerabilityName": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
    "dateAdded": "2026-11-18",
    "dueDate": "2026-11-21",
-   "ransomware": "Unknown"
+   "ransomware": "Known"
   },
   {
    "cveID": "CVE-2026-40217",
@@ -522,24 +540,6 @@
    "vulnerabilityName": "Zammad GmbH Zammad Improper Privilege Management Vulnerability",
    "dateAdded": "2026-10-02",
    "dueDate": "2026-10-05",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-102489",
-   "vendorProject": "Zammad GmbH",
-   "product": "Zammad",
-   "vulnerabilityName": "Zammad GmbH Zammad Session Fixation Vulnerability",
-   "dateAdded": "2026-10-02",
-   "dueDate": "2026-10-05",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-104286",
-   "vendorProject": "Fortinet",
-   "product": "FortiMail",
-   "vulnerabilityName": "Fortinet FortiMail Path Traversal Vulnerability",
-   "dateAdded": "2026-10-01",
-   "dueDate": "2026-10-04",
    "ransomware": "Unknown"
   }
  ]
