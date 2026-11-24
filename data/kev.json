@@ -1,7 +1,34 @@
 {
- "count": 1792,
- "catalogVersion": "2026.11.23",
+ "count": 1795,
+ "catalogVersion": "2026.11.24",
  "items": [
+  {
+   "cveID": "CVE-2026-132224",
+   "vendorProject": "Optimizely",
+   "product": "Web Experimentation",
+   "vulnerabilityName": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+   "dateAdded": "2026-11-24",
+   "dueDate": "2026-11-27",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-131914",
+   "vendorProject": "Idunno",
+   "product": "AntiCsrf",
+   "vulnerabilityName": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
+   "dateAdded": "2026-11-24",
+   "dueDate": "2026-11-27",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-132165",
+   "vendorProject": "Drupal",
+   "product": "Core",
+   "vulnerabilityName": "Drupal Core Remote Code Execution Vulnerability",
+   "dateAdded": "2026-11-24",
+   "dueDate": "2026-11-27",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-133968",
    "vendorProject": "Project MONAI",
@@ -513,33 +540,6 @@
    "vulnerabilityName": "ONLYOFFICE Docs Server Path Traversal Vulnerability",
    "dateAdded": "2026-10-08",
    "dueDate": "2026-10-11",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2015-3306",
-   "vendorProject": "ProFTPD",
-   "product": "ProFTPD",
-   "vulnerabilityName": "ProFTPD Improper Access Control Vulnerability",
-   "dateAdded": "2026-10-08",
-   "dueDate": "2026-10-11",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-88779",
-   "vendorProject": "Citrix",
-   "product": "NetScaler",
-   "vulnerabilityName": "Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
-   "dateAdded": "2026-10-04",
-   "dueDate": "2026-10-07",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-102490",
-   "vendorProject": "Zammad GmbH",
-   "product": "Zammad",
-   "vulnerabilityName": "Zammad GmbH Zammad Improper Privilege Management Vulnerability",
-   "dateAdded": "2026-10-02",
-   "dueDate": "2026-10-05",
    "ransomware": "Unknown"
   }
  ]
