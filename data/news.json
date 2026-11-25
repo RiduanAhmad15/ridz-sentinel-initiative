@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "title": "Hackers reportedly breached CIA intelligence analysis system",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
+   "source": "BleepingComputer",
+   "published": "2026-11-25T07:45:03Z"
+  },
+  {
+   "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+   "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
+   "source": "The Hacker News",
+   "published": "2026-11-25T06:50:19Z"
+  },
+  {
+   "title": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
+   "link": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
+   "source": "The Hacker News",
+   "published": "2026-11-25T06:37:06Z"
+  },
+  {
+   "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
+   "link": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
+   "source": "The Hacker News",
+   "published": "2026-11-25T06:21:12Z"
+  },
+  {
+   "title": "ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, (Wed, Nov 25th)",
+   "link": "https://isc.sans.edu/diary/rss/33554",
+   "source": "SANS ISC",
+   "published": "2026-11-25T02:00:03Z"
+  },
+  {
    "title": "Rackspace shuts down Spot cloud platform after security breach",
    "link": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/",
    "source": "BleepingComputer",
@@ -181,12 +211,6 @@
    "published": "2026-11-23T19:42:20Z"
   },
   {
-   "title": "Spanish LaLiga confirms hackers stole soccer fans’ personal data",
-   "link": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
-   "source": "BleepingComputer",
-   "published": "2026-11-23T18:38:40Z"
-  },
-  {
    "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
    "link": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
    "source": "The Hacker News",
@@ -197,24 +221,6 @@
    "link": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
    "source": "The Hacker News",
    "published": "2026-11-23T15:10:48Z"
-  },
-  {
-   "title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
-   "link": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-   "source": "The Hacker News",
-   "published": "2026-11-23T13:22:20Z"
-  },
-  {
-   "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-   "source": "The Hacker News",
-   "published": "2026-11-23T12:41:04Z"
-  },
-  {
-   "title": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
-   "link": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
-   "source": "The Hacker News",
-   "published": "2026-11-23T12:28:09Z"
   },
   {
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
@@ -335,12 +341,6 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
    "source": "CISA Advisories",
    "published": "2026-11-17T12:00:00Z"
-  },
-  {
-   "title": "A phishing page interested in MX records, (Tue, Nov 17th)",
-   "link": "https://isc.sans.edu/diary/rss/33526",
-   "source": "SANS ISC",
-   "published": "2026-11-17T10:56:38Z"
   },
   {
    "title": "Who Runs the Ransomware Group Qilin?",
