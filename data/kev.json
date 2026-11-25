@@ -1,7 +1,97 @@
 {
- "count": 1795,
- "catalogVersion": "2026.11.24",
+ "count": 1805,
+ "catalogVersion": "2026.11.25",
  "items": [
+  {
+   "cveID": "CVE-2026-103406",
+   "vendorProject": "Hewlett Packard Enterprise (HPE)",
+   "product": "Juniper Session Smart Conductor and Session Smart Router",
+   "vulnerabilityName": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+   "dateAdded": "2026-11-25",
+   "dueDate": "2026-11-28",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-133469",
+   "vendorProject": "Vates",
+   "product": "Xen Orchestra",
+   "vulnerabilityName": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+   "dateAdded": "2026-11-25",
+   "dueDate": "2026-11-28",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2025-41450",
+   "vendorProject": "Danfoss",
+   "product": "AK-SM 800A Series",
+   "vulnerabilityName": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+   "dateAdded": "2026-11-25",
+   "dueDate": "2026-12-09",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2023-25914",
+   "vendorProject": "Danfoss",
+   "product": "AK-SM 800A Series",
+   "vulnerabilityName": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+   "dateAdded": "2026-11-25",
+   "dueDate": "2026-11-28",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2023-25915",
+   "vendorProject": "Danfoss",
+   "product": "AK-SM 800A Series",
+   "vulnerabilityName": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+   "dateAdded": "2026-11-25",
+   "dueDate": "2026-11-28",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-133324",
+   "vendorProject": "Mitel",
+   "product": "MiCollab",
+   "vulnerabilityName": "Mitel MiCollab Not Failing Securely Vulnerability",
+   "dateAdded": "2026-11-25",
+   "dueDate": "2026-11-28",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-133275",
+   "vendorProject": "Mitel",
+   "product": "MiCollab",
+   "vulnerabilityName": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "dateAdded": "2026-11-25",
+   "dueDate": "2026-11-28",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-133311",
+   "vendorProject": "Mitel",
+   "product": "MiCollab",
+   "vulnerabilityName": "Mitel MiCollab Weak Authentication Vulnerability",
+   "dateAdded": "2026-11-25",
+   "dueDate": "2026-12-09",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-133303",
+   "vendorProject": "Mitel",
+   "product": "MiCollab",
+   "vulnerabilityName": "Mitel MiCollab XML Injection Vulnerability",
+   "dateAdded": "2026-11-25",
+   "dueDate": "2026-11-28",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-133323",
+   "vendorProject": "Mitel",
+   "product": "MiCollab",
+   "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+   "dateAdded": "2026-11-25",
+   "dueDate": "2026-11-28",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-132224",
    "vendorProject": "Optimizely",
@@ -450,96 +540,6 @@
    "vulnerabilityName": "Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability",
    "dateAdded": "2026-10-15",
    "dueDate": "2026-10-18",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-105134",
-   "vendorProject": "Ahsay",
-   "product": "AhsayCBS",
-   "vulnerabilityName": "Ahsay AhsayCBS Command Injection Vulnerability",
-   "dateAdded": "2026-10-14",
-   "dueDate": "2026-10-17",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-76519",
-   "vendorProject": "Cisco",
-   "product": "Secure Email Gateway",
-   "vulnerabilityName": "Cisco Secure Email Gateway Relative Path Traversal Vulnerability",
-   "dateAdded": "2026-10-14",
-   "dueDate": "2026-10-17",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-105133",
-   "vendorProject": "Ahsay",
-   "product": "AhsayCBS",
-   "vulnerabilityName": "Ahsay AhsayCBS Improper Authentication Vulnerability",
-   "dateAdded": "2026-10-14",
-   "dueDate": "2026-10-17",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-0322",
-   "vendorProject": "Palo Alto Networks",
-   "product": "PAN-OS",
-   "vulnerabilityName": "Palo Alto Networks PAN-OS Code Injection Vulnerability",
-   "dateAdded": "2026-10-14",
-   "dueDate": "2026-10-17",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-104935",
-   "vendorProject": "Ivanti",
-   "product": "Connect Secure",
-   "vulnerabilityName": "Ivanti Connect Secure Authentication Bypass by Spoofing Vulnerability",
-   "dateAdded": "2026-10-13",
-   "dueDate": "2026-10-16",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-96951",
-   "vendorProject": "Microsoft",
-   "product": "Windows",
-   "vulnerabilityName": "Microsoft Windows Command Injection Vulnerability",
-   "dateAdded": "2026-10-13",
-   "dueDate": "2026-10-16",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2015-5477",
-   "vendorProject": "ISC",
-   "product": "BIND",
-   "vulnerabilityName": "ISC BIND Data Processing Errors Vulnerability",
-   "dateAdded": "2026-10-08",
-   "dueDate": "2026-10-11",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2016-3081",
-   "vendorProject": "Apache",
-   "product": "Struts",
-   "vulnerabilityName": "Apache Struts Command Injection Vulnerability",
-   "dateAdded": "2026-10-08",
-   "dueDate": "2026-10-11",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2023-22894",
-   "vendorProject": "Strapi",
-   "product": "Strapi",
-   "vulnerabilityName": "Strapi Cleartext Storage of Sensitive Information Vulnerability",
-   "dateAdded": "2026-10-08",
-   "dueDate": "2026-10-11",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2021-3199",
-   "vendorProject": "ONLYOFFICE",
-   "product": "Docs",
-   "vulnerabilityName": "ONLYOFFICE Docs Server Path Traversal Vulnerability",
-   "dateAdded": "2026-10-08",
-   "dueDate": "2026-10-11",
    "ransomware": "Unknown"
   }
  ]
