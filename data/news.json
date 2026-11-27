@@ -1,6 +1,96 @@
 {
  "items": [
   {
+   "title": "pCloud confirms password manager hack after suspicious login alerts",
+   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+   "source": "BleepingComputer",
+   "published": "2026-11-27T19:26:04Z"
+  },
+  {
+   "title": "New Boston Scientific data breach exposes personal, medical info",
+   "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+   "source": "BleepingComputer",
+   "published": "2026-11-27T18:57:42Z"
+  },
+  {
+   "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+   "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+   "source": "BleepingComputer",
+   "published": "2026-11-27T17:06:13Z"
+  },
+  {
+   "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+   "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+   "source": "The Hacker News",
+   "published": "2026-11-27T16:36:11Z"
+  },
+  {
+   "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+   "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+   "source": "BleepingComputer",
+   "published": "2026-11-27T15:09:40Z"
+  },
+  {
+   "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
+   "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
+   "source": "BleepingComputer",
+   "published": "2026-11-27T15:00:10Z"
+  },
+  {
+   "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
+   "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
+   "source": "BleepingComputer",
+   "published": "2026-11-27T14:22:06Z"
+  },
+  {
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "published": "2026-11-27T12:00:00Z"
+  },
+  {
+   "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+   "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+   "source": "The Hacker News",
+   "published": "2026-11-27T11:49:34Z"
+  },
+  {
+   "title": "Microsoft removes WSUS server role in Windows Server 2028",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
+   "source": "BleepingComputer",
+   "published": "2026-11-27T11:18:36Z"
+  },
+  {
+   "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
+   "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
+   "source": "The Hacker News",
+   "published": "2026-11-27T10:32:18Z"
+  },
+  {
+   "title": "Drupal warns of new site takeover flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-11-27T10:10:15Z"
+  },
+  {
+   "title": "SAP confirms security incident after suspicious GitHub activity",
+   "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+   "source": "BleepingComputer",
+   "published": "2026-11-27T09:56:36Z"
+  },
+  {
+   "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
+   "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+   "source": "The Hacker News",
+   "published": "2026-11-27T09:29:30Z"
+  },
+  {
+   "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
+   "source": "BleepingComputer",
+   "published": "2026-11-27T09:08:16Z"
+  },
+  {
    "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
    "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
    "source": "BleepingComputer",
@@ -55,12 +145,6 @@
    "published": "2026-11-26T15:13:41Z"
   },
   {
-   "title": "SYS010 malware abuses browser management to spy on Gmail, Outlook",
-   "link": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/",
-   "source": "BleepingComputer",
-   "published": "2026-11-26T11:50:17Z"
-  },
-  {
    "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
    "link": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
    "source": "The Hacker News",
@@ -91,42 +175,6 @@
    "published": "2026-11-26T03:48:52Z"
   },
   {
-   "title": "Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/",
-   "source": "BleepingComputer",
-   "published": "2026-11-25T22:05:09Z"
-  },
-  {
-   "title": "1Password customer data stolen after employee GitHub account breach",
-   "link": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
-   "source": "BleepingComputer",
-   "published": "2026-11-25T21:33:33Z"
-  },
-  {
-   "title": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
-   "source": "BleepingComputer",
-   "published": "2026-11-25T19:39:31Z"
-  },
-  {
-   "title": "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/",
-   "source": "BleepingComputer",
-   "published": "2026-11-25T16:13:40Z"
-  },
-  {
-   "title": "More Pentests Without More Pentesters: Where AI Safely Helps",
-   "link": "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/",
-   "source": "BleepingComputer",
-   "published": "2026-11-25T15:00:10Z"
-  },
-  {
-   "title": "InfraTrust warns of exploited supply chain flaws in network appliances",
-   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/",
-   "source": "BleepingComputer",
-   "published": "2026-11-25T15:00:00Z"
-  },
-  {
    "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
    "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
    "source": "The Hacker News",
@@ -143,48 +191,6 @@
    "link": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
    "source": "CISA Advisories",
    "published": "2026-11-25T12:00:00Z"
-  },
-  {
-   "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-   "link": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-   "source": "The Hacker News",
-   "published": "2026-11-25T11:51:48Z"
-  },
-  {
-   "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-   "link": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-   "source": "The Hacker News",
-   "published": "2026-11-25T11:23:26Z"
-  },
-  {
-   "title": "Microsoft fixes Microsoft 365 bug blocking access to Office apps",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/",
-   "source": "BleepingComputer",
-   "published": "2026-11-25T11:16:32Z"
-  },
-  {
-   "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-   "link": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-   "source": "The Hacker News",
-   "published": "2026-11-25T10:43:07Z"
-  },
-  {
-   "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-   "source": "BleepingComputer",
-   "published": "2026-11-25T10:10:20Z"
-  },
-  {
-   "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-   "link": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-   "source": "The Hacker News",
-   "published": "2026-11-25T09:06:59Z"
-  },
-  {
-   "title": "Microsoft confirms authentication issues after November updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-   "source": "BleepingComputer",
-   "published": "2026-11-25T09:02:57Z"
   },
   {
    "title": "ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, (Wed, Nov 25th)",
@@ -265,6 +271,12 @@
    "published": "2026-11-20T02:00:02Z"
   },
   {
+   "title": "libumqtt",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
+   "source": "CISA Advisories",
+   "published": "2026-11-19T12:00:00Z"
+  },
+  {
    "title": "Elecbrakes EB2, VM1, ELBC2000",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
    "source": "CISA Advisories",
@@ -273,12 +285,6 @@
   {
    "title": "Autonomy Logic OpenPLC Runtime",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
-   "source": "CISA Advisories",
-   "published": "2026-11-19T12:00:00Z"
-  },
-  {
-   "title": "libumqtt",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
    "source": "CISA Advisories",
    "published": "2026-11-19T12:00:00Z"
   },
@@ -319,26 +325,20 @@
    "published": "2026-11-18T02:00:03Z"
   },
   {
-   "title": "Siemens Industrial Software Products",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
+   "title": "Siemens SIMATIC",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08",
    "source": "CISA Advisories",
    "published": "2026-11-17T12:00:00Z"
   },
   {
-   "title": "Dorsett Controls InfoScan",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
+   "title": "Siemens ROS#",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06",
    "source": "CISA Advisories",
    "published": "2026-11-17T12:00:00Z"
   },
   {
-   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "source": "CISA Advisories",
-   "published": "2026-11-17T12:00:00Z"
-  },
-  {
-   "title": "Siemens Mendix Studio Pro",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
+   "title": "Siemens Simcenter Femap",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
    "source": "CISA Advisories",
    "published": "2026-11-17T12:00:00Z"
   }

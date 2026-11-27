@@ -1,7 +1,34 @@
 {
- "count": 1805,
- "catalogVersion": "2026.11.25",
+ "count": 1808,
+ "catalogVersion": "2026.11.27",
  "items": [
+  {
+   "cveID": "CVE-2026-120705",
+   "vendorProject": "OSGeo",
+   "product": "GeoServer",
+   "vulnerabilityName": "OSGeo GeoServer XML Injection Vulnerability",
+   "dateAdded": "2026-11-27",
+   "dueDate": "2026-11-30",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-129243",
+   "vendorProject": "OSGeo",
+   "product": "GeoServer",
+   "vulnerabilityName": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+   "dateAdded": "2026-11-27",
+   "dueDate": "2026-11-30",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-136716",
+   "vendorProject": "Drupal",
+   "product": "Core",
+   "vulnerabilityName": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+   "dateAdded": "2026-11-27",
+   "dueDate": "2026-11-30",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-103406",
    "vendorProject": "Hewlett Packard Enterprise (HPE)",
@@ -513,33 +540,6 @@
    "vulnerabilityName": "Siemens Software Center Uncontrolled Search Path Element Vulnerability",
    "dateAdded": "2026-10-20",
    "dueDate": "2026-11-03",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-102764",
-   "vendorProject": "BeyondTrust",
-   "product": "Remote Support",
-   "vulnerabilityName": "BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability",
-   "dateAdded": "2026-10-16",
-   "dueDate": "2026-10-19",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2025-61624",
-   "vendorProject": "Fortinet",
-   "product": "Multiple Products",
-   "vulnerabilityName": "Fortinet Multiple Products Path Traversal Vulnerability",
-   "dateAdded": "2026-10-16",
-   "dueDate": "2026-10-19",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-21589",
-   "vendorProject": "Atlassian",
-   "product": "Multiple Products",
-   "vulnerabilityName": "Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability",
-   "dateAdded": "2026-10-15",
-   "dueDate": "2026-10-18",
    "ransomware": "Unknown"
   }
  ]
