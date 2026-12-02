@@ -4,14 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Risk Statement Builder — Ridz' // THE SENTINEL INITIATIVE</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#050c1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%9D%84%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <main>
-  <div class="kicker">Tool 01</div>
-  <h1>🧱 Risk Statement Builder</h1>
-  <p class="muted" style="max-width:75ch">Snap the blocks together: <b>Asset → Threat → Vulnerability → Impact → Consequence</b>. Add STRIDE-LM, MITRE ATT&amp;CK and CVE references, then rate it on a 5×5 matrix. The statement updates as you type.</p>
+  <div class="page-head">
+  <span class="kicker">Tool 01 · Risk statement</span>
+  <h1>Risk Statement Builder</h1>
+  <p class="lead">Work through <b>Asset → Threat → Vulnerability → Impact → Consequence</b>. Add STRIDE-LM, an ATT&amp;CK attack path and CVE references, then rate it on a 5×5 matrix. The statement updates as you type.</p>
+  </div>
   <div id="edit-note"></div>
 
   <div class="builder" style="margin-top:20px">
@@ -44,6 +49,15 @@
         <label for="tech">MITRE ATT&amp;CK technique <span class="muted small">(filtered by STRIDE-LM)</span></label>
         <select id="tech"><option value="">Add a technique…</option></select>
         <div class="chips" id="tech-on"></div>
+        <label>Attack path <span class="muted small">(kill-chain sequence from the ATT&amp;CK Map)</span></label>
+        <div class="path" id="apath"></div>
+        <div class="row" style="gap:8px; margin-top:10px">
+          <a class="btn sm" href="map.html" id="openMap">Open ATT&amp;CK Map →</a>
+          <button class="btn sm" type="button" id="importPath">Import current map path</button>
+          <button class="btn sm ghost" type="button" id="pathFromTech">Build path from techniques</button>
+          <button class="btn sm danger" type="button" id="clearPath">Clear path</button>
+        </div>
+        <div class="checks" style="margin-top:8px"><label><input type="checkbox" id="pathInStmt" checked> Include the attack path in the statement</label></div>
       </div>
 
       <!-- 3 VULNERABILITY -->
@@ -111,7 +125,7 @@
         <div class="statement" id="out" style="margin-top:12px" aria-live="polite"></div>
         <ul class="meta-list" id="meta"></ul>
         <div class="row" style="gap:8px">
-          <button class="btn primary" id="save" type="button">💾 Save to register</button>
+          <button class="btn primary" id="save" type="button">Save to register</button>
           <button class="btn" id="copy" type="button">Copy</button>
           <button class="btn" id="md" type="button">Export .md</button>
           <button class="btn danger" id="reset" type="button">Reset</button>
@@ -126,11 +140,11 @@
 (async () => {
   const S = Sentinel; S.mountChrome("builder");
   const $ = id => document.getElementById(id);
-  const state = { stride: [], techniques: [], cves: [], id: null, created: null };
+  const state = { stride: [], techniques: [], cves: [], attackPath: [], id: null, created: null };
 
   const [attack, cves] = await Promise.all([
     S.loadJSON("data/attack-lite.json", { items: [] }),
-    S.loadJSON("data/cves.json", { items: [] }),
+    S.data("cves.json", { items: [] }),
   ]);
   const techById = Object.fromEntries(attack.items.map(t => [t.id, t]));
   const cveById = Object.fromEntries(cves.items.map(c => [c.id, c]));
@@ -169,6 +183,9 @@
       const c = cveById[id]; return chip(`✕ ${id}${c ? ` · CVSS ${c.score}${c.kev ? " · KEV" : ""}` : ""}`, true, id);
     }).join("");
   }
+  function renderAPath() {
+    $("apath").innerHTML = S.renderPath(state.attackPath, { empty: "No attack path yet. Build one on the ATT&CK Map, or create one from the techniques above." });
+  }
   const fillChips = (el, list) => $(el).innerHTML = list.map(t => chip(t)).join("");
   fillChips("vuln-sugg", VULN_SUGG); fillChips("impact-sugg", IMPACT_SUGG); fillChips("cons-sugg", CONS_SUGG);
   $("cveList").innerHTML = cves.items.map(c => `<option value="${c.id}">${S.esc(c.vendor)} ${S.esc(c.product)} (CVSS ${c.score})</option>`).join("");
@@ -201,6 +218,8 @@
       `there is a risk of ${threat ? b(strip(threat)) : ph("threat")}, ` +
       `resulting in ${impact ? b(listify(strip(impact))) : ph("impact")}. ` +
       `This may lead to ${cons ? b(listify(strip(cons))) : ph("consequence")}.`;
+    if (state.attackPath.length && $("pathInStmt").checked)
+      s += ` The anticipated attack path is: ${html ? S.esc(S.pathText(state.attackPath)) : S.pathText(state.attackPath)}.`;
     return s;
   }
   function current() {
@@ -208,7 +227,7 @@
     return {
       id: state.id || S.newId(), created: state.created || new Date().toISOString(), updated: new Date().toISOString(),
       asset: v("asset"), assetType: v("assetType"), stride: [...state.stride], threatSource: v("threatSource"),
-      threat: v("threat"), techniques: [...state.techniques], vuln: v("vuln"), cves: [...state.cves],
+      threat: v("threat"), techniques: [...state.techniques], attackPath: state.attackPath.map(x => ({ ...x })), vuln: v("vuln"), cves: [...state.cves],
       cia: [...document.querySelectorAll("#cia input:checked")].map(x => x.value), impact: v("impact"), consequence: v("cons"),
       L, I, score, rating: S.rating(score).label, owner: v("owner"), treatment: v("treat"), controls: v("ctrl"),
       opening: v("opening"), statement: compose(false),
@@ -222,6 +241,7 @@
     $("meta").innerHTML = [
       ["STRIDE-LM", r.stride.map(k => `${k} ${S.STRIDE[k].name}`).join(", ") || "—"],
       ["ATT&CK", r.techniques.join(", ") || "—"],
+      ["Attack path", r.attackPath.length ? r.attackPath.map(x => x.id).join(" → ") : "—"],
       ["CVE", r.cves.join(", ") || "—"],
       ["CIA", r.cia.join(", ") || "—"],
       ["Source", r.threatSource || "—"],
@@ -237,16 +257,17 @@
       [["Asset", `${r.asset}${r.assetType ? ` (${r.assetType})` : ""}`], ["Threat source", r.threatSource], ["Threat", r.threat],
        ["STRIDE-LM", r.stride.map(k => `${k} – ${S.STRIDE[k].name}`).join(", ")],
        ["ATT&CK", r.techniques.map(id => `${id} ${techById[id]?.name || ""}`.trim()).join(", ")],
+       ["Attack path", S.pathText(r.attackPath || [])],
        ["Vulnerability", r.vuln], ["CVE", r.cves.join(", ")], ["CIA", r.cia.join(", ")], ["Impact", r.impact],
        ["Consequence", r.consequence], ["Likelihood", `${r.L} – ${S.LIKELIHOOD[r.L - 1]}`], ["Impact severity", `${r.I} – ${S.IMPACT[r.I - 1]}`],
        ["Rating", `${r.rating} (${r.score})`], ["Owner", r.owner], ["Treatment", r.treatment], ["Planned controls", r.controls]]
         .map(([a, b]) => `| ${a} | ${String(b || "—").replace(/\|/g, "\\|").replace(/\n/g, " ")} |`).join("\n") +
-      `\n\n_Generated with Ridz' // THE SENTINEL INITIATIVE_\n`;
+      `\n\n_Generated with Ridz' // THE SENTINEL INITIATIVE v${S.VERSION}_\n`;
   }
 
   function load(r) {
     state.id = r.id; state.created = r.created;
-    state.stride = r.stride || []; state.techniques = r.techniques || []; state.cves = r.cves || [];
+    state.stride = r.stride || []; state.techniques = r.techniques || []; state.cves = r.cves || []; state.attackPath = r.attackPath || [];
     for (const [id, key] of [["asset","asset"],["assetType","assetType"],["threatSource","threatSource"],["threat","threat"],["vuln","vuln"],
       ["impact","impact"],["cons","consequence"],["owner","owner"],["treat","treatment"],["ctrl","controls"],["opening","opening"]])
       if (r[key] != null) $(id).value = r[key];
@@ -270,6 +291,26 @@
   $("vuln-sugg").addEventListener("click", appendTo("vuln"));
   $("impact-sugg").addEventListener("click", appendTo("impact", ", "));
   $("cons-sugg").addEventListener("click", appendTo("cons", ", "));
+  function adoptPath(p) {
+    state.attackPath = p.map(x => ({ ...x }));
+    p.forEach(x => { if (!state.techniques.includes(x.id)) state.techniques.push(x.id); });
+    renderAPath(); renderTech(); render();
+  }
+  $("importPath").addEventListener("click", () => {
+    const p = S.getPath(); if (!p.length) return S.toast("The ATT&CK Map has no path yet");
+    adoptPath(p); S.toast(`Imported ${p.length}-step attack path`);
+  });
+  $("pathFromTech").addEventListener("click", () => {
+    if (!state.techniques.length) return S.toast("Attach techniques first");
+    const order = S.TACTICS.map(t => t.name);
+    const p = state.techniques.map(id => techById[id]).filter(Boolean)
+      .map(t => ({ id: t.id, name: t.name, tactic: t.tactics.slice().sort((a, b) => order.indexOf(a) - order.indexOf(b))[0], note: "" }))
+      .sort((a, b) => order.indexOf(a.tactic) - order.indexOf(b.tactic));
+    adoptPath(p); S.toast("Path ordered by kill chain");
+  });
+  $("clearPath").addEventListener("click", () => { state.attackPath = []; renderAPath(); render(); });
+  $("pathInStmt").addEventListener("change", render);
+  $("openMap").addEventListener("click", () => { if (state.attackPath.length) S.setPath(state.attackPath); });
   $("tech").addEventListener("change", e => {
     const id = e.target.value; if (id && !state.techniques.includes(id)) state.techniques.push(id);
     e.target.value = ""; renderTech(); render();
@@ -310,9 +351,9 @@
   });
   $("md").addEventListener("click", () => { const r = current(); S.download(`${r.id}.md`, toMarkdown(r), "text/markdown"); });
   $("reset").addEventListener("click", () => {
-    $("f").reset(); Object.assign(state, { stride: [], techniques: [], cves: [], id: null, created: null });
+    $("f").reset(); Object.assign(state, { stride: [], techniques: [], cves: [], attackPath: [], id: null, created: null });
     $("L").value = 3; $("I").value = 3; $("edit-note").innerHTML = "";
-    history.replaceState(null, "", "builder.html"); renderStride(); renderTech(); renderCves(); render();
+    history.replaceState(null, "", "builder.html"); renderStride(); renderTech(); renderCves(); renderAPath(); render();
   });
 
   /* ---------- URL params: ?edit=ID  ?cve=CVE-…  ?tech=T1566 ---------- */
@@ -321,7 +362,8 @@
     const r = S.getRisks().find(x => x.id === editId);
     if (r) { load(r); $("edit-note").innerHTML = `<div class="notice">Editing <span class="mono">${S.esc(r.id)}</span> — saving will update it in your register.</div>`; }
   }
-  renderStride(); renderTech(); renderCves();
+  renderStride(); renderTech(); renderCves(); renderAPath();
+  if (S.qs("path") && S.getPath().length) { adoptPath(S.getPath()); S.toast("Attack path imported from the ATT&CK Map"); }
   if (S.qs("cve")) linkCve(S.qs("cve"));
   if (S.qs("tech") && techById[S.qs("tech")]) { state.techniques.push(S.qs("tech")); renderTech(); }
   render();

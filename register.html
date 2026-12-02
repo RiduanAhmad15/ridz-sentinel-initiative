@@ -4,14 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Risk Register — Ridz' // THE SENTINEL INITIATIVE</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#050c1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%9D%84%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <main>
-  <div class="kicker">Tool 02</div>
-  <h1>📋 Risk Register</h1>
-  <p class="muted">Saved in this browser only. Export to back up or share; import to restore.</p>
+  <div class="page-head">
+  <span class="kicker">Tool 04 · Register</span>
+  <h1>Risk Register</h1>
+  <p class="lead">Saved in this browser only. Export to back up or share; import to restore.</p>
+  </div>
 
   <div class="grid" style="grid-template-columns: minmax(0,1fr) 320px; align-items:start" id="layout">
     <div class="panel">
@@ -80,7 +85,9 @@
         <td class="mono small">${S.esc(r.id)}<div class="desc">${S.fmtDate(r.updated)}</div></td>
         <td><b>${S.esc(r.asset)}</b><div class="desc">${S.esc(r.statement)}</div>
           <div class="chips">${(r.techniques || []).map(t => `<span class="badge b-info">${S.esc(t)}</span>`).join("")}
-          ${(r.cves || []).map(c => `<span class="badge b-kev">${S.esc(c)}</span>`).join("")}</div></td>
+          ${(r.cves || []).map(c => `<span class="badge b-kev">${S.esc(c)}</span>`).join("")}</div>
+          ${(r.attackPath || []).length ? `<div class="desc mono">Path: ${S.esc(r.attackPath.map(x => x.id).join(" → "))}
+            <a href="#" data-map="${S.esc(r.id)}">open on map</a></div>` : ""}</td>
         <td><span class="badge b-solid ${rt.cls}">${rt.label}</span><div class="desc mono">${r.L}×${r.I}=${r.score}</div></td>
         <td class="mono">${(r.stride || []).join(" ") || "—"}</td>
         <td>${S.esc(r.treatment || "—")}<div class="desc">${S.esc(r.owner || "")}</div></td>
@@ -114,13 +121,15 @@
     sortDir = sortK === k ? -sortDir : (k === "score" ? -1 : 1); sortK = k; render();
   });
   $("rows").addEventListener("click", e => {
+    const m = e.target.closest("[data-map]");
+    if (m) { e.preventDefault(); const r = S.getRisks().find(x => x.id === m.dataset.map); if (r) { S.setPath(r.attackPath); location.href = "map.html"; } return; }
     const id = e.target.closest("[data-del]")?.dataset.del; if (!id) return;
     if (confirm(`Delete ${id}? This cannot be undone unless you have an export.`)) { S.deleteRisk(id); S.toast(`Deleted ${id}`); render(); }
   });
   $("exJson").addEventListener("click", () => S.download("sentinel-risk-register.json", JSON.stringify(S.getRisks(), null, 2), "application/json"));
   $("exCsv").addEventListener("click", () => {
-    const cols = ["id", "asset", "assetType", "threatSource", "threat", "stride", "techniques", "vuln", "cves", "cia", "impact", "consequence", "L", "I", "score", "rating", "owner", "treatment", "controls", "statement", "updated"];
-    const cell = x => `"${String(Array.isArray(x) ? x.join("; ") : x ?? "").replace(/"/g, '""')}"`;
+    const cols = ["id", "asset", "assetType", "threatSource", "threat", "stride", "techniques", "attackPath", "vuln", "cves", "cia", "impact", "consequence", "L", "I", "score", "rating", "owner", "treatment", "controls", "statement", "updated"];
+    const cell = x => `"${String(Array.isArray(x) ? x.map(y => typeof y === "object" ? `${y.tactic}: ${y.id} ${y.name}` : y).join(Array.isArray(x) && typeof x[0] === "object" ? " -> " : "; ") : x ?? "").replace(/"/g, '""')}"`;
     S.download("sentinel-risk-register.csv", [cols.join(","), ...S.getRisks().map(r => cols.map(c => cell(r[c])).join(","))].join("\r\n"), "text/csv");
   });
   $("imp").addEventListener("change", async e => {

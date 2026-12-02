@@ -1,9 +1,10 @@
 name: Update threat feeds & deploy
+# v1.5.0 — GitHub engine. The Cloudflare Worker (worker/index.js) is the second engine; the site uses whichever is fresher.
 
 on:
   schedule:
-    - cron: "17 */6 * * *"
-  workflow_dispatch: {}
+    - cron: "17 */6 * * *"     # every 6 hours (UTC)
+  workflow_dispatch: {}          # "Run workflow" button
   push:
     branches: [main]
 
@@ -19,25 +20,29 @@ concurrency:
 jobs:
   update-and-deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
       - name: Fetch CVE, KEV, EPSS and news
         env:
-          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}   # optional
         run: python scripts/fetch_feeds.py
 
       - name: Commit updated data
         run: |
           git config user.name  "sentinel-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git stash --include-untracked -- data/ || true
+          git pull --rebase || true
+          git stash pop || true
           git add data/
           if git diff --cached --quiet; then
             echo "No data changes."
@@ -47,7 +52,7 @@ jobs:
           fi
 
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: .
       - id: deploy

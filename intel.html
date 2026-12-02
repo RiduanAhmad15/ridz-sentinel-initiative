@@ -4,20 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Threat Intel — Ridz' // THE SENTINEL INITIATIVE</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#050c1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%9D%84%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <main>
-  <div class="kicker">Tool 03</div>
-  <h1>👾 Threat Intel</h1>
-  <p class="muted">Recent high/critical CVEs from NVD, CISA's Known Exploited Vulnerabilities (KEV) catalogue, FIRST EPSS exploit-likelihood scores, and security headlines. Refreshed automatically every 6 hours. <span class="mono small" id="updated"></span></p>
-  <div id="sample-note"></div>
+  <div class="page-head">
+    <span class="kicker">Tool 03 · Threat intelligence</span>
+    <h1>Threat Intel</h1>
+    <p class="lead">Recent high and critical CVEs from NVD, CISA's Known Exploited Vulnerabilities (KEV) catalogue, FIRST EPSS exploit-likelihood scores, a Vendor Watch across major products, and security headlines.</p>
+    <div class="muted small mono" id="updated"></div>
+  </div>
+  <div id="note"></div>
 
   <div class="tabs" role="tablist">
-    <button data-tab="cve" class="on">CVEs</button>
-    <button data-tab="kev">CISA KEV</button>
-    <button data-tab="news">News</button>
+    <button data-tab="cve" class="on">CVEs<span class="count" id="n-cve"></span></button>
+    <button data-tab="vendors">Vendor Watch<span class="count" id="n-ven"></span></button>
+    <button data-tab="kev">CISA KEV<span class="count" id="n-kev"></span></button>
+    <button data-tab="news">News<span class="count" id="n-news"></span></button>
   </div>
 
   <section id="tab-cve" class="panel">
@@ -30,6 +37,18 @@
     <div class="table-wrap"><table>
       <thead><tr><th>CVE</th><th>Affected / description</th><th>CVSS</th><th>EPSS</th><th></th></tr></thead>
       <tbody id="cveRows"></tbody></table></div>
+  </section>
+
+  <section id="tab-vendors" hidden>
+    <div class="panel tight" style="margin-bottom:14px">
+      <div class="row" style="align-items:end">
+        <div style="flex:2 1 220px"><label for="vq" style="margin-top:0">Find a vendor</label><input id="vq" type="search" placeholder="F5, Check Point, MongoDB, VMware, Cisco, Windows, IBM, Drupal…"></div>
+        <div><label for="vsort" style="margin-top:0">Sort</label><select id="vsort"><option value="risk">Most exploited first</option><option value="cves">Most recent CVEs</option><option value="name">A–Z</option></select></div>
+      </div>
+      <div class="hint">Recent CVEs = high/critical CVEs published in the last ~90 days (NVD). Exploited = entries in CISA KEV. Edit the list in <span class="mono">data/watchlist.json</span>.</div>
+    </div>
+    <div class="vendor-grid" id="vgrid"></div>
+    <div class="panel" id="vdetail" style="margin-top:16px" hidden></div>
   </section>
 
   <section id="tab-kev" class="panel" hidden>
@@ -50,24 +69,42 @@
 (async () => {
   const S = Sentinel; S.mountChrome("intel");
   const $ = id => document.getElementById(id);
-  const [meta, cves, kev, news] = await Promise.all([
-    S.loadJSON("data/meta.json", {}), S.loadJSON("data/cves.json", { items: [] }),
-    S.loadJSON("data/kev.json", { items: [] }), S.loadJSON("data/news.json", { items: [] }),
+  const src = await S.dataSource();
+  const [cves, kev, news, watch, vend] = await Promise.all([
+    S.data("cves.json", { items: [] }), S.data("kev.json", { items: [] }), S.data("news.json", { items: [] }),
+    S.loadJSON("data/watchlist.json", { vendors: [] }), S.data("vendors.json", null),
   ]);
-  $("updated").textContent = meta.updated ? `Last update: ${S.fmtDate(meta.updated)} (${S.ago(meta.updated)}).` : "";
-  if (meta.sample) $("sample-note").innerHTML = `<div class="notice">Sample data shown. Live feeds appear after the first run of the <span class="mono">Update threat feeds</span> GitHub Action.</div>`;
-  const failed = Object.entries(meta.sources || {}).filter(([, s]) => s !== "ok");
-  if (failed.length) $("sample-note").innerHTML += `<div class="notice">Some sources failed on the last refresh and are showing older data: ${failed.map(([k]) => S.esc(k)).join(", ")}</div>`;
+  const meta = src.meta || {};
+  $("updated").textContent = meta.updated ? `Source: ${src.engine} · last refresh ${S.fmtDate(meta.updated)} (${S.ago(meta.updated)})` : "";
+  if (meta.sample) $("note").innerHTML = `<div class="notice">Sample data shown. Live feeds appear after the first refresh.</div>`;
+  const failed = Object.entries(meta.sources || {}).filter(([, s]) => (s.status || s) === "failed").map(([k]) => k);
+  if (failed.length) $("note").innerHTML += `<div class="notice">Some sources failed on the last refresh and show older data: ${failed.map(S.esc).join(", ")}</div>`;
+
+  const kevIds = new Set([...(kev.items || []), ...(kev.watch || [])].map(k => k.cveID));
+  const vendors = (vend && vend.vendors) || S.vendorsFromFeeds(watch.vendors, cves.items, kev);
+  const allKev = [...new Map([...(kev.items || []), ...(kev.watch || [])].map(k => [k.cveID, k])).values()]
+    .sort((a, b) => String(b.dateAdded).localeCompare(String(a.dateAdded)));
+  $("n-cve").textContent = cves.items.length; $("n-ven").textContent = vendors.length;
+  $("n-kev").textContent = allKev.length; $("n-news").textContent = news.items.length;
 
   /* tabs */
+  const TABS = ["cve", "vendors", "kev", "news"];
   function show(tab) {
     document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
-    ["cve", "kev", "news"].forEach(t => $("tab-" + t).hidden = t !== tab);
+    TABS.forEach(t => $("tab-" + t).hidden = t !== tab);
   }
   document.querySelector(".tabs").addEventListener("click", e => {
-    const t = e.target.dataset.tab; if (t) { show(t); history.replaceState(null, "", "#" + t); }
+    const t = e.target.closest("button")?.dataset.tab; if (t) { show(t); history.replaceState(null, "", location.pathname + location.search + "#" + t); }
   });
-  if (["cve", "kev", "news"].includes(location.hash.slice(1))) show(location.hash.slice(1));
+  if (TABS.includes(location.hash.slice(1))) show(location.hash.slice(1));
+
+  const cveRow = c => `<tr>
+    <td class="mono"><a href="${S.esc(c.url || "https://nvd.nist.gov/vuln/detail/" + c.id)}" target="_blank" rel="noopener">${S.esc(c.id)}</a><div class="desc">${S.fmtDate(c.published)}</div>
+      ${c.kev || kevIds.has(c.id) ? '<span class="badge b-kev">KEV</span>' : ""}</td>
+    <td><b>${S.esc([c.vendor, c.product].filter(Boolean).join(" ") || "—")}</b><div class="desc">${S.esc(c.description)}</div></td>
+    <td><span class="badge ${S.cvssClass(c.score)}">${c.score} ${S.cvssLabel(c.score)}</span></td>
+    <td class="mono">${c.epss != null ? (c.epss * 100).toFixed(1) + "%" : "—"}</td>
+    <td><a class="btn sm" href="builder.html?cve=${encodeURIComponent(c.id)}">Use in builder</a></td></tr>`;
 
   /* CVEs */
   function renderCves() {
@@ -76,45 +113,87 @@
       .filter(c => c.score >= min && (!kevOnly || c.kev))
       .filter(c => !q || `${c.id} ${c.vendor} ${c.product} ${c.description}`.toLowerCase().includes(q))
       .sort((a, b) => k === "published" ? String(b.published).localeCompare(String(a.published)) : (b[k] ?? -1) - (a[k] ?? -1));
-    $("cveRows").innerHTML = list.length ? list.map(c => `<tr>
-      <td class="mono"><a href="${S.esc(c.url)}" target="_blank" rel="noopener">${S.esc(c.id)}</a><div class="desc">${S.fmtDate(c.published)}</div>
-        ${c.kev ? '<span class="badge b-kev">KEV</span>' : ""}</td>
-      <td><b>${S.esc([c.vendor, c.product].filter(Boolean).join(" ") || "—")}</b><div class="desc">${S.esc(c.description)}</div></td>
-      <td><span class="badge ${S.cvssClass(c.score)}">${c.score} ${S.cvssLabel(c.score)}</span></td>
-      <td class="mono">${c.epss != null ? (c.epss * 100).toFixed(1) + "%" : "—"}</td>
-      <td><a class="btn sm" href="builder.html?cve=${encodeURIComponent(c.id)}">🧱 Use</a></td></tr>`).join("")
-      : `<tr><td colspan="5" class="empty">No CVEs match.</td></tr>`;
+    $("cveRows").innerHTML = list.length ? list.slice(0, 400).map(cveRow).join("") : `<tr><td colspan="5" class="empty">No CVEs match.</td></tr>`;
   }
   ["q", "min", "sort", "kevOnly"].forEach(id => $(id).addEventListener("input", renderCves));
+
+  /* Vendor Watch */
+  let sel = S.qs("v");
+  const vScore = v => v.kev.length * 3 + v.cves.length;
+  function renderVendors() {
+    const q = $("vq").value.trim().toLowerCase(), so = $("vsort").value;
+    const list = vendors.filter(v => !q || v.name.toLowerCase().includes(q))
+      .sort((a, b) => so === "name" ? a.name.localeCompare(b.name) : so === "cves" ? b.cves.length - a.cves.length : vScore(b) - vScore(a));
+    const max = Math.max(1, ...vendors.map(vScore));
+    $("vgrid").innerHTML = list.map(v => {
+      const top = v.cves.reduce((m, c) => Math.max(m, c.score || 0), 0);
+      return `<button class="vendor ${sel === v.key ? "on" : ""}" data-k="${S.esc(v.key)}">
+        <div class="vn">${S.esc(v.name)} ${v.kev.length ? '<span class="badge b-kev">KEV</span>' : ""}</div>
+        <div class="nums"><div><b>${v.cves.length}</b><span>Recent CVEs</span></div><div><b>${v.kev.length}</b><span>Exploited</span></div>
+        <div><b class="${top ? S.cvssClass(top) : ""}">${top || "—"}</b><span>Max CVSS</span></div></div>
+        <div class="bar"><i style="width:${Math.round(vScore(v) / max * 100)}%"></i></div></button>`;
+    }).join("") || `<div class="empty">No vendors match.</div>`;
+    renderVendorDetail();
+  }
+  function renderVendorDetail() {
+    const v = vendors.find(x => x.key === sel), box = $("vdetail");
+    if (!v) { box.hidden = true; return; }
+    const w = (watch.vendors || []).find(x => x.key === v.key) || { nvd: v.name };
+    const term = encodeURIComponent(w.nvd || v.name);
+    box.hidden = false;
+    box.innerHTML = `<div class="section-head"><h2>${S.esc(v.name)}</h2>
+      <div class="row" style="gap:8px;flex:0 0 auto">
+        <a class="btn sm" target="_blank" rel="noopener" href="https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&search_type=all&query=${term}">Search NVD ↗</a>
+        <a class="btn sm" target="_blank" rel="noopener" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=${term}">Search CISA KEV ↗</a></div></div>
+      <h3>Known exploited (CISA KEV)</h3>
+      ${v.kev.length ? `<div class="table-wrap"><table><thead><tr><th>CVE</th><th>Product / vulnerability</th><th>Added</th><th>Ransomware</th><th></th></tr></thead><tbody>
+        ${v.kev.map(k => `<tr><td class="mono"><a href="https://nvd.nist.gov/vuln/detail/${S.esc(k.cveID)}" target="_blank" rel="noopener">${S.esc(k.cveID)}</a></td>
+          <td><b>${S.esc(k.product)}</b><div class="desc">${S.esc(k.vulnerabilityName || "")}</div></td><td class="mono">${S.fmtDate(k.dateAdded)}</td>
+          <td>${k.ransomware === "Known" ? '<span class="badge b-kev">Known</span>' : '<span class="dim small">Unknown</span>'}</td>
+          <td><a class="btn sm" href="builder.html?cve=${encodeURIComponent(k.cveID)}">Use</a></td></tr>`).join("")}</tbody></table></div>`
+        : `<p class="muted small">No KEV entries in the current window.</p>`}
+      <h3 style="margin-top:18px">Recent high / critical CVEs</h3>
+      ${v.cves.length ? `<div class="table-wrap"><table><thead><tr><th>CVE</th><th>Affected / description</th><th>CVSS</th><th>EPSS</th><th></th></tr></thead><tbody>${v.cves.map(cveRow).join("")}</tbody></table></div>`
+        : `<p class="muted small">No recent high/critical CVEs in the feed window.</p>`}`;
+    box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+  $("vgrid").addEventListener("click", e => {
+    const b = e.target.closest(".vendor"); if (!b) return;
+    sel = sel === b.dataset.k ? null : b.dataset.k;
+    history.replaceState(null, "", (sel ? "?v=" + encodeURIComponent(sel) : location.pathname) + "#vendors");
+    renderVendors();
+  });
+  $("vq").addEventListener("input", renderVendors); $("vsort").addEventListener("change", renderVendors);
 
   /* KEV */
   function renderKev() {
     const q = $("kq").value.trim().toLowerCase();
-    const list = kev.items.filter(x => !q || `${x.cveID} ${x.vendorProject} ${x.product} ${x.vulnerabilityName}`.toLowerCase().includes(q));
+    const list = allKev.filter(x => !q || `${x.cveID} ${x.vendorProject} ${x.product} ${x.vulnerabilityName}`.toLowerCase().includes(q));
     $("kevRows").innerHTML = list.length ? list.map(x => `<tr>
       <td class="mono"><a href="https://nvd.nist.gov/vuln/detail/${S.esc(x.cveID)}" target="_blank" rel="noopener">${S.esc(x.cveID)}</a></td>
       <td><b>${S.esc(x.vendorProject)} ${S.esc(x.product)}</b><div class="desc">${S.esc(x.vulnerabilityName)}</div></td>
       <td class="mono">${S.fmtDate(x.dateAdded)}</td><td class="mono">${S.fmtDate(x.dueDate)}</td>
-      <td>${x.ransomware === "Known" ? '<span class="badge b-kev">Known</span>' : '<span class="muted small">Unknown</span>'}</td>
-      <td><a class="btn sm" href="builder.html?cve=${encodeURIComponent(x.cveID)}">🧱 Use</a></td></tr>`).join("")
+      <td>${x.ransomware === "Known" ? '<span class="badge b-kev">Known</span>' : '<span class="dim small">Unknown</span>'}</td>
+      <td><a class="btn sm" href="builder.html?cve=${encodeURIComponent(x.cveID)}">Use</a></td></tr>`).join("")
       : `<tr><td colspan="6" class="empty">No KEV entries match.</td></tr>`;
   }
   $("kq").addEventListener("input", renderKev);
 
   /* News */
-  let src = "";
+  let nsrc = "";
   function renderNews() {
     const sources = [...new Set(news.items.map(n => n.source))];
-    $("srcChips").innerHTML = [`<button class="chip ${!src ? "on" : ""}" data-v="">All</button>`,
-      ...sources.map(s => `<button class="chip ${src === s ? "on" : ""}" data-v="${S.esc(s)}">${S.esc(s)}</button>`)].join("");
-    const list = news.items.filter(n => !src || n.source === src);
+    $("srcChips").innerHTML = [`<button class="chip ${!nsrc ? "on" : ""}" data-v="">All</button>`,
+      ...sources.map(s => `<button class="chip ${nsrc === s ? "on" : ""}" data-v="${S.esc(s)}">${S.esc(s)}</button>`)].join("");
+    const list = news.items.filter(n => !nsrc || n.source === nsrc);
     $("newsList").innerHTML = list.length ? list.map(n => `<li><span class="meta">${S.esc(n.source)} · ${S.fmtDate(n.published)} · ${S.ago(n.published)}</span>
       <a class="t" href="${S.esc(n.link)}" target="_blank" rel="noopener">${S.esc(n.title)}</a></li>`).join("")
-      : `<li class="empty">Headlines appear after the first feed update.</li>`;
+      : `<li class="empty">Headlines appear after the first feed refresh.</li>`;
   }
-  $("srcChips").addEventListener("click", e => { const c = e.target.closest(".chip"); if (c) { src = c.dataset.v; renderNews(); } });
+  $("srcChips").addEventListener("click", e => { const c = e.target.closest(".chip"); if (c) { nsrc = c.dataset.v; renderNews(); } });
 
-  renderCves(); renderKev(); renderNews();
+  renderCves(); renderVendors(); renderKev(); renderNews();
+  if (sel) show("vendors");
 })();
 </script>
 </body>

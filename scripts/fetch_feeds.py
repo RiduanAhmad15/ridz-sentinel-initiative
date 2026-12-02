@@ -7,6 +7,7 @@ Uses only the Python standard library. Writes:
   data/cves.json  - recent HIGH/CRITICAL CVEs from NVD, flagged with CISA KEV + FIRST EPSS
   data/kev.json   - latest additions to the CISA Known Exploited Vulnerabilities catalogue
   data/news.json  - security headlines (title + link only) from RSS/Atom feeds
+  data/vendors.json - Vendor Watch: recent high/critical CVEs + KEV entries per vendor in data/watchlist.json
   data/meta.json  - last update time and per-source status
 
 If a source fails, its previous file is kept so the site never goes blank.
@@ -32,6 +33,10 @@ CVE_MIN_SCORE = 7.0   # keep HIGH and CRITICAL only
 CVE_MAX = 300
 KEV_MAX = 60
 NEWS_DAYS = 14
+VENDOR_DAYS = 90      # Vendor Watch window for NVD keyword searches (NVD max 120)
+VENDOR_CVE_MAX = 20
+KEV_WATCH_YEARS = 3
+KEV_WATCH_PER_VENDOR = 25
 NEWS_PER_SOURCE = 15
 NEWS_MAX = 80
 
@@ -102,7 +107,28 @@ def fetch_kev():
         "dueDate": v.get("dueDate"),
         "ransomware": v.get("knownRansomwareCampaignUse", "Unknown"),
     } for v in vulns[:KEV_MAX]]
-    return {"count": len(vulns), "catalogVersion": data.get("catalogVersion"), "items": items}, all_ids, meta
+    return {"count": len(vulns), "catalogVersion": data.get("catalogVersion"), "items": items}, all_ids, meta, vulns
+
+
+def slim_kev(v):
+    return {"cveID": v.get("cveID"), "vendorProject": v.get("vendorProject"), "product": v.get("product"),
+            "vulnerabilityName": v.get("vulnerabilityName"), "dateAdded": v.get("dateAdded"),
+            "dueDate": v.get("dueDate"), "ransomware": v.get("knownRansomwareCampaignUse", "Unknown")}
+
+
+def matches(vendor, text):
+    t = (text or "").lower()
+    return any(m.lower() in t for m in vendor.get("match", [vendor["name"]]))
+
+
+def kev_for_vendors(watch, vulns):
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=365 * KEV_WATCH_YEARS)).strftime("%Y-%m-%d")
+    out = {}
+    for v in watch:
+        hits = [slim_kev(k) for k in vulns if k.get("dateAdded", "") >= cutoff
+                and matches(v, f"{k.get('vendorProject', '')} {k.get('product', '')}")]
+        out[v["key"]] = hits[:KEV_WATCH_PER_VENDOR]
+    return out
 
 
 # ---------------------------------------------------------------- NVD
@@ -127,15 +153,55 @@ def vendor_product(cve):
     return "", ""
 
 
+def slim_cve(c, kev_ids, kev_meta):
+    score, sev, vec = pick_cvss(c.get("metrics", {}))
+    if score is None:
+        return None
+    desc = next((d["value"] for d in c.get("descriptions", []) if d.get("lang") == "en"), "")
+    vendor, product = vendor_product(c)
+    cid = c.get("id")
+    if not vendor and cid in kev_meta:
+        vendor, product = kev_meta[cid].get("vendorProject", ""), kev_meta[cid].get("product", "")
+    return {
+        "id": cid, "published": (c.get("published") or "")[:19] + "Z",
+        "score": score, "severity": sev, "vector": vec,
+        "description": desc[:320] + ("…" if len(desc) > 320 else ""),
+        "vendor": vendor, "product": product,
+        "kev": cid in kev_ids, "epss": None,
+        "url": f"https://nvd.nist.gov/vuln/detail/{cid}",
+    }
+
+
+def nvd_headers():
+    key = os.environ.get("NVD_API_KEY", "").strip()
+    return ({"apiKey": key} if key else {}), (1 if key else 7)
+
+
+def fetch_vendor(v, kev_ids, kev_meta):
+    """Newest high/critical CVEs for one vendor via NVD keywordSearch (results come oldest-first, so read the tail)."""
+    headers, pause = nvd_headers()
+    end = datetime.now(timezone.utc)
+    start = end - timedelta(days=VENDOR_DAYS)
+    fmt = "%Y-%m-%dT%H:%M:%S.000"
+    base = {"keywordSearch": v.get("nvd") or v["name"], "pubStartDate": start.strftime(fmt), "pubEndDate": end.strftime(fmt)}
+    first = json.loads(get(f"{NVD_URL}?{urllib.parse.urlencode({**base, 'resultsPerPage': 1})}", headers=headers, timeout=90))
+    total = first.get("totalResults", 0)
+    if not total:
+        return []
+    time.sleep(pause)
+    per = 200
+    page = json.loads(get(f"{NVD_URL}?{urllib.parse.urlencode({**base, 'resultsPerPage': per, 'startIndex': max(0, total - per)})}",
+                          headers=headers, timeout=90))
+    out = [x for x in (slim_cve(r.get("cve", {}), kev_ids, kev_meta) for r in page.get("vulnerabilities", [])) if x and x["score"] >= CVE_MIN_SCORE]
+    out.sort(key=lambda x: (x["published"], x["score"]), reverse=True)
+    return out[:VENDOR_CVE_MAX]
+
+
 def fetch_nvd(kev_ids, kev_meta):
     end = datetime.now(timezone.utc)
     start = end - timedelta(days=CVE_DAYS)
     fmt = "%Y-%m-%dT%H:%M:%S.000"
-    headers = {}
-    key = os.environ.get("NVD_API_KEY", "").strip()
-    if key:
-        headers["apiKey"] = key
-    pause = 1 if key else 7  # NVD: 5 req / 30s without key
+    headers, pause = nvd_headers()  # NVD: 5 req / 30s without key
 
     out, idx, total = [], 0, None
     while total is None or idx < total:
@@ -148,23 +214,9 @@ def fetch_nvd(kev_ids, kev_meta):
         vulns = page.get("vulnerabilities", [])
         log(f"  NVD page {idx}: {len(vulns)} of {total}")
         for v in vulns:
-            c = v.get("cve", {})
-            score, sev, vec = pick_cvss(c.get("metrics", {}))
-            if score is None or score < CVE_MIN_SCORE:
-                continue
-            desc = next((d["value"] for d in c.get("descriptions", []) if d.get("lang") == "en"), "")
-            vendor, product = vendor_product(c)
-            cid = c.get("id")
-            if not vendor and cid in kev_meta:
-                vendor, product = kev_meta[cid].get("vendorProject", ""), kev_meta[cid].get("product", "")
-            out.append({
-                "id": cid, "published": (c.get("published") or "")[:19] + "Z",
-                "score": score, "severity": sev, "vector": vec,
-                "description": desc[:320] + ("…" if len(desc) > 320 else ""),
-                "vendor": vendor, "product": product,
-                "kev": cid in kev_ids, "epss": None,
-                "url": f"https://nvd.nist.gov/vuln/detail/{cid}",
-            })
+            x = slim_cve(v.get("cve", {}), kev_ids, kev_meta)
+            if x and x["score"] >= CVE_MIN_SCORE:
+                out.append(x)
         idx += len(vulns) or 2000
         if idx < total:
             time.sleep(pause)
@@ -260,11 +312,19 @@ def fetch_news(prev):
 # ---------------------------------------------------------------- main
 def main():
     DATA.mkdir(exist_ok=True)
-    kev_ids, kev_meta = set(), {}
+    kev_ids, kev_meta, kev_all, kev_watch = set(), {}, [], {}
+    watch = load_prev("watchlist.json", {"vendors": []}).get("vendors", [])
 
     log("Fetching CISA KEV…")
     try:
-        kev, kev_ids, kev_meta = fetch_kev()
+        kev, kev_ids, kev_meta, kev_all = fetch_kev()
+        kev_watch = kev_for_vendors(watch, kev_all)
+        seen, flat = set(), []
+        for lst in kev_watch.values():
+            for k in lst:
+                if k["cveID"] not in seen:
+                    seen.add(k["cveID"]); flat.append(k)
+        kev["watch"] = flat
         save("kev.json", kev)
         status["kev"] = "ok"
     except Exception as e:  # noqa: BLE001
@@ -289,13 +349,35 @@ def main():
         log(f"  NVD failed: {e}")
         status["nvd"] = "failed"
 
+    log("Fetching Vendor Watch…")
+    prev_v = {v["key"]: v for v in load_prev("vendors.json", {"vendors": []}).get("vendors", [])}
+    if not kev_all:
+        kev_watch = {k: v.get("kev", []) for k, v in prev_v.items()}
+    vendors, epss_targets = [], []
+    for v in watch:
+        try:
+            cves_v = fetch_vendor(v, kev_ids, kev_meta)
+            status[f"vendor:{v['key']}"] = "ok"
+        except Exception as e:  # noqa: BLE001
+            log(f"  vendor failed: {v['name']}: {e}")
+            status[f"vendor:{v['key']}"] = "failed"
+            cves_v = prev_v.get(v["key"], {}).get("cves", [])
+        epss_targets += cves_v
+        vendors.append({"key": v["key"], "name": v["name"], "cves": cves_v, "kev": kev_watch.get(v["key"], [])})
+        time.sleep(nvd_headers()[1])
+    try:
+        add_epss(epss_targets)
+    except Exception as e:  # noqa: BLE001
+        log(f"  vendor EPSS failed: {e}")
+    save("vendors.json", {"vendors": vendors})
+
     log("Fetching news…")
     save("news.json", fetch_news(load_prev("news.json", {"items": []})))
 
-    save("meta.json", {"updated": iso(datetime.now(timezone.utc)), "sample": False, "sources": status})
+    save("meta.json", {"updated": iso(datetime.now(timezone.utc)), "engine": "github", "sample": False, "sources": status})
     log("Done:", json.dumps(status))
-    # Fail the run only if everything failed, so you get an email from GitHub.
-    if status and all(v == "failed" for v in status.values()):
+    # Fail the run only if the core sources all failed, so you get an email from GitHub.
+    if all(status.get(k) == "failed" for k in ("kev", "nvd")):
         sys.exit(1)
 
 

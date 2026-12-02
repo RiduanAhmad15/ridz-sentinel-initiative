@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATT&amp;CK Map — Ridz' // THE SENTINEL INITIATIVE</title>
+<meta name="theme-color" content="#050c1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%9D%84%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<main>
+  <div class="page-head">
+    <span class="kicker">Tool 02 · Threat model</span>
+    <h1>ATT&amp;CK Map</h1>
+    <p class="lead">Click techniques in kill-chain order to build an <b>attack path</b>. Filter by STRIDE-LM, start from a scenario preset, then send the path to the Risk Builder or export it as an ATT&amp;CK Navigator layer.</p>
+  </div>
+
+  <div class="map-layout">
+    <div>
+      <div class="panel tight">
+        <div class="map-tools">
+          <div style="flex:2 1 220px"><label for="q" style="margin-top:0">Search techniques</label><input id="q" type="search" placeholder="e.g. phishing, T1190, kerberos"></div>
+          <div style="flex:1 1 200px"><label for="preset" style="margin-top:0">Scenario preset</label>
+            <select id="preset"><option value="">Start from scratch…</option></select></div>
+          <div style="flex:0 0 auto" class="checks"><label><input type="checkbox" id="heat"> Show register usage</label></div>
+        </div>
+        <label style="margin-top:0">STRIDE-LM lens</label>
+        <div class="chips" id="stride"></div>
+        <div class="legend">
+          <span><i style="border-color:var(--ice);background:rgba(125,211,252,.16)"></i>In attack path</span>
+          <span><i style="border-color:rgba(196,181,253,.7);background:rgba(196,181,253,.09)"></i>Matches STRIDE-LM lens</span>
+          <span><i style="border-color:var(--line)"></i>Technique</span>
+          <span class="dim" id="count"></span>
+        </div>
+      </div>
+      <div class="attack-matrix" id="matrix" style="margin-top:14px" role="grid" aria-label="MITRE ATT&CK matrix"></div>
+    </div>
+
+    <aside class="side-sticky">
+      <div class="panel">
+        <div class="section-head" style="margin-bottom:10px"><h3 style="margin:0">Attack path</h3><span class="badge b-info" id="steps">0 steps</span></div>
+        <div class="path path-v" id="path"></div>
+        <hr class="sep">
+        <div class="row" style="gap:8px">
+          <a class="btn primary sm" id="toBuilder" href="builder.html?path=1">Send to Risk Builder</a>
+          <button class="btn sm" id="copy" type="button">Copy narrative</button>
+          <button class="btn sm" id="nav" type="button">Navigator layer</button>
+          <button class="btn sm danger" id="clear" type="button">Clear</button>
+        </div>
+      </div>
+      <div class="panel" id="detail">
+        <h3>Technique</h3>
+        <p class="muted small">Hover or select a technique to see its details.</p>
+      </div>
+      <div class="panel">
+        <h3>Coming in v1.6 <span class="tag">ROADMAP</span></h3>
+        <p class="muted small" style="margin:0">Threat Model Canvas: draw <b>processes</b>, <b>data stores</b>, <b>data flows</b> and <b>trust boundaries</b>, then pin this attack path onto the diagram. Paths you save now will carry over.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<script src="assets/js/common.js"></script>
+<script>
+(async () => {
+  const S = Sentinel; S.mountChrome("map");
+  const $ = id => document.getElementById(id);
+  const attack = await S.loadJSON("data/attack-lite.json", { items: [] });
+  const byId = Object.fromEntries(attack.items.map(t => [t.id, t]));
+  let path = S.getPath(), lens = [], heatOn = false;
+
+  const PRESETS = {
+    "Ransomware via phishing": [["T1566", "Initial Access"], ["T1204", "Execution"], ["T1003", "Credential Access"], ["T1021", "Lateral Movement"], ["T1490", "Impact"], ["T1486", "Impact"]],
+    "Exploited edge device (VPN / firewall)": [["T1190", "Initial Access"], ["T1505", "Persistence"], ["T1078", "Privilege Escalation"], ["T1021", "Lateral Movement"], ["T1567", "Exfiltration"]],
+    "Business email compromise": [["T1566", "Initial Access"], ["T1539", "Credential Access"], ["T1114", "Collection"], ["T1534", "Lateral Movement"]],
+    "Cloud data theft with valid accounts": [["T1078", "Initial Access"], ["T1526", "Discovery"], ["T1530", "Collection"], ["T1567", "Exfiltration"]],
+    "Software supply chain compromise": [["T1195", "Initial Access"], ["T1059", "Execution"], ["T1071", "Command and Control"], ["T1041", "Exfiltration"]],
+    "MFA fatigue to domain takeover": [["T1110", "Credential Access"], ["T1621", "Credential Access"], ["T1078", "Initial Access"], ["T1087", "Discovery"], ["T1484", "Privilege Escalation"]],
+  };
+  $("preset").innerHTML += Object.keys(PRESETS).map(k => `<option>${S.esc(k)}</option>`).join("");
+
+  // usage heat from saved risks
+  const heat = {};
+  S.getRisks().forEach(r => new Set([...(r.techniques || []), ...(r.attackPath || []).map(s => s.id)]).forEach(id => heat[id] = (heat[id] || 0) + 1));
+
+  $("stride").innerHTML = Object.entries(S.STRIDE).map(([k, v]) => `<button type="button" class="chip" data-k="${k}" title="${S.esc(v.prop)}">${k} · ${S.esc(v.name)}</button>`).join("");
+
+  const inPath = (id, tac) => path.some(s => s.id === id && s.tactic === tac);
+  function renderMatrix() {
+    const q = $("q").value.trim().toLowerCase();
+    let shown = 0;
+    $("matrix").innerHTML = S.TACTICS.map(tac => {
+      const techs = attack.items.filter(t => t.tactics.includes(tac.name));
+      return `<div class="tac-col"><div class="tac-head"><div class="n">${tac.name}</div><div class="c">${tac.id} · ${techs.length}</div></div>
+        ${techs.map(t => {
+          const match = !q || `${t.id} ${t.name}`.toLowerCase().includes(q);
+          const lensHit = lens.length && t.stride.some(s => lens.includes(s));
+          if (match) shown++;
+          const cls = [inPath(t.id, tac.name) ? "in-path" : "", !match || (lens.length && !lensHit) ? "dim" : "", lensHit ? "hl" : ""].join(" ");
+          return `<button class="tech ${cls}" data-id="${t.id}" data-tac="${S.esc(tac.name)}" title="${S.esc(t.name)} — STRIDE-LM: ${t.stride.join(",") || "—"}">
+            ${heatOn && heat[t.id] ? `<span class="heat">×${heat[t.id]}</span>` : ""}<span class="id">${t.id}</span>${S.esc(t.name)}</button>`;
+        }).join("")}</div>`;
+    }).join("");
+    $("count").textContent = `${attack.items.length} techniques · ${S.TACTICS.length} tactics${q ? ` · ${shown} match` : ""}`;
+  }
+  function renderPath() {
+    $("path").innerHTML = S.renderPath(path, { controls: true, vertical: true, empty: "Click techniques in the matrix, or pick a scenario preset." });
+    $("steps").textContent = `${path.length} step${path.length === 1 ? "" : "s"}`;
+    S.setPath(path);
+  }
+  function detail(id, tac) {
+    const t = byId[id]; if (!t) return;
+    $("detail").innerHTML = `<h3 style="margin-bottom:4px">${S.esc(t.name)}</h3>
+      <div class="mono small" style="color:var(--ice)">${t.id}</div>
+      <ul class="meta-list">
+        <li><span>Tactics</span><span>${t.tactics.map(S.esc).join(", ")}</span></li>
+        <li><span>STRIDE-LM</span><span>${t.stride.map(k => `${k} ${S.STRIDE[k].name}`).join(", ") || "—"}</span></li>
+        <li><span>Protects</span><span>${t.stride.map(k => S.STRIDE[k].prop).join(", ") || "—"}</span></li>
+        <li><span>In your register</span><span>${heat[t.id] || 0} risk(s)</span></li>
+      </ul>
+      <div class="row" style="gap:8px"><a class="btn sm" href="${S.techUrl(t.id)}" target="_blank" rel="noopener">View on MITRE ↗</a>
+      <a class="btn sm" href="builder.html?tech=${t.id}">Use in builder</a></div>`;
+  }
+
+  $("matrix").addEventListener("click", e => {
+    const b = e.target.closest(".tech"); if (!b) return;
+    const id = b.dataset.id, tac = b.dataset.tac, t = byId[id];
+    const i = path.findIndex(s => s.id === id && s.tactic === tac);
+    if (i >= 0) path.splice(i, 1); else path.push({ id, name: t.name, tactic: tac, note: "" });
+    renderPath(); renderMatrix(); detail(id, tac);
+  });
+  $("matrix").addEventListener("mouseover", e => { const b = e.target.closest(".tech"); if (b) detail(b.dataset.id, b.dataset.tac); });
+  $("path").addEventListener("click", e => {
+    const b = e.target.closest("button[data-act]"); if (!b) return;
+    const i = +b.dataset.i, act = b.dataset.act;
+    if (act === "del") path.splice(i, 1);
+    if (act === "up" && i > 0) [path[i - 1], path[i]] = [path[i], path[i - 1]];
+    if (act === "down" && i < path.length - 1) [path[i + 1], path[i]] = [path[i], path[i + 1]];
+    if (act === "note") { const n = prompt("Note for this step (e.g. which asset or how):", path[i].note || ""); if (n !== null) path[i].note = n.trim(); }
+    renderPath(); renderMatrix();
+  });
+  $("stride").addEventListener("click", e => {
+    const c = e.target.closest(".chip"); if (!c) return;
+    const k = c.dataset.k; lens = lens.includes(k) ? lens.filter(x => x !== k) : [...lens, k];
+    c.classList.toggle("on"); renderMatrix();
+  });
+  $("q").addEventListener("input", renderMatrix);
+  $("heat").addEventListener("change", e => { heatOn = e.target.checked; renderMatrix(); });
+  $("preset").addEventListener("change", e => {
+    const p = PRESETS[e.target.value]; if (!p) return;
+    if (path.length && !confirm("Replace the current attack path with this preset?")) { e.target.value = ""; return; }
+    path = p.filter(([id]) => byId[id]).map(([id, tactic]) => ({ id, name: byId[id].name, tactic, note: "" }));
+    e.target.value = ""; renderPath(); renderMatrix(); S.toast("Preset loaded");
+  });
+  $("clear").addEventListener("click", () => { if (path.length && confirm("Clear the attack path?")) { path = []; renderPath(); renderMatrix(); } });
+  $("copy").addEventListener("click", () => path.length ? S.copy("Attack path: " + S.pathText(path), "Narrative copied") : S.toast("Add some steps first"));
+  $("toBuilder").addEventListener("click", e => { if (!path.length) { e.preventDefault(); S.toast("Add some steps first"); } });
+  $("nav").addEventListener("click", () => {
+    if (!path.length) return S.toast("Add some steps first");
+    const layer = {
+      name: "Sentinel attack path", domain: "enterprise-attack", description: "Exported from Ridz' // THE SENTINEL INITIATIVE: " + S.pathText(path),
+      versions: { layer: "4.5", navigator: "5.1.0" },
+      techniques: path.map((s, i) => ({ techniqueID: s.id, tactic: S.tacticByName[s.tactic].key, score: i + 1, color: "#7dd3fc", comment: `Step ${i + 1}${s.note ? ": " + s.note : ""}`, enabled: true })),
+      gradient: { colors: ["#c4b5fd", "#7dd3fc"], minValue: 1, maxValue: Math.max(2, path.length) },
+      legendItems: [{ label: "Attack path step", color: "#7dd3fc" }],
+    };
+    S.download("sentinel-attack-path-layer.json", JSON.stringify(layer, null, 2), "application/json");
+  });
+
+  renderMatrix(); renderPath();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  // Ridz' // THE SENTINEL INITIATIVE — Cloudflare Worker config (v1.5.0)
+  "name": "ridz-sentinel-initiative",
+  "main": "worker/index.js",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS"
+  },
+  "kv_namespaces": [
+    { "binding": "FEEDS", "id": "1ac6380485bf42d6a1fe6835cd80f6e1" }
+  ],
+  "triggers": {
+    "crons": ["*/10 * * * *"]
+  },
+  "observability": { "enabled": true }
+}
