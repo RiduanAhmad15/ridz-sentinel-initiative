@@ -1,7 +1,16 @@
 {
- "count": 1810,
- "catalogVersion": "2026.11.30",
+ "count": 1811,
+ "catalogVersion": "2026.12.03",
  "items": [
+  {
+   "cveID": "CVE-2026-87887",
+   "vendorProject": "Acronis",
+   "product": "Acronis Backup",
+   "vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "dateAdded": "2026-12-03",
+   "dueDate": "2026-12-17",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-125160",
    "vendorProject": "TYPO3",
@@ -531,15 +540,6 @@
    "vulnerabilityName": "Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
    "dateAdded": "2026-10-20",
    "dueDate": "2026-11-03",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-96654",
-   "vendorProject": "Plex",
-   "product": "Media Server",
-   "vulnerabilityName": "Plex Media Server Improper Neutralization of Encoded URI Schemes in a Web Page Vulnerability",
-   "dateAdded": "2026-10-20",
-   "dueDate": "2026-10-23",
    "ransomware": "Unknown"
   }
  ],
