@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "source": "BleepingComputer",
+   "published": "2026-12-05T15:05:15Z"
+  },
+  {
+   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "source": "BleepingComputer",
+   "published": "2026-12-05T14:10:19Z"
+  },
+  {
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "source": "The Hacker News",
+   "published": "2026-12-05T11:17:01Z"
+  },
+  {
+   "title": "The State of Cybersecurity in the Age of AI",
+   "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "source": "The Hacker News",
+   "published": "2026-12-05T11:16:48Z"
+  },
+  {
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "source": "The Hacker News",
+   "published": "2026-12-05T11:04:59Z"
+  },
+  {
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "source": "The Hacker News",
+   "published": "2026-12-05T05:55:22Z"
+  },
+  {
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "source": "The Hacker News",
+   "published": "2026-12-05T05:51:09Z"
+  },
+  {
    "title": "G.SKILL website hacked to distribute malware in software downloads",
    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
    "source": "BleepingComputer",
@@ -79,12 +121,6 @@
    "published": "2026-12-04T10:50:25Z"
   },
   {
-   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "source": "The Hacker News",
-   "published": "2026-12-04T09:56:39Z"
-  },
-  {
    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
    "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
    "source": "BleepingComputer",
@@ -151,18 +187,6 @@
    "published": "2026-12-03T21:39:06Z"
   },
   {
-   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-   "source": "BleepingComputer",
-   "published": "2026-12-03T21:04:26Z"
-  },
-  {
-   "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-   "source": "BleepingComputer",
-   "published": "2026-12-03T19:21:39Z"
-  },
-  {
    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
    "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
    "source": "The Hacker News",
@@ -179,30 +203,6 @@
    "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
    "source": "The Hacker News",
    "published": "2026-12-03T17:43:10Z"
-  },
-  {
-   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-   "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-   "source": "The Hacker News",
-   "published": "2026-12-03T17:24:41Z"
-  },
-  {
-   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-   "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-   "source": "The Hacker News",
-   "published": "2026-12-03T17:04:49Z"
-  },
-  {
-   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-   "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-   "source": "The Hacker News",
-   "published": "2026-12-03T14:13:09Z"
-  },
-  {
-   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-   "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-   "source": "The Hacker News",
-   "published": "2026-12-03T12:34:55Z"
   },
   {
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
