@@ -1,7 +1,34 @@
 {
- "count": 1811,
- "catalogVersion": "2026.12.03",
+ "count": 1814,
+ "catalogVersion": "2026.12.04",
  "items": [
+  {
+   "cveID": "CVE-2026-139934",
+   "vendorProject": "Microsoft",
+   "product": "Azure API Management (APIM)",
+   "vulnerabilityName": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "dateAdded": "2026-12-04",
+   "dueDate": "2026-12-07",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-80325",
+   "vendorProject": "Ping Identity",
+   "product": "PingIDM",
+   "vulnerabilityName": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+   "dateAdded": "2026-12-04",
+   "dueDate": "2026-12-07",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-80326",
+   "vendorProject": "Ping Identity",
+   "product": "PingIDM",
+   "vulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+   "dateAdded": "2026-12-04",
+   "dueDate": "2026-12-07",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-87887",
    "vendorProject": "Acronis",
@@ -513,33 +540,6 @@
    "vulnerabilityName": "Collabora Online – Built-in CODE Server OS Command Injection Vulnerability",
    "dateAdded": "2026-10-23",
    "dueDate": "2026-10-26",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-106931",
-   "vendorProject": "EG Secure Solutions",
-   "product": "SiteGuard Server Edition",
-   "vulnerabilityName": "EG Secure Solutions SiteGuard Server Edition OS Command Injection Vulnerability",
-   "dateAdded": "2026-10-20",
-   "dueDate": "2026-10-23",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-96656",
-   "vendorProject": "Plex",
-   "product": "Media Server",
-   "vulnerabilityName": "Plex Media Server External Control of File Name or Path Vulnerability",
-   "dateAdded": "2026-10-20",
-   "dueDate": "2026-10-23",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-96655",
-   "vendorProject": "Plex",
-   "product": "Media Server",
-   "vulnerabilityName": "Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
-   "dateAdded": "2026-10-20",
-   "dueDate": "2026-11-03",
    "ransomware": "Unknown"
   }
  ],
@@ -1202,6 +1202,15 @@
    "ransomware": "Unknown"
   },
   {
+   "cveID": "CVE-2026-139934",
+   "vendorProject": "Microsoft",
+   "product": "Azure API Management (APIM)",
+   "vulnerabilityName": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "dateAdded": "2026-12-04",
+   "dueDate": "2026-12-07",
+   "ransomware": "Unknown"
+  },
+  {
    "cveID": "CVE-2026-124194",
    "vendorProject": "Microsoft",
    "product": "Office",
@@ -1416,15 +1425,6 @@
    "dateAdded": "2024-02-15",
    "dueDate": "2024-03-07",
    "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2023-29357",
-   "vendorProject": "Microsoft",
-   "product": "SharePoint Server",
-   "vulnerabilityName": "Microsoft SharePoint Server Privilege Escalation Vulnerability",
-   "dateAdded": "2024-01-10",
-   "dueDate": "2024-01-31",
-   "ransomware": "Known"
   },
   {
    "cveID": "CVE-2026-123218",
