@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "source": "BleepingComputer",
+   "published": "2026-12-06T18:36:49Z"
+  },
+  {
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-06T17:23:14Z"
+  },
+  {
+   "title": "Monash IVF data breach exposes fertility, patient data",
+   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "source": "BleepingComputer",
+   "published": "2026-12-06T15:13:25Z"
+  },
+  {
    "title": "Mixpanel discloses new security breach impacting customers",
    "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
    "source": "BleepingComputer",
@@ -151,18 +169,6 @@
    "published": "2026-12-04T09:44:22Z"
   },
   {
-   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "source": "BleepingComputer",
-   "published": "2026-12-04T08:38:40Z"
-  },
-  {
-   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-   "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-04T07:37:14Z"
-  },
-  {
    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
    "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
    "source": "The Hacker News",
@@ -185,12 +191,6 @@
    "link": "https://isc.sans.edu/diary/rss/33574",
    "source": "SANS ISC",
    "published": "2026-12-04T02:30:12Z"
-  },
-  {
-   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "published": "2026-12-04T01:08:48Z"
   },
   {
    "title": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",

@@ -187,6 +187,19 @@
    "name": "Check Point",
    "cves": [
     {
+     "id": "CVE-2026-93466",
+     "published": "2026-12-06T16:17:55Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The BBRAM system call verifiers z_vrfy_bbram_read() and z_vrfy_bbram_write() in drivers/bbram/bbram_handlers.c validated the device object and the user buffer but never validated the caller-supplied offset and size. Range checking was left to the individual BBRAM drivers (bbram_emul, bbram_it8xxx2, bbram_npcx, bbram_rt…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93466"
+    },
+    {
      "id": "CVE-2026-142640",
      "published": "2026-12-05T10:17:34Z",
      "score": 9.8,
@@ -432,19 +445,6 @@
      "kev": false,
      "epss": 0.0021,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99863"
-    },
-    {
-     "id": "CVE-2026-139786",
-     "published": "2026-11-30T14:20:12Z",
-     "score": 7.0,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm/vma: avoid spurious write locks when mm->mm_lock_seq overflows\n\nSo far the assumption has been that mm->mm_lock_seq overflow is benign,\nresulting only in readers spuriously falling back to the mmap lock, however\nit turns out that this was an unsafe…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00238,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139786"
     }
    ],
    "kev": [
@@ -7891,6 +7891,19 @@
    "name": "WordPress",
    "cves": [
     {
+     "id": "CVE-2026-118419",
+     "published": "2026-12-06T06:17:14Z",
+     "score": 7.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+     "description": "The WP Directory Kit WordPress plugin before 1.6.5 does not restrict the URL scheme of its Elementor button widgets' links and gives request data precedence over the stored widget configuration, allowing unauthenticated attackers to replace a button's link with a javascript: URI through a cross-site request, leading to…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118419"
+    },
+    {
      "id": "CVE-2026-138123",
      "published": "2026-12-05T13:18:12Z",
      "score": 7.1,
@@ -8099,56 +8112,43 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116760"
     },
     {
-     "id": "CVE-2026-145179",
-     "published": "2026-12-04T17:19:51Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "StoreEngine plugin for WordPress before 2.7.1 contains a missing authorization vulnerability that exposes webhook signing secrets and incoming endpoint keys through storeengine/v1 REST routes. Unauthenticated attackers can read these secrets and send validly signed requests to the incoming webhook receiver to mark unpa…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145179"
-    },
-    {
-     "id": "CVE-2026-145051",
-     "published": "2026-12-04T17:19:33Z",
+     "id": "CVE-2026-89272",
+     "published": "2026-12-05T06:16:43Z",
      "score": 9.3,
      "severity": "CRITICAL",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that allows unauthenticated attackers to log in as any account by matching usernames on the configured WordPress site. Attackers holding a WordPress account with the victim's username can POST credentials to login.jso…",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N",
+     "description": "The WP-BusinessDirectory  WordPress plugin through 4.0.2 does not perform authorization or nonce checks on one of its request handlers and does not sanitise request input used in a SQL statement, allowing unauthenticated attackers to reassign ownership of business listings and to extract sensitive data from the databas…",
      "vendor": "",
      "product": "",
      "kev": false,
      "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145051"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89272"
     },
     {
-     "id": "CVE-2026-136988",
-     "published": "2026-12-04T05:19:04Z",
-     "score": 8.1,
+     "id": "CVE-2026-89273",
+     "published": "2026-12-05T06:16:43Z",
+     "score": 8.6,
      "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The Extra Product Options & Add-Ons for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 7.6.2 via the `upload_file()` function called through the `wc_bookings_calculate_costs` AJAX action. This is due to the plugin's extension and MIME allow-list check exist…",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+     "description": "The WP-BusinessDirectory  WordPress plugin through 4.0.2 does not sanitise and escape a parameter before using it in a SQL query, allowing unauthenticated attackers to append additional SQL queries and extract sensitive information from the database.",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00641,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136988"
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89273"
     },
     {
-     "id": "CVE-2026-143961",
-     "published": "2026-12-03T14:19:11Z",
-     "score": 8.7,
+     "id": "CVE-2026-92988",
+     "published": "2026-12-05T06:16:43Z",
+     "score": 8.6,
      "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Foodle Add-on for Democracy Poll before 2.6.1.3 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through the foodle_id parameter of the foodle_copy_non_voters_to_tooltip AJAX action. Attackers can append boolean or time-based SQL to the unquoted numeric query context to extrac…",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+     "description": "The SendPress Newsletters WordPress plugin through 1.26.1.20 does not sanitise a value taken from an unauthenticated request before using it in a SQL query, allowing unauthenticated attackers to extract data from the database through SQL injection.",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.0083,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143961"
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92988"
     }
    ],
    "kev": [
