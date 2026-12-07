@@ -157,7 +157,7 @@
      "vendor": "F5",
      "product": "Big-Ip Access Policy Manager",
      "kev": true,
-     "epss": 0.28048,
+     "epss": 0.34676,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94127"
     }
    ],
@@ -209,7 +209,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00708,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640"
     },
     {
@@ -222,7 +222,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00321,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143437"
     },
     {
@@ -235,7 +235,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00655,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145372"
     },
     {
@@ -248,7 +248,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00879,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129974"
     },
     {
@@ -300,7 +300,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00164,
+     "epss": 0.00165,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143272"
     },
     {
@@ -326,7 +326,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01108,
+     "epss": 0.0123,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143152"
     },
     {
@@ -518,7 +518,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00837,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153"
     },
     {
@@ -5072,7 +5072,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00486,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130019"
     },
     {
@@ -5085,7 +5085,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00879,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129974"
     },
     {
@@ -5098,7 +5098,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.01763,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77526"
     },
     {
@@ -5111,7 +5111,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00408,
+     "epss": 0.00895,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133679"
     },
     {
@@ -5124,7 +5124,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00569,
+     "epss": 0.01211,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133711"
     },
     {
@@ -5137,7 +5137,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00569,
+     "epss": 0.01207,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133732"
     },
     {
@@ -5150,7 +5150,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00399,
+     "epss": 0.0102,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133677"
     },
     {
@@ -5163,7 +5163,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00569,
+     "epss": 0.01207,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129841"
     },
     {
@@ -5496,7 +5496,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00564,
+     "epss": 0.01451,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21606"
     },
     {
@@ -6270,32 +6270,6 @@
      "kev": false,
      "epss": 0.00322,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58249"
-    },
-    {
-     "id": "CVE-2026-76967",
-     "published": "2026-09-08T01:17:55Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "SAP NetWeaver Business Client does not perform sufficient validation when processing certain locally stored data during application startup. An attacker with low privileges on the local system could replace this data with specially crafted content. When the application is next launched, the crafted content is processed…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00218,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76967"
-    },
-    {
-     "id": "CVE-2026-58240",
-     "published": "2026-09-08T01:17:51Z",
-     "score": 9.8,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "SAP NetWeaver Message Server does not sufficiently validate the authenticity of internal application server components during registration. An unauthenticated attacker with network access to the affected service could exploit this weakness to register an unauthorized component and potentially perform unauthorized actio…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00536,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58240"
     }
    ],
    "kev": [
@@ -7454,255 +7428,7 @@
   {
    "key": "linux",
    "name": "Linux Kernel",
-   "cves": [
-    {
-     "id": "CVE-2026-143464",
-     "published": "2026-12-05T03:19:59Z",
-     "score": 7.3,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\narm64: dts: ti: k3-am62d2-evm: Fix wkup R5F memory region size\n\nThe wkup_r5fss0_core0_memory_region was reserved with only\n0x0f00000 but the MCU SDK linker for the wkup R5F firmware on\nAM62A defines the DM code/data DDR footprint differently:\n\n    /* …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143464"
-    },
-    {
-     "id": "CVE-2026-143465",
-     "published": "2026-12-05T03:19:59Z",
-     "score": 7.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\narm64: dts: mediatek: mt8188-geralt: Enlarge SCP core0 memory region\n\nThe SCP firmware in linux-firmware for this platform\n(mediatek/mt8188/scp_c0.img) supports MDP, which the mdp3-rdma node\ndrives through scp_c0. On top of the segments it loads, the …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143465"
-    },
-    {
-     "id": "CVE-2026-143463",
-     "published": "2026-12-05T03:19:58Z",
-     "score": 7.3,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\narm64: dts: ti: k3-am62a7-sk: Fix wkup R5F memory region size\n\nThe wkup_r5fss0_core0_memory_region was reserved with only\n0x0f00000 but the MCU SDK linker for the wkup R5F firmware on\nAM62A defines the DM code/data DDR footprint differently:\n\n    /* D…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143463"
-    },
-    {
-     "id": "CVE-2026-143448",
-     "published": "2026-12-05T03:19:57Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/bnxt_re: Validate SRQ max_sge at create time\n\nbnxt_re_create_srq() stored attr.max_sge into srq->qplib_srq.max_sge\nunvalidated, which defeats the num_sge check in\nbnxt_re_post_srq_recv() since that check compares against this same\nattacker-chosen…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143448"
-    },
-    {
-     "id": "CVE-2026-143442",
-     "published": "2026-12-05T03:19:56Z",
-     "score": 8.4,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ndmaengine: ste_dma40: Fix event group bounds\n\nThe dev_type validation can allow values whose derived event group has no\nmatching physical channel pair. d40_allocate_channel() then indexes\nphy_res with j + event_group * 2, and __d40_set_prio_rt() uses …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143442"
-    },
-    {
-     "id": "CVE-2026-143443",
-     "published": "2026-12-05T03:19:56Z",
-     "score": 8.4,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ndmaengine: ste_dma40: Fix logical channel bounds check\n\nd40_validate_conf() checks the raw dev_type against num_log_chans,\nbut d40_allocate_channel() derives the lookup_log_chans index as either\n2 * dev_type or 2 * dev_type + 1.\n\nValidate the dev_type…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143443"
-    },
-    {
-     "id": "CVE-2026-143437",
-     "published": "2026-12-05T03:19:55Z",
-     "score": 8.4,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nthermal/drivers/sprd: validate the sensor id from the device tree\n\nsprd_thm_probe() reads each sensor child node's \"reg\" property into\nsen->id and uses it without validation: to compute the sensor's\nregister offsets in sprd_thm_sensor_init(), as the t…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143437"
-    },
-    {
-     "id": "CVE-2026-143417",
-     "published": "2026-12-05T03:19:52Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nntfs: write MFT folios through mapped I/O units\n\nReplace the legacy MFT folio writeback loop with a mapped I/O-unit\nwriteback path. Map the I/O units covering selected records under the\nrunlist lock and submit them through an aggregate parent BIO with…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143417"
-    },
-    {
-     "id": "CVE-2026-143409",
-     "published": "2026-12-05T03:19:51Z",
-     "score": 8.4,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nsh: intc: Sort the prio and sense lists after filling them\n\nregister_intc_controller() sorts d->prio and d->sense right after\nallocating them, with hw->nr_prio_regs and hw->nr_sense_regs as the\nelement count. The lists hold hw->nr_vectors entries and …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143409"
-    },
-    {
-     "id": "CVE-2026-143414",
-     "published": "2026-12-05T03:19:51Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nntfs3: bound index head insertions by buffer capacity\n\nhdr_insert_head() shifts the existing index entries by ins_bytes without\nchecking that the resulting used size fits within hdr->total. A directory\nindex root larger than the newly allocated index …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143414"
-    },
-    {
-     "id": "CVE-2026-143304",
-     "published": "2026-12-03T10:18:16Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: nxpwifi: bound the TLV lengths in the 11AX_CFG response\n\nnxpwifi_ret_11ax_cfg() walks the TLVs the firmware returns and copies an\nHE capability into fixed-size buffers without bounding any length. A\nresponse shorter than the fixed part wraps the…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00283,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143304"
-    },
-    {
-     "id": "CVE-2026-143296",
-     "published": "2026-12-03T10:18:15Z",
-     "score": 7.3,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nvirtio-blk: Fix zone append sector reporting in batched completion\n\nFor zone append, the block layer copies req->__sector back into the\nbio in blk_zone_append_update_request_bio(), so the driver must update\nreq->__sector with the sector reported by th…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00159,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143296"
-    },
-    {
-     "id": "CVE-2026-143292",
-     "published": "2026-12-03T10:18:14Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: wait for TIME_WAIT teardown before freeing per-netns ehash\n\ninet_twsk_kill() removes a TIME_WAIT socket from the established hash\nbefore it finishes using the ehash lock, hashinfo and bind tables, and\nbefore it drops the death-row reference. A ru…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00181,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143292"
-    },
-    {
-     "id": "CVE-2026-143289",
-     "published": "2026-12-03T10:18:13Z",
-     "score": 8.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nipmr, ip6mr: queue netlink route queries out of band\n\nipmr_get_route() and ip6mr_get_route() queue synthetic skbs on the\nunresolved MFC entry to answer RTM_GETROUTE requests once the route\nis resolved. These skbs carry a fake IP header with version 0,…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00453,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143289"
-    },
-    {
-     "id": "CVE-2026-143284",
-     "published": "2026-12-03T10:18:13Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnvmet-tcp: limit the connections accepted per work run\n\nnvmet_tcp_accept_work() loops until there's nothing left to accept, and\nanyone opening and closing connections fast enough keeps it running\nindefinitely, since tearing down a dead connection take…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00646,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143284"
-    },
-    {
-     "id": "CVE-2026-143285",
-     "published": "2026-12-03T10:18:13Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnvmet-rdma: disconnect only established queues\n\nOver iWARP, rdma_disconnect() sleeps in iw_cm_disconnect() until the\nESTABLISHED event of the connection has been handled, and iw_cm handles\nall events of all connections one at a time on iw_cm_wq.\nnvmet…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00646,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143285"
-    },
-    {
-     "id": "CVE-2026-143272",
-     "published": "2026-12-03T10:18:11Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nip6mr: Serialize multicast router socket ownership\n\nMRT6_TABLE checks whether the socket owns its current table before\nacquiring RTNL. MRT6_INIT also looks up its table before taking RTNL.\nConsequently, concurrent TABLE and INIT calls can initialize t…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00164,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143272"
-    },
-    {
-     "id": "CVE-2026-143273",
-     "published": "2026-12-03T10:18:11Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: 8139cp: keep Rx masked while NAPI is scheduled\n\ncp_rx_poll() calls napi_complete_done() and only then takes cp->lock\nwith interrupts disabled to unmask the Rx interrupts. An interrupt\nthat is not masked while polling (TxOK, TxErr, ...) can arrive…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00618,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143273"
-    },
-    {
-     "id": "CVE-2026-143270",
-     "published": "2026-12-03T10:18:10Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: bridge: disable MRP ports before the FDB flush in del_nbp()\n\ndel_nbp() flushes the port's FDB entries before it unregisters the RX\nhandler. For a normal port, br_stp_disable_port() moves the port to\nBR_STATE_DISABLED before this cleanup.\n\nThat do…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00164,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143270"
-    }
-   ],
+   "cves": [],
    "kev": [
     {
      "cveID": "CVE-2026-46300",
@@ -7900,7 +7626,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00339,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118419"
     },
     {
@@ -7913,7 +7639,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00402,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138123"
     },
     {
@@ -7926,7 +7652,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00402,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136045"
     },
     {
@@ -7939,7 +7665,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00402,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136032"
     },
     {
@@ -7952,7 +7678,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00544,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97018"
     },
     {
@@ -7965,7 +7691,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00708,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640"
     },
     {
@@ -7978,7 +7704,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.0077,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685"
     },
     {
@@ -7991,7 +7717,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00544,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142509"
     },
     {
@@ -8004,7 +7730,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00723,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136895"
     },
     {
@@ -8017,7 +7743,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00659,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137040"
     },
     {
@@ -8030,7 +7756,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00659,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137047"
     },
     {
@@ -8043,7 +7769,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00659,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137146"
     },
     {
@@ -8056,7 +7782,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00778,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129331"
     },
     {
@@ -8069,7 +7795,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00659,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133402"
     },
     {
@@ -8082,7 +7808,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00797,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118203"
     },
     {
@@ -8095,7 +7821,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00531,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129138"
     },
     {
@@ -8108,7 +7834,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00521,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116760"
     },
     {
@@ -8121,7 +7847,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00274,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89272"
     },
     {
@@ -8134,7 +7860,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00267,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89273"
     },
     {
@@ -8147,7 +7873,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00274,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92988"
     }
    ],
