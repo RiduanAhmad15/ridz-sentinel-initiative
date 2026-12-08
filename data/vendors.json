@@ -187,6 +187,110 @@
    "name": "Check Point",
    "cves": [
     {
+     "id": "CVE-2026-77475",
+     "published": "2026-12-07T22:19:04Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "MaxKey is a single sign-on and identity and access management (IAM) product that supports standard protocols such as OAuth 2.x, OpenID Connect, SAML 2.0, CAS, JWT, and SCIM. Prior to 4.2.0, several configuration endpoints in the MaxKey management API check only that the caller is an administrator and do not verify that…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77475"
+    },
+    {
+     "id": "CVE-2026-81193",
+     "published": "2026-12-07T19:17:46Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "phonenumbers is a Go port of Google's libphonenumber library. Prior to 1.8.1 and 2.0.4, Parse and related entry points can panic when an RFC3966-style input places tel: after a valid ;phone-context= parameter. In buildNationalNumberForParsing in phonenumberutil.go, the independent marker searches can produce a slice st…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81193"
+    },
+    {
+     "id": "CVE-2026-143718",
+     "published": "2026-12-07T02:18:44Z",
+     "score": 7.0,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Let the bpf_fastcall boundary cover the longest pattern\n\nA subprog can have bpf_fastcall patterns of different length:\n\n  *(u64 *)(r10 - 8) = r2\n  *(u64 *)(r10 - 16) = r1\n  call bpf_get_smp_processor_id\n  r1 = *(u64 *)(r10 - 16)\n  r2 = *(u64 *)(r…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00296,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143718"
+    },
+    {
+     "id": "CVE-2026-143650",
+     "published": "2026-12-07T02:18:36Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/amdkfd: Acquire buffers in CRIU queue restore (again)\n\nCRIU queue restore doesn't acquire the bo buffers in the same way\nnormal queue creation does. In normal queue creation, the driver\ngets an additional reference on the queue's underlying buffer…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00156,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143650"
+    },
+    {
+     "id": "CVE-2026-143639",
+     "published": "2026-12-07T02:18:35Z",
+     "score": 7.0,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/vmwgfx: do not hand the embedded sg_table to the PRIME core\n\nvmw_gem_object_get_sg_table() returns vmw_tt->vsgt.sgt when the buffer\nobject has already been DMA mapped.  vmw_ttm_map_dma() sets that field\nto &vmw_tt->sgt, which is a member embedded …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00215,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143639"
+    },
+    {
+     "id": "CVE-2026-143604",
+     "published": "2026-12-07T02:18:31Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nfuse: fix possible UAF in fuse_direntplus_link()\n\nIn fuse_direntplus_link() a use-after-free occurs on struct fuse_inode when\nlinking a newly allocated in-lookup dentry during FUSE_READDIRPLUS\nprocessing fails inside d_splice_alias().\n\nWhen d_in_looku…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00361,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143604"
+    },
+    {
+     "id": "CVE-2026-143559",
+     "published": "2026-12-07T02:18:26Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm: limit pagecache folio refcount when mapping pages\n\nWith large file folios, overflowing the folio mapcount and refcount\nbecame possible more easily. For anon folios it is currently not really\nan issue: each large anon folio can only be mapped once …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00378,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143559"
+    },
+    {
+     "id": "CVE-2026-143528",
+     "published": "2026-12-07T02:18:22Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxarray: fix index jumping backwards in xas_find()\n\nA bug in the XArray iterator xas_find() causes the iterator's index\n(xas->xa_index) to jump backwards when iterating over a multi-index entry\n(like a THP) that resides in a non-leaf node and is concur…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00388,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143528"
+    },
+    {
      "id": "CVE-2026-93466",
      "published": "2026-12-06T16:17:55Z",
      "score": 7.8,
@@ -196,7 +300,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00276,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93466"
     },
     {
@@ -341,110 +445,6 @@
      "kev": false,
      "epss": 0.00319,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143069"
-    },
-    {
-     "id": "CVE-2026-142036",
-     "published": "2026-12-02T17:17:35Z",
-     "score": 8.7,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "An out-of-bounds read vulnerability in WatchGuard Endpoint Security's malware scanning engine allows a remote, unauthenticated attacker to crash the scanning process by submitting a specially crafted JetDB (MDB) file for inspection. The flaw stems from an attacker-controlled offset value that is used to compute a read …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00503,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142036"
-    },
-    {
-     "id": "CVE-2026-113880",
-     "published": "2026-12-01T21:16:52Z",
-     "score": 9.5,
-     "severity": "CRITICAL",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:Y/R:U/V:C/RE:M/U:Amber",
-     "description": "An out-of-bounds write in the illumos NFS server allows a remote attacker to corrupt kernel memory. xdr_inline_decode_nfs_fh3() in usr/src/uts/common/fs/nfs/nfs3_xdr.c checks the lengths of the two variable-length fields of an NFSv3 file handle against the total size of the handle. It does not check them against the 26…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01226,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113880"
-    },
-    {
-     "id": "CVE-2026-114586",
-     "published": "2026-12-01T21:16:52Z",
-     "score": 8.5,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Three memory-safety flaws in illumos STREAMS processing allow a local user to read and modify kernel heap memory and gain root privileges. First, the timod module in usr/src/uts/common/io/timod.c does not validate the offsets and lengths in a T_UNITDATA_REQ message sent by the calling process. timod is pushed onto tran…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00268,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114586"
-    },
-    {
-     "id": "CVE-2026-140244",
-     "published": "2026-12-01T18:17:28Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, the STRIPABSOLUTEPATH linkpath containment check uses path.resolve and collapses parent components without following an earlier archive-created symlink. A second symlink can therefore be planted inside the extraction root while pointing outside…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00917,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140244"
-    },
-    {
-     "id": "CVE-2026-99986",
-     "published": "2026-11-30T14:20:41Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/amdkfd: fix doorbell allocation race creating duplicate allocations\n\nThe check-and-allocate sequence on pdd->qpd.proc_doorbells is\nlockless at every call site of kfd_alloc_process_doorbells():\nkfd_get_process_doorbells() (mmap of /dev/kfd),\nkfd_io…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00309,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99986"
-    },
-    {
-     "id": "CVE-2026-99904",
-     "published": "2026-11-30T14:20:26Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nceph: fix longname buffer overflow in ceph_fname_to_usr()\n\nSnapshot longname reconstruction formats \"_<name>_<inode>\" via snprintf()\nand memcpy()s the result into oname->name.  Checking the length against\nNAME_MAX only protects the LOOKUPNAME/export c…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00523,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99904"
-    },
-    {
-     "id": "CVE-2026-99896",
-     "published": "2026-11-30T14:20:24Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nceph: fix 32-bit overflow in readdir reply count check\n\nparse_reply_info_readdir() checks how many entries are in a readdir\nreply by computing the end pointer of the decoded array. That pointer\naddition can wrap on 32-bit kernels and let an oversized …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00538,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99896"
-    },
-    {
-     "id": "CVE-2026-99863",
-     "published": "2026-11-30T14:20:20Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs/ntfs3: bound CreateAttribute asize against record_size in do_action\n\nIn do_action()'s CreateAttribute case (fslog.c:3286), attr2 points into\nthe on-disk log record and asize = le32_to_cpu(attr2->size) is therefore\nattacker-controlled on mount.  The…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.0021,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99863"
     }
    ],
    "kev": [
@@ -508,6 +508,19 @@
    "key": "mongodb",
    "name": "MongoDB",
    "cves": [
+    {
+     "id": "CVE-2026-85281",
+     "published": "2026-12-07T18:18:05Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "description": "express-restify-mongoose is a library for exposing Mongoose databases through REST APIs. Prior to 9.0.13, HTTP query parameters parsed by src/middleware/prepareQuery.ts can contain arbitrary MongoDB operators because src/getQuerySchema.ts checks $regex but does not filter other operators, and src/buildQuery.ts passes t…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85281"
+    },
     {
      "id": "CVE-2026-145153",
      "published": "2026-12-04T17:19:46Z",
@@ -754,19 +767,6 @@
      "kev": false,
      "epss": 0.00404,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126982"
-    },
-    {
-     "id": "CVE-2026-126837",
-     "published": "2026-11-12T17:17:33Z",
-     "score": 9.1,
-     "severity": "CRITICAL",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "A validation flaw in the DNS SRV host discovery of the MongoDB Node.js driver may cause the driver to connect to a host outside the expected domain. For a mongodb+srv:// connection string, the driver checks each host name in the DNS SRV response against the domain of the connection string. The driver then builds the co…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00239,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126837"
     }
    ],
    "kev": [
@@ -2166,6 +2166,19 @@
    "name": "Microsoft (other)",
    "cves": [
     {
+     "id": "CVE-2026-145693",
+     "published": "2026-12-07T19:17:39Z",
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+     "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+     "vendor": "Microsoft",
+     "product": "Exchange Server",
+     "kev": true,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+    },
+    {
      "id": "CVE-2026-118154",
      "published": "2026-11-10T19:19:37Z",
      "score": 8.8,
@@ -2341,8 +2354,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
      "description": "Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
-     "vendor": "",
-     "product": "",
+     "vendor": "Microsoft",
+     "product": "Exchange Server",
      "kev": false,
      "epss": 0.00867,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77910"
@@ -2354,8 +2367,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
      "description": "Stack-based buffer overflow in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
-     "vendor": "",
-     "product": "",
+     "vendor": "Microsoft",
+     "product": "Exchange Server",
      "kev": false,
      "epss": 0.01809,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-70571"
@@ -2367,8 +2380,8 @@
      "severity": "CRITICAL",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
      "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
-     "vendor": "",
-     "product": "",
+     "vendor": "Microsoft",
+     "product": "Exchange Server",
      "kev": false,
      "epss": 0.01286,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-70279"
@@ -2385,48 +2398,18 @@
      "kev": false,
      "epss": 0.0279,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96940"
-    },
-    {
-     "id": "CVE-2026-69641",
-     "published": "2026-09-08T18:19:36Z",
-     "score": 9.1,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-     "description": "Missing authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
-     "vendor": "Microsoft",
-     "product": "Exchange Server",
-     "kev": false,
-     "epss": 0.0094,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69641"
-    },
-    {
-     "id": "CVE-2026-69380",
-     "published": "2026-09-08T18:18:58Z",
-     "score": 8.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
-     "description": "Missing authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
-     "vendor": "Microsoft",
-     "product": "Exchange Server",
-     "kev": false,
-     "epss": 0.00784,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69380"
-    },
-    {
-     "id": "CVE-2026-69378",
-     "published": "2026-09-08T18:18:58Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "Uncontrolled recursion in Microsoft Exchange Server allows an unauthorized attacker to deny service over a network.",
-     "vendor": "Microsoft",
-     "product": "Exchange Server",
-     "kev": false,
-     "epss": 0.01336,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69378"
     }
    ],
    "kev": [
+    {
+     "cveID": "CVE-2026-145693",
+     "vendorProject": "Microsoft",
+     "product": "Exchange Server",
+     "vulnerabilityName": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+     "dateAdded": "2026-12-07",
+     "dueDate": "2026-12-10",
+     "ransomware": "Unknown"
+    },
     {
      "cveID": "CVE-2026-139934",
      "vendorProject": "Microsoft",
@@ -2642,15 +2625,6 @@
      "dateAdded": "2024-03-26",
      "dueDate": "2024-04-16",
      "ransomware": "Known"
-    },
-    {
-     "cveID": "CVE-2024-21410",
-     "vendorProject": "Microsoft",
-     "product": "Exchange Server",
-     "vulnerabilityName": "Microsoft Exchange Server Privilege Escalation Vulnerability",
-     "dateAdded": "2024-02-15",
-     "dueDate": "2024-03-07",
-     "ransomware": "Unknown"
     }
    ]
   },
@@ -2658,6 +2632,19 @@
    "key": "ibm",
    "name": "IBM",
    "cves": [
+    {
+     "id": "CVE-2026-143571",
+     "published": "2026-12-07T02:18:27Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: PPC: Book3S HV: Take SRCU read lock around kvmppc_h_page_init() call\n\nSince there is no srcu read lock around kvmppc_h_page_init(), a\n\"suspicious rcu_dereference_check() usage\" can be triggered by running\nhost linux with CONFIG_PROVE_RCU=y and th…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00388,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143571"
+    },
     {
      "id": "CVE-2026-108183",
      "published": "2026-12-03T21:17:52Z",
@@ -2730,8 +2717,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
      "description": "IBM i 7.3, 7.4, 7.5, and 7.6 could allow an authenticated user to gain elevated privileges due to an unqualified library call. A bad actor could cause user-controlled code to run with administrator privilege.",
-     "vendor": "",
-     "product": "",
+     "vendor": "Ibm",
+     "product": "I",
      "kev": false,
      "epss": 0.00711,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124158"
@@ -2795,8 +2782,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
      "description": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information, tamper with data, or cause a denial of service due to improper authorization controls leading to a namespace collision between user and flow storage.",
-     "vendor": "",
-     "product": "",
+     "vendor": "Langflow",
+     "product": "Langflow",
      "kev": false,
      "epss": 0.00695,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127067"
@@ -2808,8 +2795,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
      "description": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow, which executed custom component code, b…",
-     "vendor": "",
-     "product": "",
+     "vendor": "Langflow",
+     "product": "Langflow",
      "kev": false,
      "epss": 0.00711,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128867"
@@ -2821,8 +2808,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
      "description": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows as tools, with custom component code restricted to administrators when that control is enabled. When generating tool schemas during listing, the interface instantiated stored components before …",
-     "vendor": "",
-     "product": "",
+     "vendor": "Langflow",
+     "product": "Langflow",
      "kev": false,
      "epss": 0.00721,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128876"
@@ -2834,8 +2821,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
      "description": "IBM Langflow OSS 1.0.0 through 1.13.0 agentic MCP endpoint uses an internal client to send requests to the server's own API, and this client is intended to contact only the server itself. The destination address was derived from the Host header supplied by the requester, and no list of trusted host names was enforced. …",
-     "vendor": "",
-     "product": "",
+     "vendor": "Langflow",
+     "product": "Langflow",
      "kev": false,
      "epss": 0.00373,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128877"
@@ -2847,8 +2834,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
      "description": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated user to execute arbitrary commands with elevated privileges on the system due to improper validation of user supplied input.",
-     "vendor": "",
-     "product": "",
+     "vendor": "Langflow",
+     "product": "Langflow",
      "kev": false,
      "epss": 0.00785,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120601"
@@ -2860,8 +2847,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
      "description": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in an expression evaluation.",
-     "vendor": "",
-     "product": "",
+     "vendor": "Langflow",
+     "product": "Langflow",
      "kev": false,
      "epss": 0.01083,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122088"
@@ -2873,8 +2860,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
      "description": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code.",
-     "vendor": "",
-     "product": "",
+     "vendor": "Langflow",
+     "product": "Langflow",
      "kev": false,
      "epss": 0.01083,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127065"
@@ -2886,8 +2873,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
      "description": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to an AST denylist bypass allowing code-as-data patterns to evade the check.",
-     "vendor": "",
-     "product": "",
+     "vendor": "Langflow",
+     "product": "Langflow",
      "kev": false,
      "epss": 0.01043,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120069"
@@ -2899,24 +2886,11 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
      "description": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to an authorization bypass resulting from improper enforcement of administrator-only code execution policies on stored workflow definitions.",
-     "vendor": "",
-     "product": "",
+     "vendor": "Langflow",
+     "product": "Langflow",
      "kev": false,
      "epss": 0.00838,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120078"
-    },
-    {
-     "id": "CVE-2026-119356",
-     "published": "2026-12-03T03:18:40Z",
-     "score": 9.1,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "description": "IBM Concert 1.0 through 3.0.1.1 could allow a remote attacker to bypass security restrictions due to improper verification of token signatures.",
-     "vendor": "Ibm",
-     "product": "Concert",
-     "kev": false,
-     "epss": 0.00406,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119356"
     }
    ],
    "kev": [
@@ -2944,6 +2918,32 @@
    "key": "drupal",
    "name": "Drupal",
    "cves": [
+    {
+     "id": "CVE-2026-142413",
+     "published": "2026-12-04T23:16:53Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "description": "Incorrect Permission Assignment for Critical Resource vulnerability in Drupal Database Export UI allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Database Export UI versions: from 0.0.0 to 1.0.6.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.0025,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142413"
+    },
+    {
+     "id": "CVE-2026-142163",
+     "published": "2026-12-04T23:16:51Z",
+     "score": 8.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
+     "description": "Improper Restriction of Excessive Authentication Attempts vulnerability in Drupal E-mail OTP Login allows Brute Force. This issue affects E-mail OTP Login versions: from 0.0.0 to 1.0.8.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00319,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142163"
+    },
     {
      "id": "CVE-2026-132165",
      "published": "2026-11-26T01:17:10Z",
@@ -3177,32 +3177,6 @@
      "kev": false,
      "epss": 0.00419,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118562"
-    },
-    {
-     "id": "CVE-2026-118549",
-     "published": "2026-10-30T04:18:20Z",
-     "score": 7.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
-     "description": "Improper Neutralization of Input During Web Page Generation (\"Cross-site Scripting\") vulnerability in Drupal AI (Artificial Intelligence) allows Cross-Site Scripting (XSS). This issue affects AI (Artificial Intelligence) versions: from 0.0.0 to 1.4.11, from 1.5.0 to 1.5.2.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00243,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118549"
-    },
-    {
-     "id": "CVE-2026-114573",
-     "published": "2026-10-30T04:18:17Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Improperly Controlled Modification of Dynamically-Determined Object Attributes vulnerability in Drupal Monster Menus allows Object Injection. This issue affects Monster Menus versions: from 0.0.0 to 9.5.6.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.0045,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114573"
     }
    ],
    "kev": [
@@ -4326,123 +4300,6 @@
      "kev": false,
      "epss": 0.00665,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106043"
-    },
-    {
-     "id": "CVE-2026-18851",
-     "published": "2026-09-08T15:18:42Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Missing authorization in Ivanti Endpoint Manager Mobile before version 12.10.0.0, 12.9.0.2, and 12.8.0.4 allows a remote authenticated attacker to escalate their privileges to admin.",
-     "vendor": "Ivanti",
-     "product": "Endpoint Manager Mobile",
-     "kev": false,
-     "epss": 0.01025,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18851"
-    },
-    {
-     "id": "CVE-2026-12744",
-     "published": "2026-09-08T15:18:41Z",
-     "score": 9.8,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "A Deserialization of Untrusted Data vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote unauthenticated attacker to execute arbitrary code on the server.",
-     "vendor": "Ivanti",
-     "product": "Neurons For Itsm",
-     "kev": false,
-     "epss": 0.02255,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12744"
-    },
-    {
-     "id": "CVE-2026-12745",
-     "published": "2026-09-08T15:18:41Z",
-     "score": 9.8,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "A Deserialization of Untrusted Data vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote unauthenticated attacker to execute arbitrary code on the server.",
-     "vendor": "Ivanti",
-     "product": "Neurons For Itsm",
-     "kev": false,
-     "epss": 0.02179,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12745"
-    },
-    {
-     "id": "CVE-2026-12645",
-     "published": "2026-09-08T15:18:40Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "A Missing Authorization vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote authenticated attacker to execute arbitrary code on the server.",
-     "vendor": "Ivanti",
-     "product": "Neurons For Itsm",
-     "kev": false,
-     "epss": 0.01281,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12645"
-    },
-    {
-     "id": "CVE-2026-12646",
-     "published": "2026-09-08T15:18:40Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "A Missing Authorization vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote authenticated attacker to execute arbitrary code on the server.",
-     "vendor": "Ivanti",
-     "product": "Neurons For Itsm",
-     "kev": false,
-     "epss": 0.01237,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12646"
-    },
-    {
-     "id": "CVE-2026-12647",
-     "published": "2026-09-08T15:18:40Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "A Missing Authorization vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote authenticated attacker to execute arbitrary code on the server.",
-     "vendor": "Ivanti",
-     "product": "Neurons For Itsm",
-     "kev": false,
-     "epss": 0.01237,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12647"
-    },
-    {
-     "id": "CVE-2026-12648",
-     "published": "2026-09-08T15:18:40Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "A Deserialization of Untrusted Data vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote authenticated attacker to execute arbitrary code on the server.",
-     "vendor": "Ivanti",
-     "product": "Neurons For Itsm",
-     "kev": false,
-     "epss": 0.01492,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12648"
-    },
-    {
-     "id": "CVE-2026-12650",
-     "published": "2026-09-08T15:18:40Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "A Deserialization of Untrusted Data vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote authenticated attacker to execute arbitrary code on the server.",
-     "vendor": "Ivanti",
-     "product": "Neurons For Itsm",
-     "kev": false,
-     "epss": 0.01553,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12650"
-    },
-    {
-     "id": "CVE-2026-12651",
-     "published": "2026-09-08T15:18:40Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "A Deserialization of Untrusted Data vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote authenticated attacker to execute arbitrary code on the server.",
-     "vendor": "Ivanti",
-     "product": "Neurons For Itsm",
-     "kev": false,
-     "epss": 0.01492,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12651"
     }
    ],
    "kev": [
@@ -4677,6 +4534,19 @@
    "key": "oracle",
    "name": "Oracle",
    "cves": [
+    {
+     "id": "CVE-2026-64854",
+     "published": "2026-12-07T20:18:11Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, when LDAP IAM is configured through --iam-ldap-*, LdapIAMService.buildSearchFilter() in auth/iam_ldap.go interpolates an unescaped access-key ID into an LDAP filter before the request signature is verified. Presigned URL X-Amz-Credential an…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64854"
+    },
     {
      "id": "CVE-2026-142192",
      "published": "2026-12-02T17:17:40Z",
@@ -4923,19 +4793,6 @@
      "kev": false,
      "epss": 0.00249,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91556"
-    },
-    {
-     "id": "CVE-2026-91566",
-     "published": "2026-11-17T22:19:24Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Vulnerability in the Oracle Service Bus product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Service Bus.  Successful attacks of this …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00249,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91566"
     }
    ],
    "kev": [
@@ -5448,6 +5305,32 @@
    "name": "Atlassian",
    "cves": [
     {
+     "id": "CVE-2026-77245",
+     "published": "2026-12-07T16:18:26Z",
+     "score": 8.7,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, the icon_url parameter in Jira issue/project creation/update tools accepts a URL that is fetched server-side without validation. An attacker controlling the AI tool invocation (or a malicious MC…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77245"
+    },
+    {
+     "id": "CVE-2026-145373",
+     "published": "2026-12-07T16:18:03Z",
+     "score": 8.7,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, attachment download/fetch tools pass attacker-supplied attachment URLs directly to the HTTP client without validation of the URL scheme or host. This can result in server-side request forgery en…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145373"
+    },
+    {
      "id": "CVE-2026-21600",
      "published": "2026-11-17T18:17:57Z",
      "score": 8.9,
@@ -5680,32 +5563,6 @@
      "kev": false,
      "epss": 0.00489,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77262"
-    },
-    {
-     "id": "CVE-2026-77256",
-     "published": "2026-09-22T19:16:50Z",
-     "score": 8.3,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to 0.22.0, the plaintext OAuth fallback file containing refresh and access tokens is written with permissions inherited from the process umask. Under common or permissive configurations, other local users can read…",
-     "vendor": "Mcp-Atlassian",
-     "product": "Mcp Atlassian",
-     "kev": false,
-     "epss": 0.00347,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77256"
-    },
-    {
-     "id": "CVE-2026-77257",
-     "published": "2026-09-22T19:16:50Z",
-     "score": 8.3,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to 0.22.0, HTTP-exposed Jira and Confluence upload tools pass a caller-provided file_path to local file operations without restricting it to the workspace. A remote MCP caller with tool access can cause the server…",
-     "vendor": "Mcp-Atlassian",
-     "product": "Mcp Atlassian",
-     "kev": false,
-     "epss": 0.00386,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77257"
     }
    ],
    "kev": [
@@ -6937,6 +6794,45 @@
    "name": "Apple",
    "cves": [
     {
+     "id": "CVE-2026-146634",
+     "published": "2026-12-07T15:22:52Z",
+     "score": 8.6,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "supertokens-node before 22.1.2, 23.1.1, and 24.0.4 contains an open redirect vulnerability in appleRedirectHandlerPOST that allows unauthenticated attackers to steal OAuth credentials via an unsigned state parameter. Attackers can send a crafted Apple sign-in link whose state frontendRedirectURI points to their host, c…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146634"
+    },
+    {
+     "id": "CVE-2026-146635",
+     "published": "2026-12-07T15:22:52Z",
+     "score": 8.6,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "supertokens-python before 0.29.3, 0.30.4, and 0.31.4 contains an open redirect vulnerability in apple_redirect_handler_post that leaks OAuth codes via unsigned state. Attackers can send crafted Apple sign-in links whose state frontendRedirectURI points to attacker hosts, capturing authorization codes and id_tokens to t…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146635"
+    },
+    {
+     "id": "CVE-2026-146636",
+     "published": "2026-12-07T15:22:52Z",
+     "score": 8.6,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "supertokens-golang before 0.26.1 contains an open redirect vulnerability in appleRedirectHandlerPOST that allows unauthenticated attackers to steal OAuth credentials via an unsigned state parameter. Attackers can send victims crafted Apple sign-in links whose frontendRedirectURI forwards the authorization code and id_t…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146636"
+    },
+    {
      "id": "CVE-2026-142551",
      "published": "2026-12-02T21:18:16Z",
      "score": 8.1,
@@ -7156,45 +7052,6 @@
      "kev": false,
      "epss": 0.00213,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120808"
-    },
-    {
-     "id": "CVE-2026-54146",
-     "published": "2026-11-05T17:18:20Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-     "description": "OpenHuman is an open-source agent harness available as a desktop application and Rust library. From 0.53.15 before 0.57.5 on macOS, core_process.rs in the Tauri desktop process publishes the per-launch OPENHUMAN_CORE_TOKEN bearer credential in its process environment even though the core now runs as an in-process task.…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00197,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54146"
-    },
-    {
-     "id": "CVE-2026-117656",
-     "published": "2026-10-31T00:16:51Z",
-     "score": 9.3,
-     "severity": "CRITICAL",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Acceptance of Extraneous Untrusted Data With Trusted Data vulnerability in the Sign in with Apple strategy in pow-auth Assent allows an unauthenticated remote attacker to impersonate another user via the user parameter of the authorization callback.\n\nApple posts the user's name to the callback endpoint in a user form p…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00303,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-117656"
-    },
-    {
-     "id": "CVE-2026-114820",
-     "published": "2026-10-24T19:17:04Z",
-     "score": 9.1,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "description": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE).  Supported versions that are affected are Oracle Java SE: 8u511-b32, 8u511-perf-b32, 11.0.33.0.2, 17.0.21.0.2, 21.0.13.0.2, 25.0.5.0.2, 27.0.1.0.2; Oracle GraalVM for JDK: 17.0.21.…",
-     "vendor": "Oracle",
-     "product": "Jdk",
-     "kev": false,
-     "epss": 0.0043,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114820"
     }
    ],
    "kev": [
@@ -7428,7 +7285,268 @@
   {
    "key": "linux",
    "name": "Linux Kernel",
-   "cves": [],
+   "cves": [
+    {
+     "id": "CVE-2026-65152",
+     "published": "2026-12-07T18:18:04Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+     "description": "NVIDIA GPU Display Driver for Linux contains a vulnerability in its kernel-mode driver where a local,  unprivileged attacker with access to GPU  device  interfaces could exploit  incorrect authorization to  modify read-only memory  shared with the host. A  successful exploit may  lead  to code execution, denial of  ser…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65152"
+    },
+    {
+     "id": "CVE-2026-145918",
+     "published": "2026-12-07T02:18:57Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nksmbd: pin parent dentries in SMB2 CREATE ACL path\n\nsmb2_open() and smb_inherit_dacl() read a child's d_parent without a\ndentry reference. A concurrent SMB request can move the child and\nremove the parent while CREATE uses its inode for permission, st…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00304,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145918"
+    },
+    {
+     "id": "CVE-2026-145906",
+     "published": "2026-12-07T02:18:56Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nfirmware: arm_scmi: imx: Validate MISC control response size\n\nscmi_imx_misc_ctrl_get() uses @num to report the number of\nvalues returned by firmware, but it did not retain the caller's value\nas the capacity of @val.\n\nA response with more values than t…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00309,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145906"
+    },
+    {
+     "id": "CVE-2026-145913",
+     "published": "2026-12-07T02:18:56Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\npNFS: avoid repeatedly cancelling I/O for the same lseg\n\nCommit b739a5bd9d9f (\"NFSv4/flexfiles: Cancel I/O if the layout is\nrecalled or revoked\") added I/O cancellation when a layout segment is\ninvalidated while outstanding references remain.\n\nThe inv…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00363,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145913"
+    },
+    {
+     "id": "CVE-2026-145907",
+     "published": "2026-12-07T02:18:56Z",
+     "score": 7.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nfirmware: arm_scmi: imx: Track copied syslog words\n\nThe MISC syslog iterator records the number of returned words plus\nfirmware-reported remaining words in the caller's size output.\n\nThe debugfs consumer uses that value to dump its fixed-size buffer. …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00286,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145907"
+    },
+    {
+     "id": "CVE-2026-145898",
+     "published": "2026-12-07T02:18:55Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/msm/gem: Disallow nr_bos for VM_BIND contexts\n\nIf using VM_BIND, it is invalid to attach BOs to a GEM_SUBMIT ioctl.\nOnly the VM_BIND ioctl should be used for binding objects.\n\nPatchwork: https://patchwork.freedesktop.org/patch/765330/",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00293,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145898"
+    },
+    {
+     "id": "CVE-2026-145903",
+     "published": "2026-12-07T02:18:55Z",
+     "score": 7.0,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nirqchip/gic-v4: Clear the domain and fwnode pointers after freeing them\n\nThe GICv4 allocation and teardown paths free their irq domains and\nfwnodes but leave the pointers set, and the allocation error paths test\nthose pointers before removing them. st…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00304,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145903"
+    },
+    {
+     "id": "CVE-2026-143786",
+     "published": "2026-12-07T02:18:52Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: lpfc: Fix race conditions in ELS retry handling\n\nThis patch addresses a race condition in the lpfc driver's ELS retry event\nhandling that can lead to a use-after-free in the\nlpfc_cancel_retry_delay_tmo(), where the NLP_DELAY_TMO flag is cleared\n…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00353,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143786"
+    },
+    {
+     "id": "CVE-2026-143777",
+     "published": "2026-12-07T02:18:51Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: SMP: Serialize link key updates from smp_notify_keys()\n\nsmp_notify_keys() runs from the L2CAP RX path without hdev->lock, yet\nhci_add_link_key() and the debug key removal modify hdev->link_keys and\ndereference entries returned by hci_find_l…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00323,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143777"
+    },
+    {
+     "id": "CVE-2026-143754",
+     "published": "2026-12-07T02:18:48Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: bcm4908_enet: order the TX ring index accesses\n\nSince the TX interrupt was added, poll_tx() runs in its own NAPI and\ndoes not take the TX queue lock, so it and start_xmit() share the TX\nring with only the two indexes between them. Nothing orders …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00363,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143754"
+    },
+    {
+     "id": "CVE-2026-143755",
+     "published": "2026-12-07T02:18:48Z",
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: bcm4908_enet: publish the buffer address before OWN\n\nbcm4908_enet_dma_alloc_rx_buf() hands a descriptor to the DMA by\nwriting its control word, with DMA_CTL_STATUS_OWN, first and the new\nbuffer address second. If the DMA read the descriptor betwe…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00304,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143755"
+    },
+    {
+     "id": "CVE-2026-143757",
+     "published": "2026-12-07T02:18:48Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: bcm4908_enet: fix the TX ring wrap\n\nstart_xmit() wraps write_idx at length - 1 and sets WRAP on the\ndescriptor at length - 2, while poll_tx() wraps read_idx at length,\nand the free descriptor count is taken from length. With read_idx at 0\nand wri…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00304,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143757"
+    },
+    {
+     "id": "CVE-2026-143744",
+     "published": "2026-12-07T02:18:47Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/mlx5e: Release FIB event work flows before dropping RTNL\n\nThe FIB event work, neigh update work and the neigh stats work all use\nflow->tmp_list to hold the encap flows they work on, while RTNL is what\nkeeps them from using it at the same time.\n\nml…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00304,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143744"
+    },
+    {
+     "id": "CVE-2026-143741",
+     "published": "2026-12-07T02:18:46Z",
+     "score": 7.0,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/mlx5: DR, Fix out-of-bounds write when sync to HW fails\n\nmlx5dr_icm_free_chunk() moves a freed chunk to the \"hot\" chunks array by\nwriting it to hot_chunks_arr and, once the accumulated hot memory\ncrosses a threshold, triggers a sync to HW that flu…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00296,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143741"
+    },
+    {
+     "id": "CVE-2026-143724",
+     "published": "2026-12-07T02:18:45Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nASoC: fsl_asrc_m2m: allow only one task at a time per stream\n\nAll tasks of a stream share one pair and one set of DMA channels, and\nget_caps() advertises a single fragment, but the compress core allows\nup to 64 tasks. A second task requests the pair a…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00293,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143724"
+    },
+    {
+     "id": "CVE-2026-143725",
+     "published": "2026-12-07T02:18:45Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nASoC: fsl_easrc: fix context ownership on repeated hw_params\n\nhw_params() can be called again without hw_free() in between.\nfsl_easrc_hw_params() then requests a second context while the stream\nstill owns the first one, which is never released. After …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00363,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143725"
+    },
+    {
+     "id": "CVE-2026-143726",
+     "published": "2026-12-07T02:18:45Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nASoC: fsl_asrc: fix pair ownership on repeated or failed hw_params\n\nhw_params() can be called again without hw_free() in between, and\nhw_free() is also called after a failed hw_params().\n\nfsl_asrc_request_pair() always takes a new pair, so a second hw…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00304,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143726"
+    },
+    {
+     "id": "CVE-2026-143727",
+     "published": "2026-12-07T02:18:45Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nASoC: fsl_asrc_m2m: fix out-of-bounds write when draining the output FIFO\n\nasrc_read_last_fifo() checks the FIFO fill level, a number of frames,\nagainst a length in bytes, and ignores the frames already drained by\nprevious iterations of its retry loop…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00293,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143727"
+    },
+    {
+     "id": "CVE-2026-143718",
+     "published": "2026-12-07T02:18:44Z",
+     "score": 7.0,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Let the bpf_fastcall boundary cover the longest pattern\n\nA subprog can have bpf_fastcall patterns of different length:\n\n  *(u64 *)(r10 - 8) = r2\n  *(u64 *)(r10 - 16) = r1\n  call bpf_get_smp_processor_id\n  r1 = *(u64 *)(r10 - 16)\n  r2 = *(u64 *)(r…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00296,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143718"
+    },
+    {
+     "id": "CVE-2026-143669",
+     "published": "2026-12-07T02:18:39Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Reject kernel threads in bpf_task_work_schedule()\n\nbpf_task_work_schedule_signal() on a kernel thread sets\nTIF_NOTIFY_SIGNAL, but the thread never returns to user space, so\nnothing clears it and signal_pending() stays true. Interruptible sleeps\ni…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00198,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143669"
+    }
+   ],
    "kev": [
     {
      "cveID": "CVE-2026-46300",
@@ -7617,6 +7735,19 @@
    "name": "WordPress",
    "cves": [
     {
+     "id": "CVE-2026-109872",
+     "published": "2026-12-07T18:17:47Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "description": "The ThemeREX Addons plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 2.48.0 via the 'chat' parameter. This makes it possible for unauthenticated attackers to read the contents of arbitrary files on the server, which can contain sensitive information.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109872"
+    },
+    {
      "id": "CVE-2026-118419",
      "published": "2026-12-06T06:17:14Z",
      "score": 7.1,
@@ -7626,7 +7757,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00339,
+     "epss": 0.00355,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118419"
     },
     {
@@ -7847,7 +7978,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00274,
+     "epss": 0.00449,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89272"
     },
     {
@@ -7860,21 +7991,8 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00267,
+     "epss": 0.00563,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89273"
-    },
-    {
-     "id": "CVE-2026-92988",
-     "published": "2026-12-05T06:16:43Z",
-     "score": 8.6,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
-     "description": "The SendPress Newsletters WordPress plugin through 1.26.1.20 does not sanitise a value taken from an unauthenticated request before using it in a SQL query, allowing unauthenticated attackers to extract data from the database through SQL injection.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00274,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92988"
     }
    ],
    "kev": [

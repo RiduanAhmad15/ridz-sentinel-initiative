@@ -1,6 +1,132 @@
 {
  "items": [
   {
+   "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+   "link": "https://isc.sans.edu/diary/rss/33586",
+   "source": "SANS ISC",
+   "published": "2026-12-08T02:00:03Z"
+  },
+  {
+   "title": "AARP takes systems offline over AI-related security concerns",
+   "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "source": "BleepingComputer",
+   "published": "2026-12-08T01:25:53Z"
+  },
+  {
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-07T22:32:02Z"
+  },
+  {
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "source": "BleepingComputer",
+   "published": "2026-12-07T22:15:18Z"
+  },
+  {
+   "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+   "link": "https://isc.sans.edu/diary/rss/33584",
+   "source": "SANS ISC",
+   "published": "2026-12-07T21:49:52Z"
+  },
+  {
+   "title": "LG Energy Solution cyberattack disrupts global production",
+   "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "source": "BleepingComputer",
+   "published": "2026-12-07T20:30:40Z"
+  },
+  {
+   "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+   "link": "https://isc.sans.edu/diary/rss/33582",
+   "source": "SANS ISC",
+   "published": "2026-12-07T20:05:35Z"
+  },
+  {
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "source": "BleepingComputer",
+   "published": "2026-12-07T18:25:28Z"
+  },
+  {
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "source": "The Hacker News",
+   "published": "2026-12-07T17:50:04Z"
+  },
+  {
+   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "source": "The Hacker News",
+   "published": "2026-12-07T16:12:42Z"
+  },
+  {
+   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "source": "BleepingComputer",
+   "published": "2026-12-07T15:00:10Z"
+  },
+  {
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "source": "BleepingComputer",
+   "published": "2026-12-07T14:51:42Z"
+  },
+  {
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "source": "The Hacker News",
+   "published": "2026-12-07T13:44:30Z"
+  },
+  {
+   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "source": "The Hacker News",
+   "published": "2026-12-07T12:56:26Z"
+  },
+  {
+   "title": "TeamViewer urges customers to patch max severity RCE chain",
+   "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "source": "BleepingComputer",
+   "published": "2026-12-07T12:21:42Z"
+  },
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "source": "CISA Advisories",
+   "published": "2026-12-07T12:00:00Z"
+  },
+  {
+   "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+   "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "source": "The Hacker News",
+   "published": "2026-12-07T11:39:40Z"
+  },
+  {
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "source": "BleepingComputer",
+   "published": "2026-12-07T11:18:27Z"
+  },
+  {
+   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-07T09:34:17Z"
+  },
+  {
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-07T08:30:41Z"
+  },
+  {
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "source": "The Hacker News",
+   "published": "2026-12-07T08:28:10Z"
+  },
+  {
    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
    "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
    "source": "The Hacker News",
@@ -49,24 +175,6 @@
    "published": "2026-12-06T17:23:14Z"
   },
   {
-   "title": "Monash IVF data breach exposes fertility, patient data",
-   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-   "source": "BleepingComputer",
-   "published": "2026-12-06T15:13:25Z"
-  },
-  {
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "source": "BleepingComputer",
-   "published": "2026-12-05T20:33:30Z"
-  },
-  {
-   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "source": "BleepingComputer",
-   "published": "2026-12-05T19:29:11Z"
-  },
-  {
    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
    "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
    "source": "The Hacker News",
@@ -77,18 +185,6 @@
    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
    "source": "The Hacker News",
    "published": "2026-12-05T17:28:53Z"
-  },
-  {
-   "title": "GL.iNet admits using reverse shells on routers during breach response",
-   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "source": "BleepingComputer",
-   "published": "2026-12-05T15:05:15Z"
-  },
-  {
-   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-   "source": "BleepingComputer",
-   "published": "2026-12-05T14:10:19Z"
   },
   {
    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -121,88 +217,16 @@
    "published": "2026-12-05T05:51:09Z"
   },
   {
-   "title": "G.SKILL website hacked to distribute malware in software downloads",
-   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-   "source": "BleepingComputer",
-   "published": "2026-12-04T21:56:42Z"
-  },
-  {
-   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-   "source": "BleepingComputer",
-   "published": "2026-12-04T19:18:19Z"
-  },
-  {
-   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-   "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-   "source": "BleepingComputer",
-   "published": "2026-12-04T18:09:49Z"
-  },
-  {
    "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
    "link": "https://isc.sans.edu/diary/rss/33576",
    "source": "SANS ISC",
    "published": "2026-12-04T17:26:31Z"
   },
   {
-   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "source": "The Hacker News",
-   "published": "2026-12-04T16:16:11Z"
-  },
-  {
-   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "source": "BleepingComputer",
-   "published": "2026-12-04T15:00:10Z"
-  },
-  {
-   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "source": "BleepingComputer",
-   "published": "2026-12-04T14:15:23Z"
-  },
-  {
-   "title": "OpenEMR healthcare software bugs exploited for credential theft",
-   "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-   "source": "BleepingComputer",
-   "published": "2026-12-04T13:05:24Z"
-  },
-  {
-   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "source": "The Hacker News",
-   "published": "2026-12-04T12:02:04Z"
-  },
-  {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
    "source": "CISA Advisories",
    "published": "2026-12-04T12:00:00Z"
-  },
-  {
-   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-   "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-   "source": "The Hacker News",
-   "published": "2026-12-04T11:36:14Z"
-  },
-  {
-   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-   "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-   "source": "The Hacker News",
-   "published": "2026-12-04T11:01:47Z"
-  },
-  {
-   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-   "source": "The Hacker News",
-   "published": "2026-12-04T07:26:58Z"
-  },
-  {
-   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-   "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-   "source": "The Hacker News",
-   "published": "2026-12-04T07:08:57Z"
   },
   {
    "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
@@ -235,18 +259,6 @@
    "published": "2026-12-03T02:00:03Z"
   },
   {
-   "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-   "link": "https://isc.sans.edu/diary/rss/33570",
-   "source": "SANS ISC",
-   "published": "2026-12-02T20:15:39Z"
-  },
-  {
-   "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-   "link": "https://isc.sans.edu/diary/rss/33562",
-   "source": "SANS ISC",
-   "published": "2026-12-02T19:03:55Z"
-  },
-  {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
    "source": "Krebs on Security",
@@ -257,12 +269,6 @@
    "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
    "source": "CISA Advisories",
    "published": "2026-12-02T12:00:00Z"
-  },
-  {
-   "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
-   "link": "https://isc.sans.edu/diary/rss/33566",
-   "source": "SANS ISC",
-   "published": "2026-12-02T02:00:02Z"
   },
   {
    "title": "Nextgen Healthcare Mirth Connect",
@@ -329,12 +335,6 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
    "source": "CISA Advisories",
    "published": "2026-11-24T12:00:00Z"
-  },
-  {
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Advisories",
-   "published": "2026-11-23T12:00:00Z"
   }
  ]
 }
