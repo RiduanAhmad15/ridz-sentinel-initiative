@@ -1,16 +1,112 @@
 {
  "items": [
   {
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+   "source": "The Hacker News",
+   "published": "2026-12-09T04:52:38Z"
+  },
+  {
+   "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+   "link": "https://isc.sans.edu/diary/rss/33590",
+   "source": "SANS ISC",
+   "published": "2026-12-09T02:00:02Z"
+  },
+  {
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "source": "Krebs on Security",
+   "published": "2026-12-09T00:42:14Z"
+  },
+  {
+   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+   "source": "BleepingComputer",
+   "published": "2026-12-08T22:56:57Z"
+  },
+  {
+   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-08T22:26:09Z"
+  },
+  {
+   "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+   "link": "https://isc.sans.edu/diary/rss/33588",
+   "source": "SANS ISC",
+   "published": "2026-12-08T22:19:54Z"
+  },
+  {
+   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+   "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+   "source": "BleepingComputer",
+   "published": "2026-12-08T21:55:55Z"
+  },
+  {
+   "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+   "source": "BleepingComputer",
+   "published": "2026-12-08T20:55:48Z"
+  },
+  {
+   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+   "source": "BleepingComputer",
+   "published": "2026-12-08T19:55:16Z"
+  },
+  {
+   "title": "Texas Workforce Commission down for days amid account hijack reports",
+   "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+   "source": "BleepingComputer",
+   "published": "2026-12-08T19:34:56Z"
+  },
+  {
+   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+   "source": "BleepingComputer",
+   "published": "2026-12-08T19:03:53Z"
+  },
+  {
+   "title": "New macOS malware hides remote access behind virtual display",
+   "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+   "source": "BleepingComputer",
+   "published": "2026-12-08T18:55:03Z"
+  },
+  {
+   "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+   "source": "BleepingComputer",
+   "published": "2026-12-08T18:41:02Z"
+  },
+  {
    "title": "Nestlé investigates cyberattack claimed by two hacking groups",
    "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
    "source": "BleepingComputer",
    "published": "2026-12-08T16:41:24Z"
   },
   {
+   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+   "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "source": "The Hacker News",
+   "published": "2026-12-08T16:41:03Z"
+  },
+  {
    "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
    "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
    "source": "BleepingComputer",
    "published": "2026-12-08T15:01:11Z"
+  },
+  {
+   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+   "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+   "source": "The Hacker News",
+   "published": "2026-12-08T13:31:48Z"
+  },
+  {
+   "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+   "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+   "source": "The Hacker News",
+   "published": "2026-12-08T12:50:20Z"
   },
   {
    "title": "Siemens Mendix OIDC Provider",
@@ -133,46 +229,16 @@
    "published": "2026-12-08T02:00:03Z"
   },
   {
-   "title": "AARP takes systems offline over AI-related security concerns",
-   "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-   "source": "BleepingComputer",
-   "published": "2026-12-08T01:25:53Z"
-  },
-  {
-   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-07T22:32:02Z"
-  },
-  {
-   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-   "source": "BleepingComputer",
-   "published": "2026-12-07T22:15:18Z"
-  },
-  {
    "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
    "link": "https://isc.sans.edu/diary/rss/33584",
    "source": "SANS ISC",
    "published": "2026-12-07T21:49:52Z"
   },
   {
-   "title": "LG Energy Solution cyberattack disrupts global production",
-   "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-   "source": "BleepingComputer",
-   "published": "2026-12-07T20:30:40Z"
-  },
-  {
    "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
    "link": "https://isc.sans.edu/diary/rss/33582",
    "source": "SANS ISC",
    "published": "2026-12-07T20:05:35Z"
-  },
-  {
-   "title": "HashiCorp GitHub breach exposes keys used to publish software",
-   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-   "source": "BleepingComputer",
-   "published": "2026-12-07T18:25:28Z"
   },
   {
    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
@@ -187,18 +253,6 @@
    "published": "2026-12-07T16:12:42Z"
   },
   {
-   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-   "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-   "source": "BleepingComputer",
-   "published": "2026-12-07T15:00:10Z"
-  },
-  {
-   "title": "DoorDash hack allegedly exposed 274 million email addresses",
-   "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-   "source": "BleepingComputer",
-   "published": "2026-12-07T14:51:42Z"
-  },
-  {
    "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
    "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
    "source": "The Hacker News",
@@ -209,12 +263,6 @@
    "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
    "source": "The Hacker News",
    "published": "2026-12-07T12:56:26Z"
-  },
-  {
-   "title": "TeamViewer urges customers to patch max severity RCE chain",
-   "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-   "source": "BleepingComputer",
-   "published": "2026-12-07T12:21:42Z"
   },
   {
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -229,30 +277,6 @@
    "published": "2026-12-07T11:39:40Z"
   },
   {
-   "title": "NRG Energy discloses data breach exposing customer information",
-   "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-   "source": "BleepingComputer",
-   "published": "2026-12-07T11:18:27Z"
-  },
-  {
-   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-   "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-   "source": "The Hacker News",
-   "published": "2026-12-07T08:28:10Z"
-  },
-  {
-   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "source": "The Hacker News",
-   "published": "2026-12-07T06:16:21Z"
-  },
-  {
-   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-   "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "source": "The Hacker News",
-   "published": "2026-12-07T05:42:14Z"
-  },
-  {
    "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
    "link": "https://isc.sans.edu/diary/rss/33580",
    "source": "SANS ISC",
@@ -263,12 +287,6 @@
    "link": "https://isc.sans.edu/diary/rss/33578",
    "source": "SANS ISC",
    "published": "2026-12-06T21:21:01Z"
-  },
-  {
-   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-   "source": "The Hacker News",
-   "published": "2026-12-05T18:12:30Z"
   },
   {
    "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
@@ -299,18 +317,6 @@
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
    "source": "CISA Advisories",
    "published": "2026-12-03T12:00:00Z"
-  },
-  {
-   "title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-   "link": "https://isc.sans.edu/diary/rss/33546",
-   "source": "SANS ISC",
-   "published": "2026-12-03T03:17:01Z"
-  },
-  {
-   "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-   "link": "https://isc.sans.edu/diary/rss/33572",
-   "source": "SANS ISC",
-   "published": "2026-12-03T02:00:03Z"
   },
   {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
