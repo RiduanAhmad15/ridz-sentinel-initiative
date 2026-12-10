@@ -1,7 +1,61 @@
 {
- "count": 1815,
- "catalogVersion": "2026.12.08",
+ "count": 1821,
+ "catalogVersion": "2026.12.09",
  "items": [
+  {
+   "cveID": "CVE-2026-23871",
+   "vendorProject": "Meta Platforms",
+   "product": "WhatsApp",
+   "vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "dateAdded": "2026-12-09",
+   "dueDate": "2026-12-23",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-52910",
+   "vendorProject": "Linux",
+   "product": "Kernel",
+   "vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "dateAdded": "2026-12-09",
+   "dueDate": "2026-12-12",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-142748",
+   "vendorProject": "Microsoft",
+   "product": ".NET Framework",
+   "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability",
+   "dateAdded": "2026-12-09",
+   "dueDate": "2026-12-12",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-145717",
+   "vendorProject": "F5",
+   "product": "BIG-IP APM",
+   "vulnerabilityName": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "dateAdded": "2026-12-09",
+   "dueDate": "2026-12-12",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-144435",
+   "vendorProject": "F5",
+   "product": "AI Guardrails and Red Team",
+   "vulnerabilityName": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "dateAdded": "2026-12-09",
+   "dueDate": "2026-12-23",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-131530",
+   "vendorProject": "Cisco",
+   "product": "Secure Email Gateway",
+   "vulnerabilityName": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "dateAdded": "2026-12-09",
+   "dueDate": "2026-12-12",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-145693",
    "vendorProject": "Microsoft",
@@ -487,63 +541,27 @@
    "dateAdded": "2026-10-28",
    "dueDate": "2026-11-11",
    "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-46300",
-   "vendorProject": "Linux",
-   "product": "Kernel",
-   "vulnerabilityName": "Linux Kernel Missing Initialization of a Variable Vulnerability",
-   "dateAdded": "2026-10-28",
-   "dueDate": "2026-10-31",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-48356",
-   "vendorProject": "Adobe",
-   "product": "Commerce and Magento",
-   "vulnerabilityName": "Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability",
-   "dateAdded": "2026-10-27",
-   "dueDate": "2026-11-10",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-111497",
-   "vendorProject": "Google",
-   "product": "Brotli",
-   "vulnerabilityName": "Google Brotli Unchecked Return Value Vulnerability",
-   "dateAdded": "2026-10-27",
-   "dueDate": "2026-11-10",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-109618",
-   "vendorProject": "PHP Group",
-   "product": "PHP",
-   "vulnerabilityName": "PHP Memory Corruption Vulnerability",
-   "dateAdded": "2026-10-26",
-   "dueDate": "2026-10-29",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-109619",
-   "vendorProject": "PHP Group",
-   "product": "PHP",
-   "vulnerabilityName": "PHP Stale Internal Request-State Vulnerability",
-   "dateAdded": "2026-10-26",
-   "dueDate": "2026-10-29",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-114625",
-   "vendorProject": "Arista",
-   "product": "VeloCloud Orchestrator",
-   "vulnerabilityName": "Arista VeloCloud Orchestrator SQL Injection Vulnerability",
-   "dateAdded": "2026-10-23",
-   "dueDate": "2026-10-26",
-   "ransomware": "Unknown"
   }
  ],
  "watch": [
+  {
+   "cveID": "CVE-2026-145717",
+   "vendorProject": "F5",
+   "product": "BIG-IP APM",
+   "vulnerabilityName": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "dateAdded": "2026-12-09",
+   "dueDate": "2026-12-12",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-144435",
+   "vendorProject": "F5",
+   "product": "AI Guardrails and Red Team",
+   "vulnerabilityName": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "dateAdded": "2026-12-09",
+   "dueDate": "2026-12-23",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-94127",
    "vendorProject": "F5",
@@ -749,6 +767,15 @@
    "vulnerabilityName": "VMware vCenter Server Out-of-Bounds Write Vulnerability",
    "dateAdded": "2024-01-22",
    "dueDate": "2024-02-12",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-131530",
+   "vendorProject": "Cisco",
+   "product": "Secure Email Gateway",
+   "vulnerabilityName": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "dateAdded": "2026-12-09",
+   "dueDate": "2026-12-12",
    "ransomware": "Unknown"
   },
   {
@@ -965,15 +992,6 @@
    "vulnerabilityName": "Cisco IOS and IOS XE Software SNMP Denial of Service and Remote Code Execution Vulnerability",
    "dateAdded": "2025-09-29",
    "dueDate": "2025-10-20",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2025-20362",
-   "vendorProject": "Cisco",
-   "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
-   "vulnerabilityName": "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Missing Authorization Vulnerability",
-   "dateAdded": "2025-09-25",
-   "dueDate": "2025-09-26",
    "ransomware": "Unknown"
   },
   {
@@ -1202,6 +1220,15 @@
    "ransomware": "Unknown"
   },
   {
+   "cveID": "CVE-2026-142748",
+   "vendorProject": "Microsoft",
+   "product": ".NET Framework",
+   "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability",
+   "dateAdded": "2026-12-09",
+   "dueDate": "2026-12-12",
+   "ransomware": "Unknown"
+  },
+  {
    "cveID": "CVE-2026-145693",
    "vendorProject": "Microsoft",
    "product": "Exchange Server",
@@ -1416,15 +1443,6 @@
    "dateAdded": "2024-08-21",
    "dueDate": "2024-09-11",
    "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2023-24955",
-   "vendorProject": "Microsoft",
-   "product": "SharePoint Server",
-   "vulnerabilityName": "Microsoft SharePoint Server Code Injection Vulnerability",
-   "dateAdded": "2024-03-26",
-   "dueDate": "2024-04-16",
-   "ransomware": "Known"
   },
   {
    "cveID": "CVE-2026-123218",
@@ -2963,6 +2981,15 @@
    "vulnerabilityName": "Apple Multiple Products WebKit Type Confusion Vulnerability",
    "dateAdded": "2024-01-23",
    "dueDate": "2024-02-13",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-52910",
+   "vendorProject": "Linux",
+   "product": "Kernel",
+   "vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "dateAdded": "2026-12-09",
+   "dueDate": "2026-12-12",
    "ransomware": "Unknown"
   },
   {
