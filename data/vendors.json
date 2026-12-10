@@ -14,7 +14,7 @@
      "vendor": "F5",
      "product": "Big-Ip Access Policy Manager",
      "kev": true,
-     "epss": null,
+     "epss": 0.04357,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
     },
     {
@@ -218,6 +218,19 @@
    "name": "Check Point",
    "cves": [
     {
+     "id": "CVE-2026-142540",
+     "published": "2026-12-10T04:17:19Z",
+     "score": 9.1,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+     "description": "The WP Database Backup – Unlimited Database & Files Backup by Backup for WP plugin for WordPress is vulnerable to Arbitrary File Write leading to Remote Code Execution in all versions up to, and including, 7.16 via the migration upload/extract AJAX handlers ('wpdbbkp_upload_site_chunk' and 'wpdbbkp_extract_uploaded_sit…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.01061,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142540"
+    },
+    {
      "id": "CVE-2026-146404",
      "published": "2026-12-09T20:24:04Z",
      "score": 8.6,
@@ -227,7 +240,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.01035,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146404"
     },
     {
@@ -240,7 +253,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00798,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116963"
     },
     {
@@ -305,7 +318,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01073,
+     "epss": 0.01059,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81193"
     },
     {
@@ -463,19 +476,6 @@
      "kev": false,
      "epss": 0.01083,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144475"
-    },
-    {
-     "id": "CVE-2026-86092",
-     "published": "2026-12-03T20:17:51Z",
-     "score": 7.0,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The user-mode verifier for the I2S configure system call, z_vrfy_i2s_configure() in drivers/i2s/i2s_handlers.c, validated the caller-supplied struct k_mem_slab * with K_SYSCALL_OBJ(). That is a point-in-time check: it confirms the object type, that the object is initialized, and that the calling thread holds permission…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.0022,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86092"
     }
    ],
    "kev": [
@@ -562,7 +562,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00499,
+     "epss": 0.00519,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147581"
     },
     {
@@ -588,7 +588,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00447,
+     "epss": 0.00483,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147583"
     },
     {
@@ -718,7 +718,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00212,
+     "epss": 0.00229,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141618"
     },
     {
@@ -1966,6 +1966,15 @@
    ],
    "kev": [
     {
+     "cveID": "CVE-2026-105519",
+     "vendorProject": "Microsoft",
+     "product": "Windows",
+     "vulnerabilityName": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+     "dateAdded": "2026-12-10",
+     "dueDate": "2026-12-13",
+     "ransomware": "Unknown"
+    },
+    {
      "cveID": "CVE-2026-96951",
      "vendorProject": "Microsoft",
      "product": "Windows",
@@ -2179,15 +2188,6 @@
      "vulnerabilityName": "Microsoft Windows Remote Code Execution Vulnerability",
      "dateAdded": "2025-10-06",
      "dueDate": "2025-10-27",
-     "ransomware": "Unknown"
-    },
-    {
-     "cveID": "CVE-2025-33053",
-     "vendorProject": "Microsoft",
-     "product": "Windows",
-     "vulnerabilityName": "Microsoft Windows External Control of File Name or Path Vulnerability",
-     "dateAdded": "2025-06-10",
-     "dueDate": "2025-07-01",
      "ransomware": "Unknown"
     }
    ]
@@ -2465,7 +2465,7 @@
      "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability",
      "dateAdded": "2026-12-09",
      "dueDate": "2026-12-12",
-     "ransomware": "Unknown"
+     "ransomware": "Known"
     },
     {
      "cveID": "CVE-2026-145693",
@@ -2976,6 +2976,45 @@
    "name": "Drupal",
    "cves": [
     {
+     "id": "CVE-2026-148966",
+     "published": "2026-12-10T00:18:51Z",
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+     "description": "Improperly Controlled Modification of Dynamically-Determined Object Attributes vulnerability in Drupal Webform allows Object Injection. This issue affects Webform versions: from 0.0.0 to 6.2.13, from 6.3.0 to 6.3.2.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00402,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148966"
+    },
+    {
+     "id": "CVE-2026-148967",
+     "published": "2026-12-10T00:18:51Z",
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+     "description": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Drupal Webform allows Path Traversal. This issue affects Webform versions: from 0.0.0 to 6.2.13, from 6.3.0 to 6.3.2.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00278,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148967"
+    },
+    {
+     "id": "CVE-2026-148958",
+     "published": "2026-12-10T00:18:50Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "Deserialization of Untrusted Data vulnerability in Drupal Persistent Visitor Parameters allows Object Injection. This issue affects Persistent Visitor Parameters versions: from 0.0.0 to 2.0.0.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00402,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148958"
+    },
+    {
      "id": "CVE-2026-142413",
      "published": "2026-12-04T23:16:53Z",
      "score": 7.5,
@@ -2998,7 +3037,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00339,
+     "epss": 0.00862,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142408"
     },
     {
@@ -3195,45 +3234,6 @@
      "kev": false,
      "epss": 0.00295,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118582"
-    },
-    {
-     "id": "CVE-2026-118565",
-     "published": "2026-10-30T04:18:22Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Vulnerability in Drupal GroupEx PRO ( Daxko )  integration. This issue affects GroupEx PRO ( Daxko )  integration versions: *.*.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00388,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118565"
-    },
-    {
-     "id": "CVE-2026-118558",
-     "published": "2026-10-30T04:18:21Z",
-     "score": 7.3,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
-     "description": "Cross-Site Request Forgery (CSRF) vulnerability in Drupal Commerce Stripe allows Cross Site Request Forgery. This issue affects Commerce Stripe versions: from 2.0.0 to 2.2.3.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00158,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118558"
-    },
-    {
-     "id": "CVE-2026-118561",
-     "published": "2026-10-30T04:18:21Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "description": "External Control of File Name or Path vulnerability in Drupal Single Content Sync allows Path Traversal. This issue affects Single Content Sync versions: from 0.0.0 to 1.4.19.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00388,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118561"
     }
    ],
    "kev": [
@@ -3271,6 +3271,19 @@
    "name": "Fortinet",
    "cves": [
     {
+     "id": "CVE-2026-142384",
+     "published": "2026-12-10T15:18:01Z",
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "An Out-of-bounds Write vulnerability [CWE-787] vulnerability in Fortinet FortiMail 8.0.0, FortiMail 7.6.0 through 7.6.5, FortiMail 7.4.0 through 7.4.7, FortiNDR 7.6.0 through 7.6.4, FortiNDR 7.4 all versions, FortiNDR 7.2 all versions, FortiNDR 7.1 all versions, FortiRecorder 7.6.0, FortiRecorder 7.2.0 through 7.2.11, …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142384"
+    },
+    {
      "id": "CVE-2026-149137",
      "published": "2026-12-09T22:17:57Z",
      "score": 9.8,
@@ -3280,7 +3293,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.01031,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149137"
     },
     {
@@ -3293,7 +3306,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00721,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149136"
     },
     {
@@ -3306,7 +3319,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00683,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149138"
     },
     {
@@ -3319,7 +3332,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00783,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149135"
     },
     {
@@ -3328,11 +3341,11 @@
      "score": 7.5,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "A concurrent execution using shared resource with improper synchronization ('race condition') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, FortiAnalyzer 7.6.0 through 7.6.9, FortiAnalyzer Cloud 8.0.0 through 8.0.2, FortiAnalyzer Cloud 7.6.0 through 7.6.8, FortiManager 8.0.0 through 8.0.3, FortiManager 7…",
+     "description": "A concurrent execution using shared resource with improper synchronization ('race condition') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.2, FortiAnalyzer 7.6.0 through 7.6.9, FortiAnalyzer Cloud 8.0.0 through 8.0.2, FortiAnalyzer Cloud 7.6.0 through 7.6.9, FortiManager 8.0.0 through 8.0.2, FortiManager 7…",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.01012,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149134"
     },
     {
@@ -3345,7 +3358,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.0071,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149133"
     },
     {
@@ -3355,10 +3368,10 @@
      "severity": "CRITICAL",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
      "description": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthentic…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
+     "vendor": "Fortinet",
+     "product": "Fortianalyzer",
+     "kev": true,
+     "epss": 0.00991,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
     },
     {
@@ -3371,7 +3384,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.01733,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142388"
     },
     {
@@ -3384,7 +3397,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00552,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142386"
     },
     {
@@ -3397,7 +3410,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00822,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142385"
     },
     {
@@ -3410,7 +3423,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.0166,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
     },
     {
@@ -3516,22 +3529,18 @@
      "kev": false,
      "epss": 0.00601,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126251"
-    },
-    {
-     "id": "CVE-2026-126257",
-     "published": "2026-11-11T22:17:25Z",
-     "score": 9.0,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "description": "A use of hard-coded password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an unauthenticated attacker to bypass credential validation in certain circumstances outside of the attacker's control and gain unauthorized access.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.0041,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126257"
     }
    ],
    "kev": [
+    {
+     "cveID": "CVE-2026-147577",
+     "vendorProject": "Fortinet",
+     "product": "FortiAnalyzer and FortiManager",
+     "vulnerabilityName": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+     "dateAdded": "2026-12-10",
+     "dueDate": "2026-12-13",
+     "ransomware": "Unknown"
+    },
     {
      "cveID": "CVE-2025-61624",
      "vendorProject": "Fortinet",
@@ -3734,10 +3743,10 @@
      "severity": "HIGH",
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:N/R:U/V:D/RE:M/U:Red",
      "description": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trig…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
+     "vendor": "Paloaltonetworks",
+     "product": "Prisma Access",
+     "kev": true,
+     "epss": 0.00426,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
     },
     {
@@ -3755,6 +3764,15 @@
     }
    ],
    "kev": [
+    {
+     "cveID": "CVE-2026-0342",
+     "vendorProject": "Palo Alto Networks",
+     "product": "PAN-OS",
+     "vulnerabilityName": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+     "dateAdded": "2026-12-10",
+     "dueDate": "2026-12-24",
+     "ransomware": "Unknown"
+    },
     {
      "cveID": "CVE-2026-0322",
      "vendorProject": "Palo Alto Networks",
@@ -3870,6 +3888,214 @@
    "name": "Citrix / NetScaler",
    "cves": [
     {
+     "id": "CVE-2026-141122",
+     "published": "2026-12-10T16:17:34Z",
+     "score": 9.4,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Vulnerability in Citrix NetScaler Console.\n\nThis issue affects NetScaler Console: before 14.1-74.36.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141122"
+    },
+    {
+     "id": "CVE-2026-141123",
+     "published": "2026-12-10T16:17:34Z",
+     "score": 9.4,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Vulnerability in Citrix NetScaler Console.\n\nThis issue affects NetScaler Console: before 14.1-74.36.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141123"
+    },
+    {
+     "id": "CVE-2026-141120",
+     "published": "2026-12-10T16:17:34Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Out-of-bounds read vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141120"
+    },
+    {
+     "id": "CVE-2026-141118",
+     "published": "2026-12-10T16:17:34Z",
+     "score": 8.7,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141118"
+    },
+    {
+     "id": "CVE-2026-141121",
+     "published": "2026-12-10T16:17:34Z",
+     "score": 8.7,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141121"
+    },
+    {
+     "id": "CVE-2026-141119",
+     "published": "2026-12-10T16:17:34Z",
+     "score": 8.3,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141119"
+    },
+    {
+     "id": "CVE-2026-141116",
+     "published": "2026-12-10T16:17:33Z",
+     "score": 8.7,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141116"
+    },
+    {
+     "id": "CVE-2026-141117",
+     "published": "2026-12-10T16:17:33Z",
+     "score": 8.7,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141117"
+    },
+    {
+     "id": "CVE-2026-146640",
+     "published": "2026-12-10T15:18:11Z",
+     "score": 8.5,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Vulnerability in Citrix SecurAccess Client on Windows.\n\nThis issue affects SecurAccess Client: before 26.12.1.5.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146640"
+    },
+    {
+     "id": "CVE-2026-146641",
+     "published": "2026-12-10T15:18:11Z",
+     "score": 8.5,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Vulnerability in Citrix SecurAccess Client on Linux and Citrix EPA Clients on Linux.\n\nThis issue affects SecurAccess Client on Linux : before 26.12.1; EPA Clients\non Linux : before 26.12.2.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146641"
+    },
+    {
+     "id": "CVE-2026-141111",
+     "published": "2026-12-10T15:17:50Z",
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141111"
+    },
+    {
+     "id": "CVE-2026-141112",
+     "published": "2026-12-10T15:17:50Z",
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141112"
+    },
+    {
+     "id": "CVE-2026-141113",
+     "published": "2026-12-10T15:17:50Z",
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141113"
+    },
+    {
+     "id": "CVE-2026-141115",
+     "published": "2026-12-10T15:17:50Z",
+     "score": 8.7,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141115"
+    },
+    {
+     "id": "CVE-2026-141114",
+     "published": "2026-12-10T15:17:50Z",
+     "score": 7.7,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141114"
+    },
+    {
+     "id": "CVE-2026-141110",
+     "published": "2026-12-10T15:17:49Z",
+     "score": 9.4,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Vulnerability in Citrix NetScaler SVM.\n\nThis issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141110"
+    },
+    {
      "id": "CVE-2026-120864",
      "published": "2026-11-13T09:17:34Z",
      "score": 9.3,
@@ -3920,214 +4146,6 @@
      "kev": false,
      "epss": 0.00171,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120866"
-    },
-    {
-     "id": "CVE-2026-120863",
-     "published": "2026-11-13T08:17:17Z",
-     "score": 8.7,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Memory overflow in the management plane can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00393,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120863"
-    },
-    {
-     "id": "CVE-2026-120860",
-     "published": "2026-11-13T08:17:16Z",
-     "score": 8.7,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Memory overflow in protocol load-balancing traffic handling (Diameter, SIP-over-TCP, MQTT, RADIUS) can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00327,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120860"
-    },
-    {
-     "id": "CVE-2026-120861",
-     "published": "2026-11-13T08:17:16Z",
-     "score": 8.7,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Memory overflow / improper handling in GSLB and geolocation (MEP, static-proximity, config-sync) can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00393,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120861"
-    },
-    {
-     "id": "CVE-2026-120862",
-     "published": "2026-11-13T08:17:16Z",
-     "score": 8.7,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Memory overflow in SIP ALG (LSN) and DNS answer-section logging datapaths can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00393,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120862"
-    },
-    {
-     "id": "CVE-2026-111334",
-     "published": "2026-11-13T08:17:15Z",
-     "score": 9.3,
-     "severity": "CRITICAL",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Memory overflow in Endpoint Analysis (EPA/EPAS) can lead to unpredictable or erroneous behavior or a Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00374,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111334"
-    },
-    {
-     "id": "CVE-2026-111337",
-     "published": "2026-11-13T08:17:15Z",
-     "score": 8.7,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Memory overflow in Base64 decoding in advanced policy expressions leading to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00346,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111337"
-    },
-    {
-     "id": "CVE-2026-111336",
-     "published": "2026-11-13T08:17:15Z",
-     "score": 8.3,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Memory overflow in HTTP/2 handling can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00346,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111336"
-    },
-    {
-     "id": "CVE-2026-107415",
-     "published": "2026-11-13T04:17:36Z",
-     "score": 9.3,
-     "severity": "CRITICAL",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Memory overflow in Email OTP authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00455,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107415"
-    },
-    {
-     "id": "CVE-2026-111340",
-     "published": "2026-11-13T04:17:36Z",
-     "score": 8.7,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Memory overflow in KBA (knowledge-based authentication) can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.0042,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111340"
-    },
-    {
-     "id": "CVE-2026-111341",
-     "published": "2026-11-13T04:17:36Z",
-     "score": 8.7,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Memory overflow in client-certificate authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00267,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111341"
-    },
-    {
-     "id": "CVE-2026-111342",
-     "published": "2026-11-13T04:17:36Z",
-     "score": 8.7,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Memory overflow in LDAP authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00384,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111342"
-    },
-    {
-     "id": "CVE-2026-107414",
-     "published": "2026-11-13T03:17:29Z",
-     "score": 8.7,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Memory overflow in WebAuth authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00384,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107414"
-    },
-    {
-     "id": "CVE-2026-107412",
-     "published": "2026-11-13T03:17:28Z",
-     "score": 9.5,
-     "severity": "CRITICAL",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Multiple Memory overflow vulnerabilities can lead to unpredictable or erroneous behavior and Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00398,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107412"
-    },
-    {
-     "id": "CVE-2026-107411",
-     "published": "2026-11-13T03:17:28Z",
-     "score": 8.7,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Memory overflow in RTSP ALG can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00329,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107411"
-    },
-    {
-     "id": "CVE-2026-107413",
-     "published": "2026-11-13T03:17:28Z",
-     "score": 8.7,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Memory overflow in SAML authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00387,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107413"
-    },
-    {
-     "id": "CVE-2026-107407",
-     "published": "2026-11-13T02:18:49Z",
-     "score": 9.3,
-     "severity": "CRITICAL",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Memory overflow in SMPP traffic can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00356,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107407"
     }
    ],
    "kev": [
@@ -4290,7 +4308,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.02989,
+     "epss": 0.0386,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124"
     },
     {
@@ -4303,7 +4321,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01565,
+     "epss": 0.02341,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126125"
     },
     {
@@ -4316,7 +4334,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01312,
+     "epss": 0.02129,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126126"
     },
     {
@@ -4329,7 +4347,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01598,
+     "epss": 0.02508,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126127"
     },
     {
@@ -4670,6 +4688,32 @@
    "name": "Oracle",
    "cves": [
     {
+     "id": "CVE-2026-86048",
+     "published": "2026-12-10T19:22:02Z",
+     "score": 9.5,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Dango is a decentralized perpetual futures exchange. From 0.20.0 until 0.28.0, process_index_price_for_pair selected the EWMA branch during non-Regular or stale sessions, and compute_impact_price used permissionless resting order-book liquidity. During recurring commodity-market closures, an unauthenticated participant…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86048"
+    },
+    {
+     "id": "CVE-2026-149670",
+     "published": "2026-12-10T16:17:49Z",
+     "score": 7.1,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Dolibarr ERP CRM before 24.0.4 contains an incorrect authorization vulnerability in htdocs/core/ajax/selectobject.php that lets authenticated low-privileged users supply a Universal Search Filter via the objectdesc parameter. Attackers can list all users, expense reports and leave requests, and use the filter as a bool…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149670"
+    },
+    {
      "id": "CVE-2026-147617",
      "published": "2026-12-09T07:22:28Z",
      "score": 7.1,
@@ -4679,7 +4723,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.0022,
+     "epss": 0.0021,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147617"
     },
     {
@@ -4902,32 +4946,6 @@
      "kev": false,
      "epss": 0.00375,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91583"
-    },
-    {
-     "id": "CVE-2026-91585",
-     "published": "2026-11-17T22:19:25Z",
-     "score": 9.8,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: TopLink Integration).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via TCP to compromise Oracl…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00375,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91585"
-    },
-    {
-     "id": "CVE-2026-91586",
-     "published": "2026-11-17T22:19:25Z",
-     "score": 7.4,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:N/A:N",
-     "description": "Vulnerability in the Oracle WebCenter Portal product of Oracle Fusion Middleware (component: Composer).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle WebCenter Portal.  Successful a…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00218,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91586"
     }
    ],
    "kev": [
@@ -5055,16 +5073,94 @@
    "name": "Apache",
    "cves": [
     {
+     "id": "CVE-2026-132172",
+     "published": "2026-12-10T19:20:28Z",
+     "score": 7.4,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "description": "In Apache Camel Kamelets, the spring-rabbitmq-source and spring-rabbitmq-sink Kamelets support TLS through the protocol option (amqp or amqps). Both build a Spring CachingConnectionFactory from the URI {{protocol}}://{{host}}:{{port}}, and for an amqps:// URI the RabbitMQ client enables TLS with a configuration that do…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132172"
+    },
+    {
+     "id": "CVE-2026-141404",
+     "published": "2026-12-10T13:17:48Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "Reachable assertion in mod_http2 in Apache HTTP Server 2.4.55 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process abort, dropping concurrent connections) via a crafted HTTP/2 connection that sends DATA for a stream reset after the client's own GOAWAY. GitHub releases of mod_http2…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141404"
+    },
+    {
+     "id": "CVE-2026-138782",
+     "published": "2026-12-10T13:17:47Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "NULL pointer dereference in mod_http2 in Apache HTTP Server 2.4.47 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process crash) via an HTTP/2 request whose :method pseudo-header field exceeds LimitRequestLine and is not the first field of the header block. GitHub releases of mod_ht…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138782"
+    },
+    {
+     "id": "CVE-2026-137827",
+     "published": "2026-12-10T13:17:46Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137827"
+    },
+    {
+     "id": "CVE-2026-130807",
+     "published": "2026-12-10T13:17:44Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130807"
+    },
+    {
+     "id": "CVE-2026-130636",
+     "published": "2026-12-10T07:18:01Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The Infocob CRM Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.7.0 via the persistOneFile function. This is due to missing file-type validation in the persistOneFile function, which copies every raw $_FILES entry without any field-name whitelist, extension chec…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.01122,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130636"
+    },
+    {
      "id": "CVE-2026-149134",
      "published": "2026-12-09T22:17:57Z",
      "score": 7.5,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "A concurrent execution using shared resource with improper synchronization ('race condition') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, FortiAnalyzer 7.6.0 through 7.6.9, FortiAnalyzer Cloud 8.0.0 through 8.0.2, FortiAnalyzer Cloud 7.6.0 through 7.6.8, FortiManager 8.0.0 through 8.0.3, FortiManager 7…",
+     "description": "A concurrent execution using shared resource with improper synchronization ('race condition') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.2, FortiAnalyzer 7.6.0 through 7.6.9, FortiAnalyzer Cloud 8.0.0 through 8.0.2, FortiAnalyzer Cloud 7.6.0 through 7.6.9, FortiManager 8.0.0 through 8.0.2, FortiManager 7…",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.01012,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149134"
     },
     {
@@ -5077,7 +5173,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00369,
+     "epss": 0.00742,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55109"
     },
     {
@@ -5090,7 +5186,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00355,
+     "epss": 0.00863,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144427"
     },
     {
@@ -5235,84 +5331,6 @@
      "kev": false,
      "epss": 0.0111,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135086"
-    },
-    {
-     "id": "CVE-2026-136802",
-     "published": "2026-12-03T20:17:38Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
-     "description": "Missing Authentication for Critical Function in the WorldPay payment notification handler in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote unauthenticated attacker to approve unpaid orders or cancel other customers' orders via forged requests to the worldPayNotify endpoint. Users are recommended t…",
-     "vendor": "Apache",
-     "product": "Ofbiz",
-     "kev": false,
-     "epss": 0.01384,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136802"
-    },
-    {
-     "id": "CVE-2026-133731",
-     "published": "2026-12-03T20:17:37Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "External Control of File Name or Path in MimeTypeHtmlTemplate in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with Content Manager view access to read arbitrary local files, or with Content Manager create access to execute an uploaded FreeMarker template, via the HTML t…",
-     "vendor": "Apache",
-     "product": "Ofbiz",
-     "kev": false,
-     "epss": 0.01165,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133731"
-    },
-    {
-     "id": "CVE-2026-133732",
-     "published": "2026-12-03T20:17:37Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') in the product feature services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with catalog view access to execute arbitrary code on the server via an…",
-     "vendor": "Apache",
-     "product": "Ofbiz",
-     "kev": false,
-     "epss": 0.01593,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133732"
-    },
-    {
-     "id": "CVE-2026-133741",
-     "published": "2026-12-03T20:17:37Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Missing Critical Step in Authentication in LoginServices in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a user who is already authenticated by the servlet container, on installations that enable Tomcat single sign-on (security.login.tomcat.sso=true, off by default) behind a container realm, to log in to …",
-     "vendor": "Apache",
-     "product": "Ofbiz",
-     "kev": false,
-     "epss": 0.01014,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133741"
-    },
-    {
-     "id": "CVE-2026-133679",
-     "published": "2026-12-03T20:17:37Z",
-     "score": 8.0,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
-     "description": "External Control of File Name or Path in SurveyWrapper in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with catalog create and content upload permissions to execute an uploaded FreeMarker template on the server, with write access to the entity layer that allows escalati…",
-     "vendor": "Apache",
-     "product": "Ofbiz",
-     "kev": false,
-     "epss": 0.00943,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133679"
-    },
-    {
-     "id": "CVE-2026-133711",
-     "published": "2026-12-03T20:17:37Z",
-     "score": 8.0,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
-     "description": "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') in the Human Resources training approvals form in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with Human Resources view and create access to execute arbitrary code on the server via …",
-     "vendor": "Apache",
-     "product": "Ofbiz",
-     "kev": false,
-     "epss": 0.01276,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133711"
     }
    ],
    "kev": [
@@ -5449,7 +5467,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.0079,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21614"
     },
     {
@@ -5462,7 +5480,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00871,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21615"
     },
     {
@@ -5475,7 +5493,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00874,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21611"
     },
     {
@@ -5488,7 +5506,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.01909,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21613"
     },
     {
@@ -5501,7 +5519,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00891,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21612"
     },
     {
@@ -5514,7 +5532,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00892,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21610"
     },
     {
@@ -5527,7 +5545,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00468,
+     "epss": 0.00521,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21608"
     },
     {
@@ -6498,7 +6516,7 @@
      "vendor": "Google",
      "product": "Chrome",
      "kev": false,
-     "epss": 0.00213,
+     "epss": 0.00284,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148125"
     },
     {
@@ -6511,7 +6529,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00408,
+     "epss": 0.00705,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148121"
     },
     {
@@ -6524,7 +6542,7 @@
      "vendor": "Google",
      "product": "Chrome",
      "kev": false,
-     "epss": 0.00462,
+     "epss": 0.00467,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148124"
     },
     {
@@ -6537,7 +6555,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00408,
+     "epss": 0.00705,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148114"
     },
     {
@@ -6550,7 +6568,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00289,
+     "epss": 0.00394,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148115"
     },
     {
@@ -6563,7 +6581,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00366,
+     "epss": 0.00359,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148117"
     },
     {
@@ -6576,7 +6594,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00448,
+     "epss": 0.0044,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148106"
     },
     {
@@ -6589,7 +6607,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00462,
+     "epss": 0.00454,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148105"
     },
     {
@@ -6602,7 +6620,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00366,
+     "epss": 0.00359,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148107"
     },
     {
@@ -6615,7 +6633,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00363,
+     "epss": 0.00356,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148103"
     },
     {
@@ -6628,7 +6646,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00348,
+     "epss": 0.00342,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148098"
     },
     {
@@ -6641,7 +6659,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00414,
+     "epss": 0.0061,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148100"
     },
     {
@@ -6654,7 +6672,7 @@
      "vendor": "Google",
      "product": "Chrome",
      "kev": false,
-     "epss": 0.00267,
+     "epss": 0.00784,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148093"
     },
     {
@@ -6677,10 +6695,10 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
      "description": "Use after free in UI in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
-     "vendor": "",
-     "product": "",
+     "vendor": "Google",
+     "product": "Chrome",
      "kev": false,
-     "epss": 0.00366,
+     "epss": 0.00392,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148086"
     },
     {
@@ -6703,10 +6721,10 @@
      "severity": "CRITICAL",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
      "description": "Use after free in Core in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-     "vendor": "",
-     "product": "",
+     "vendor": "Google",
+     "product": "Chrome",
      "kev": false,
-     "epss": 0.00437,
+     "epss": 0.00769,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148083"
     },
     {
@@ -6716,10 +6734,10 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
      "description": "Use after free in DOM in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-     "vendor": "",
-     "product": "",
+     "vendor": "Google",
+     "product": "Chrome",
      "kev": false,
-     "epss": 0.00366,
+     "epss": 0.00392,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148080"
     },
     {
@@ -6729,8 +6747,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
      "description": "Use after free in V8 in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-     "vendor": "",
-     "product": "",
+     "vendor": "Google",
+     "product": "Chrome",
      "kev": false,
      "epss": 0.00392,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148085"
@@ -6742,8 +6760,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
      "description": "Integer overflow in Partition in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
-     "vendor": "",
-     "product": "",
+     "vendor": "Google",
+     "product": "Chrome",
      "kev": false,
      "epss": 0.00404,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148084"
@@ -6964,7 +6982,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.0124,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-35511"
     },
     {
@@ -7905,264 +7923,264 @@
    "name": "WordPress",
    "cves": [
     {
-     "id": "CVE-2026-97653",
-     "published": "2026-12-09T12:17:25Z",
+     "id": "CVE-2026-133966",
+     "published": "2026-12-10T19:20:33Z",
      "score": 8.1,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The Frontend Admin by DynamiApps plugin for WordPress is vulnerable to privilege escalation in all versions up to, and including, 3.30.4 This is due to a missing capability check in the add_user path of the ActionUser::run() function, which allows unauthenticated attackers to create arbitrary new WordPress user account…",
+     "description": "The Elessi - WooCommerce AJAX WordPress Theme - RTL support theme for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 6.6.4.2 via the 'ns_image_upload' parameter parameter. This is due to the 'elessi_check_ico_ext' filter reclassifying any filename containing the substring '.ico' …",
      "vendor": "",
      "product": "",
      "kev": false,
      "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97653"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133966"
     },
     {
-     "id": "CVE-2026-146629",
-     "published": "2026-12-09T12:17:23Z",
-     "score": 9.8,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The Nav Menu Manager plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 3.2.7.1 This is due to the `Noakes_Menu_Manager::shortcode()` handler forwarding all shortcode attributes except `walker` verbatim to `wp_nav_menu()` with no allowlist, allowing the attacker-controlled …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146629"
-    },
-    {
-     "id": "CVE-2026-145205",
-     "published": "2026-12-09T12:17:22Z",
-     "score": 8.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The PDF for Contact Form 7 + Drag and Drop Template Builder plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 7.2.0 via deserialization of untrusted input supplied through Contact Form 7 field values and processed by the bundled mPDF `_getObjAttr()` function. The vulnerabi…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145205"
-    },
-    {
-     "id": "CVE-2026-144942",
-     "published": "2026-12-09T12:17:21Z",
-     "score": 9.1,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
-     "description": "The PDF for Ninja Forms + Drag and Drop Template Builder plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 7.2.0 via deserialization of untrusted input supplied through Ninja Forms paragraph field values. The vulnerability exists because user-supplied form field values are…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144942"
-    },
-    {
-     "id": "CVE-2026-144401",
-     "published": "2026-12-09T12:17:21Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 3.1.18 via the 'meta.firebox_meta.rules[*].rules[*].value (with name='PHP')' parameter parameter. This is due to PHPExecution::isAl…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144401"
-    },
-    {
-     "id": "CVE-2026-142684",
-     "published": "2026-12-09T12:17:18Z",
-     "score": 8.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The Sitekit plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 2.0 The `sitekit_shortcode_menu()` handler passes the `fallback_cb` shortcode attribute directly to `wp_nav_menu()` after only applying `sanitize_text_field()`, which does not …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142684"
-    },
-    {
-     "id": "CVE-2026-140023",
-     "published": "2026-12-09T12:17:16Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Easy Subscribe plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'list' parameter in all versions up to, and including, 2.0.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages th…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140023"
-    },
-    {
-     "id": "CVE-2026-137275",
-     "published": "2026-12-09T12:17:15Z",
-     "score": 8.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The ACF Frontend Admin by DynamiApps plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 3.30.4 The vulnerability exists because the `_acf_objects` form-state parameter is encrypted with AES-256-CBC but carries no MAC, and the unauthenticated `wp_ajax_nopriv_frontend_admin/f…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137275"
-    },
-    {
-     "id": "CVE-2026-137136",
-     "published": "2026-12-09T12:17:15Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The VenoBox Lightbox plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'href (of an <a> in a rendered comment)' parameter in all versions up to, and including, 2.0.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inje…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137136"
-    },
-    {
-     "id": "CVE-2026-136897",
-     "published": "2026-12-09T12:17:14Z",
+     "id": "CVE-2026-15347",
+     "published": "2026-12-10T12:18:33Z",
      "score": 7.5,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "description": "The MP3 Audio Player – Music Player, Podcast Player & Radio by Sonaar plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 5.17.1. This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for unauthenticated attac…",
+     "description": "The Easy Upload Files During Checkout plugin for WordPress is vulnerable to generic SQL Injection via the 'eufdc' parameter in all versions up to and including 3.0.3 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unaut…",
      "vendor": "",
      "product": "",
      "kev": false,
      "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136897"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15347"
     },
     {
-     "id": "CVE-2026-137044",
-     "published": "2026-12-09T12:17:14Z",
+     "id": "CVE-2026-92250",
+     "published": "2026-12-10T12:18:33Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The NP Quote Request for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'rfq_message' parameter in all versions up to, and including, 2.4.19 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scr…",
+     "description": "The WPtouch – Make your WordPress Website Mobile-Friendly plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'post_content' parameter in all versions up to, and including, 4.3.62 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to in…",
      "vendor": "",
      "product": "",
      "kev": false,
      "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137044"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92250"
     },
     {
-     "id": "CVE-2026-136528",
-     "published": "2026-12-09T12:17:13Z",
+     "id": "CVE-2026-139941",
+     "published": "2026-12-10T12:18:30Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The PagBank / PagSeguro e Vindi para WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'charges[0].payment_method.splits.receivers[].configurations.chargeback.charge_transfer.percentage' parameter in all versions up to, and including, 5.1.11 due to insufficient input sanitization and…",
+     "description": "The WebP Express plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'alt_text' parameter in all versions up to, and including, 0.25.16 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that wil…",
      "vendor": "",
      "product": "",
      "kev": false,
      "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136528"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139941"
     },
     {
-     "id": "CVE-2026-136608",
-     "published": "2026-12-09T12:17:13Z",
+     "id": "CVE-2026-136480",
+     "published": "2026-12-10T12:18:29Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Greenshift – animation and page builder blocks plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 13.2.4 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitra…",
+     "description": "The Vertical News Scroller plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.33 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages th…",
      "vendor": "",
      "product": "",
      "kev": false,
      "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136608"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136480"
     },
     {
-     "id": "CVE-2026-136458",
-     "published": "2026-12-09T12:17:12Z",
+     "id": "CVE-2026-136527",
+     "published": "2026-12-10T12:18:29Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The PPOM – Product Addons & Custom Fields for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ppom[fields][<text_field_data_name>]' parameter in all versions up to, and including, 34.0.14 due to insufficient input sanitization and output escaping. This makes it possible for unauth…",
+     "description": "The Full Width Slider – Responsive Hero, Banner & Image Slider plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'url' parameter in all versions up to, and including, 1.2.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject …",
      "vendor": "",
      "product": "",
      "kev": false,
      "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136458"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136527"
     },
     {
-     "id": "CVE-2026-136523",
-     "published": "2026-12-09T12:17:12Z",
+     "id": "CVE-2026-136879",
+     "published": "2026-12-10T12:18:29Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Extra Product Options For WooCommerce | Custom Product Addons and Fields plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the '<plugin extra-option field name> (the custom field registered on the product)' parameter in all versions up to, and including, 3.3.9 due to insufficient input sanitizat…",
+     "description": "The POS Entegratör – Gurmehub Ödeme Eklentisi plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'fail_message' parameter of the public /gpos-callback/<transaction_id>/ payment-callback endpoint in versions up to, and including, 3.8.9 This is due to insufficient input sanitization in gpos_clean()…",
      "vendor": "",
      "product": "",
      "kev": false,
      "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136523"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136879"
     },
     {
-     "id": "CVE-2026-130054",
-     "published": "2026-12-09T12:17:07Z",
+     "id": "CVE-2026-136886",
+     "published": "2026-12-10T12:18:29Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The ACF Frontend Admin by DynamiApps plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'acff[post][field_XXXX][0][url]' parameter in all versions up to, and including, 3.30.4 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to injec…",
+     "description": "The PayPal Brasil para WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wc-bcdc-brasil-error' parameter in all versions up to, and including, 1.8.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary w…",
      "vendor": "",
      "product": "",
      "kev": false,
      "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130054"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136886"
     },
     {
-     "id": "CVE-2026-131592",
-     "published": "2026-12-09T12:17:07Z",
+     "id": "CVE-2026-133366",
+     "published": "2026-12-10T12:18:28Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Age Verification for your checkout page. Verify your customer’s identity plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_first_name (and billing_last_name, billing_address_1, billing_postcode, billing_city, billing_country, billing_state; shipping_* equivalents when customer_info …",
+     "description": "The Custom Payment Gateways for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'alg_wc_cpg_input_fields[<gateway>][<title>] (classic); payment_data gatewayisnames/gatewayisdata (Store API)' parameter in all versions up to, and including, 2.2.0 due to insufficient input sanitizatio…",
      "vendor": "",
      "product": "",
      "kev": false,
      "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131592"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133366"
     },
     {
-     "id": "CVE-2026-128112",
-     "published": "2026-12-09T12:17:06Z",
-     "score": 8.1,
+     "id": "CVE-2026-121791",
+     "published": "2026-12-10T12:18:27Z",
+     "score": 7.2,
      "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
-     "description": "The Awesome Support – WordPress HelpDesk & Support Plugin plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 6.4.2 This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for authenticated attackers, with subsc…",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "The Range Slider Addon for Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'input_<field-id>' parameter in all versions up to, and including, 1.1.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary…",
      "vendor": "",
      "product": "",
      "kev": false,
      "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128112"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121791"
     },
     {
-     "id": "CVE-2026-128063",
-     "published": "2026-12-09T12:17:06Z",
+     "id": "CVE-2026-117689",
+     "published": "2026-12-10T12:18:26Z",
      "score": 7.5,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "description": "The PayPing Gateway For Woocommerce plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 4.8.0. This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for unauthenticated attackers to enumerate sequential order …",
+     "description": "The Autopay plugin for WordPress is vulnerable to Insecure Direct Object Reference in all versions up to, and including, 5.1.1 via the 'OrderID' parameter due to missing validation on a user controlled key. This makes it possible for unauthenticated attackers to enumerate sequential order IDs and harvest the secret Woo…",
      "vendor": "",
      "product": "",
      "kev": false,
      "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128063"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-117689"
     },
     {
-     "id": "CVE-2026-126013",
-     "published": "2026-12-09T12:17:06Z",
+     "id": "CVE-2026-120041",
+     "published": "2026-12-10T12:18:26Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The Tiered Pricing Table for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 8.3.1 via the 'table_style' parameter parameter. This makes it possible for authenticated attackers, with contributor-level access and above, to include and execute arbitrary .php fi…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120041"
+    },
+    {
+     "id": "CVE-2026-120680",
+     "published": "2026-12-10T12:18:26Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The IdeaPush plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'tab' parameter of the save_tab_memory AJAX action in versions up to, and including, 8.77. This is due to insufficient input sanitization and output escaping: the handler is registered only for authenticated users via wp_ajax_save_ta…",
+     "description": "The WP Travel – Ultimate Travel Booking System, Tour Management Engine plugin for WordPress is vulnerable to Stored Cross-Site Scripting via traveller-field array keys in versions up to, and including, 12.2.0 This is due to insufficient input sanitization and output escaping in the guest-checkout handler wptravel_book_…",
      "vendor": "",
      "product": "",
      "kev": false,
      "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126013"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120680"
+    },
+    {
+     "id": "CVE-2026-109192",
+     "published": "2026-12-10T12:18:23Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "The Ninja Forms Views – Display & Edit Ninja Forms Submissions on your site frontend plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'formData[settings][decimal_point]' parameter in all versions up to, and including, 3.3.5 due to insufficient input sanitization and output escaping. This makes …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109192"
+    },
+    {
+     "id": "CVE-2026-149061",
+     "published": "2026-12-10T08:18:48Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The BuddyPress plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 14.5.2 via deserialization of untrusted input within the get_profile_field_unserialized_value() function. This makes it possible for authenticated attackers, with Subscriber-level access and above, to inject …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.01085,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149061"
+    },
+    {
+     "id": "CVE-2026-131691",
+     "published": "2026-12-10T08:18:47Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "The Email Encoder – Protect Email Addresses and Phone Numbers plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.5.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inje…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00542,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131691"
+    },
+    {
+     "id": "CVE-2026-119100",
+     "published": "2026-12-10T08:18:46Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "The Custom WooCommerce Checkout Fields Editor plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the '<custom field name> (e.g. wcfe_probe)' parameter in all versions up to, and including, 1.3.4 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated att…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00416,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119100"
+    },
+    {
+     "id": "CVE-2026-128114",
+     "published": "2026-12-10T08:18:46Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "The Media Cloud for Bunny CDN, Amazon S3, Cloudflare R2, Google Cloud Storage, DigitalOcean and more plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'request body' parameter in all versions up to, and including, 4.7.5 due to insufficient input sanitization and output escaping. This makes it po…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00493,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128114"
+    },
+    {
+     "id": "CVE-2026-87934",
+     "published": "2026-12-10T07:18:08Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "The WP Ghost (Hide My WP Ghost) – Security & Firewall plugin for WordPress is vulnerable to Server-Side Request Forgery in all versions via the getRequest. This makes it possible for unauthenticated attackers to make web requests to arbitrary locations originating from the web application and can be used to query and m…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00414,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87934"
+    },
+    {
+     "id": "CVE-2026-137278",
+     "published": "2026-12-10T07:18:03Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The Ultimate Classified Listings – Classifieds, Directory & Marketplace plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 2.5 This is due to the `allow_attachment_actions()` function being registered as a global filter on WordPress Core's `user_has_cap` hook without valida…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00648,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137278"
     }
    ],
    "kev": [
