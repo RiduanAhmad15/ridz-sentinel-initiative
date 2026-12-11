@@ -1,6 +1,120 @@
 {
  "items": [
   {
+   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+   "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "source": "The Hacker News",
+   "published": "2026-12-11T13:37:18Z"
+  },
+  {
+   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+   "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+   "source": "Krebs on Security",
+   "published": "2026-12-11T13:07:34Z"
+  },
+  {
+   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+   "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+   "source": "The Hacker News",
+   "published": "2026-12-11T12:40:00Z"
+  },
+  {
+   "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+   "link": "https://isc.sans.edu/diary/rss/33604",
+   "source": "SANS ISC",
+   "published": "2026-12-11T12:37:07Z"
+  },
+  {
+   "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
+   "link": "https://isc.sans.edu/diary/rss/33608",
+   "source": "SANS ISC",
+   "published": "2026-12-11T12:00:14Z"
+  },
+  {
+   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "source": "The Hacker News",
+   "published": "2026-12-11T12:00:03Z"
+  },
+  {
+   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+   "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+   "source": "BleepingComputer",
+   "published": "2026-12-11T10:58:58Z"
+  },
+  {
+   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "source": "BleepingComputer",
+   "published": "2026-12-11T09:34:17Z"
+  },
+  {
+   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "source": "The Hacker News",
+   "published": "2026-12-11T09:19:37Z"
+  },
+  {
+   "title": "Microsoft confirms Windows Hello issues after December updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "source": "BleepingComputer",
+   "published": "2026-12-11T08:23:15Z"
+  },
+  {
+   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "source": "The Hacker News",
+   "published": "2026-12-11T08:13:21Z"
+  },
+  {
+   "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+   "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+   "source": "The Hacker News",
+   "published": "2026-12-11T07:19:57Z"
+  },
+  {
+   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+   "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "source": "The Hacker News",
+   "published": "2026-12-11T07:06:30Z"
+  },
+  {
+   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "source": "BleepingComputer",
+   "published": "2026-12-11T07:04:46Z"
+  },
+  {
+   "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+   "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+   "source": "The Hacker News",
+   "published": "2026-12-11T06:35:13Z"
+  },
+  {
+   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+   "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "source": "The Hacker News",
+   "published": "2026-12-11T05:03:54Z"
+  },
+  {
+   "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+   "link": "https://isc.sans.edu/diary/rss/33606",
+   "source": "SANS ISC",
+   "published": "2026-12-11T02:00:03Z"
+  },
+  {
+   "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+   "link": "https://isc.sans.edu/diary/rss/33602",
+   "source": "SANS ISC",
+   "published": "2026-12-11T00:04:25Z"
+  },
+  {
+   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+   "source": "BleepingComputer",
+   "published": "2026-12-10T23:15:51Z"
+  },
+  {
    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
    "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
    "source": "BleepingComputer",
@@ -145,22 +259,10 @@
    "published": "2026-12-10T12:00:00Z"
   },
   {
-   "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-   "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-   "source": "The Hacker News",
-   "published": "2026-12-10T11:19:29Z"
-  },
-  {
    "title": "Microsoft fixes printing issues triggered by security updates",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
    "source": "BleepingComputer",
    "published": "2026-12-10T10:52:26Z"
-  },
-  {
-   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-   "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-   "source": "The Hacker News",
-   "published": "2026-12-10T10:45:54Z"
   },
   {
    "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
@@ -175,60 +277,6 @@
    "published": "2026-12-10T09:44:22Z"
   },
   {
-   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-   "source": "BleepingComputer",
-   "published": "2026-12-10T08:40:20Z"
-  },
-  {
-   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-   "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-   "source": "BleepingComputer",
-   "published": "2026-12-10T08:01:11Z"
-  },
-  {
-   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-10T07:35:31Z"
-  },
-  {
-   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-   "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-   "source": "The Hacker News",
-   "published": "2026-12-10T07:27:01Z"
-  },
-  {
-   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-   "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-   "source": "The Hacker News",
-   "published": "2026-12-10T06:41:22Z"
-  },
-  {
-   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-   "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "source": "The Hacker News",
-   "published": "2026-12-10T06:25:53Z"
-  },
-  {
-   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-   "source": "The Hacker News",
-   "published": "2026-12-10T06:20:08Z"
-  },
-  {
-   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-   "source": "BleepingComputer",
-   "published": "2026-12-09T23:05:10Z"
-  },
-  {
-   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-   "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-09T20:57:15Z"
-  },
-  {
    "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
    "link": "https://isc.sans.edu/diary/rss/33592",
    "source": "SANS ISC",
@@ -239,24 +287,6 @@
    "link": "https://isc.sans.edu/diary/rss/33594",
    "source": "SANS ISC",
    "published": "2026-12-09T18:12:08Z"
-  },
-  {
-   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-   "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-   "source": "The Hacker News",
-   "published": "2026-12-09T17:28:54Z"
-  },
-  {
-   "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-   "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-   "source": "The Hacker News",
-   "published": "2026-12-09T14:54:01Z"
-  },
-  {
-   "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-   "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-   "source": "The Hacker News",
-   "published": "2026-12-09T14:27:04Z"
   },
   {
    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
@@ -311,30 +341,6 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
    "source": "CISA Advisories",
    "published": "2026-12-08T12:00:00Z"
-  },
-  {
-   "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
-   "link": "https://isc.sans.edu/diary/rss/33586",
-   "source": "SANS ISC",
-   "published": "2026-12-08T02:00:03Z"
-  },
-  {
-   "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
-   "link": "https://isc.sans.edu/diary/rss/33584",
-   "source": "SANS ISC",
-   "published": "2026-12-07T21:49:52Z"
-  },
-  {
-   "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-   "link": "https://isc.sans.edu/diary/rss/33582",
-   "source": "SANS ISC",
-   "published": "2026-12-07T20:05:35Z"
-  },
-  {
-   "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
-   "link": "https://isc.sans.edu/diary/rss/33580",
-   "source": "SANS ISC",
-   "published": "2026-12-07T02:15:11Z"
   },
   {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",

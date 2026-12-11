@@ -14,7 +14,7 @@
      "vendor": "F5",
      "product": "Big-Ip Access Policy Manager",
      "kev": true,
-     "epss": 0.04357,
+     "epss": 0.1246,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
     },
     {
@@ -105,7 +105,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00391,
+     "epss": 0.00345,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120718"
     },
     {
@@ -170,7 +170,7 @@
      "vendor": "F5",
      "product": "Big-Ip Access Policy Manager",
      "kev": true,
-     "epss": 0.34676,
+     "epss": 0.32917,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94127"
     }
    ],
@@ -218,6 +218,19 @@
    "name": "Check Point",
    "cves": [
     {
+     "id": "CVE-2026-110538",
+     "published": "2026-12-11T08:17:41Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "A **missing authorization check** flaw has been found in the extended_base_callback() function in extended_dn_in.c of the AD LDAP directory module in the **Samba** package. The directory resolves a WKGUID name by reading otherWellKnownObjects as the system account, then performs the caller’s operation on the DN stored …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00835,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110538"
+    },
+    {
      "id": "CVE-2026-142540",
      "published": "2026-12-10T04:17:19Z",
      "score": 9.1,
@@ -227,7 +240,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01061,
+     "epss": 0.01328,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142540"
     },
     {
@@ -240,7 +253,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01035,
+     "epss": 0.01098,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146404"
     },
     {
@@ -463,19 +476,6 @@
      "kev": false,
      "epss": 0.00879,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129974"
-    },
-    {
-     "id": "CVE-2026-144475",
-     "published": "2026-12-04T00:19:15Z",
-     "score": 8.2,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "readsb before 3.16.8 contains a NULL pointer dereference vulnerability in readProxy() in net_io.c that searches a PROXY protocol v1 header for three successive spaces with memchr() without checking whether each search found one. Remote unauthenticated attackers who can connect to a network input of a readsb instance th…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01083,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144475"
     }
    ],
    "kev": [
@@ -539,6 +539,19 @@
    "key": "mongodb",
    "name": "MongoDB",
    "cves": [
+    {
+     "id": "CVE-2026-149921",
+     "published": "2026-12-10T23:17:31Z",
+     "score": 8.3,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "The MongoDB Python Driver's GridFS file API does not validate the type of a caller-supplied file name before using it to build a database query. An application that forwards an externally supplied value into the affected file-management operations may have that value treated as query criteria instead of a name, which c…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00736,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149921"
+    },
     {
      "id": "CVE-2026-144747",
      "published": "2026-12-09T07:22:03Z",
@@ -785,19 +798,6 @@
      "kev": false,
      "epss": 0.00427,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141609"
-    },
-    {
-     "id": "CVE-2026-141604",
-     "published": "2026-12-08T21:21:36Z",
-     "score": 7.1,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "A flaw in MongoDB's aggregation framework allows an authenticated user to cause unbounded server-side memory growth by sending a crafted aggregation pipeline. Specifically, certain array-processing expressions eagerly build in-memory lookup structures during query optimization when operating on large constant arrays, w…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00457,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141604"
     }
    ],
    "kev": [
@@ -2349,7 +2349,7 @@
      "vendor": "Microsoft",
      "product": "Exchange Server",
      "kev": true,
-     "epss": 0.03058,
+     "epss": 0.23785,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
     },
     {
@@ -2985,7 +2985,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00402,
+     "epss": 0.00556,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148966"
     },
     {
@@ -2998,7 +2998,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00278,
+     "epss": 0.00676,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148967"
     },
     {
@@ -3011,7 +3011,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00402,
+     "epss": 0.00718,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148958"
     },
     {
@@ -3280,7 +3280,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.01069,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142384"
     },
     {
@@ -3293,7 +3293,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01031,
+     "epss": 0.01808,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149137"
     },
     {
@@ -3306,7 +3306,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00721,
+     "epss": 0.01092,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149136"
     },
     {
@@ -3319,7 +3319,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00683,
+     "epss": 0.00895,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149138"
     },
     {
@@ -3328,7 +3328,7 @@
      "score": 8.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
-     "description": "A incorrect comparison vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, FortiAnalyzer 7.6.4 through 7.6.9, FortiAnalyzer 7.4.7 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.0 through 8.0.2, FortiAnalyzer Cloud 7.6.4 through 7.6.8, FortiAnalyzer Cloud 7.4.7 through 7.4.11, Forti…",
+     "description": "A incorrect comparison vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, FortiAnalyzer 7.6.4 through 7.6.9, FortiAnalyzer 7.4.7 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.0 through 8.0.3, FortiAnalyzer Cloud 7.6.4 through 7.6.9, FortiAnalyzer Cloud 7.4.7 through 7.4.11, Forti…",
      "vendor": "",
      "product": "",
      "kev": false,
@@ -3371,7 +3371,7 @@
      "vendor": "Fortinet",
      "product": "Fortianalyzer",
      "kev": true,
-     "epss": 0.00991,
+     "epss": 0.04002,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
     },
     {
@@ -3423,7 +3423,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.0166,
+     "epss": 0.02273,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
     },
     {
@@ -3746,7 +3746,7 @@
      "vendor": "Paloaltonetworks",
      "product": "Prisma Access",
      "kev": true,
-     "epss": 0.00426,
+     "epss": 0.01611,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
     },
     {
@@ -3897,7 +3897,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.0046,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141122"
     },
     {
@@ -3910,7 +3910,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00795,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141123"
     },
     {
@@ -3923,7 +3923,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00708,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141120"
     },
     {
@@ -3936,7 +3936,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00505,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141118"
     },
     {
@@ -3949,7 +3949,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00656,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141121"
     },
     {
@@ -3962,7 +3962,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00678,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141119"
     },
     {
@@ -3975,7 +3975,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00505,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141116"
     },
     {
@@ -3988,7 +3988,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00505,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141117"
     },
     {
@@ -4001,7 +4001,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00335,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146640"
     },
     {
@@ -4014,7 +4014,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00255,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146641"
     },
     {
@@ -4027,7 +4027,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00605,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141111"
     },
     {
@@ -4040,7 +4040,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00648,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141112"
     },
     {
@@ -4053,7 +4053,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00648,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141113"
     },
     {
@@ -4066,7 +4066,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00648,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141115"
     },
     {
@@ -4079,7 +4079,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.0032,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141114"
     },
     {
@@ -4092,7 +4092,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00427,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141110"
     },
     {
@@ -4334,7 +4334,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.02129,
+     "epss": 0.02508,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126126"
     },
     {
@@ -4688,6 +4688,19 @@
    "name": "Oracle",
    "cves": [
     {
+     "id": "CVE-2026-149121",
+     "published": "2026-12-11T09:17:44Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "description": "The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to generic SQL Injection via the 'filter[date_query][before][relation]' parameter in all versions up to, and including, 8.2.3 due to insufficient escaping on the user supplied parameter and …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00963,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149121"
+    },
+    {
      "id": "CVE-2026-86048",
      "published": "2026-12-10T19:22:02Z",
      "score": 9.5,
@@ -4697,7 +4710,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00452,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86048"
     },
     {
@@ -4710,7 +4723,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00535,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149670"
     },
     {
@@ -4933,19 +4946,6 @@
      "kev": false,
      "epss": 0.00375,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91570"
-    },
-    {
-     "id": "CVE-2026-91583",
-     "published": "2026-11-17T22:19:25Z",
-     "score": 9.8,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: TopLink Integration).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Orac…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00375,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91583"
     }
    ],
    "kev": [
@@ -5082,7 +5082,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00529,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132172"
     },
     {
@@ -5095,7 +5095,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.0109,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141404"
     },
     {
@@ -5108,7 +5108,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00846,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138782"
     },
     {
@@ -5121,7 +5121,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.02884,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137827"
     },
     {
@@ -5134,7 +5134,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.01339,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130807"
     },
     {
@@ -5147,7 +5147,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01122,
+     "epss": 0.01514,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130636"
     },
     {
@@ -5610,7 +5610,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00718,
+     "epss": 0.00616,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21605"
     },
     {
@@ -6698,7 +6698,7 @@
      "vendor": "Google",
      "product": "Chrome",
      "kev": false,
-     "epss": 0.00392,
+     "epss": 0.00428,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148086"
     },
     {
@@ -6724,7 +6724,7 @@
      "vendor": "Google",
      "product": "Chrome",
      "kev": false,
-     "epss": 0.00769,
+     "epss": 0.00842,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148083"
     },
     {
@@ -6737,7 +6737,7 @@
      "vendor": "Google",
      "product": "Chrome",
      "kev": false,
-     "epss": 0.00392,
+     "epss": 0.00443,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148080"
     },
     {
@@ -6750,7 +6750,7 @@
      "vendor": "Google",
      "product": "Chrome",
      "kev": false,
-     "epss": 0.00392,
+     "epss": 0.00443,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148085"
     },
     {
@@ -6763,7 +6763,7 @@
      "vendor": "Google",
      "product": "Chrome",
      "kev": false,
-     "epss": 0.00404,
+     "epss": 0.00462,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148084"
     }
    ],
@@ -7177,7 +7177,7 @@
      "vendor": "Oracle",
      "product": "Jdk",
      "kev": false,
-     "epss": 0.72539,
+     "epss": 0.63296,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114938"
     },
     {
@@ -7923,264 +7923,264 @@
    "name": "WordPress",
    "cves": [
     {
-     "id": "CVE-2026-133966",
-     "published": "2026-12-10T19:20:33Z",
+     "id": "CVE-2026-116547",
+     "published": "2026-12-11T13:17:45Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "The NEX-Forms – Ultimate Forms Plugin for WordPress plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'page' parameter in all versions up to, and including, 9.3.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116547"
+    },
+    {
+     "id": "CVE-2026-118236",
+     "published": "2026-12-11T12:19:56Z",
      "score": 8.1,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The Elessi - WooCommerce AJAX WordPress Theme - RTL support theme for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 6.6.4.2 via the 'ns_image_upload' parameter parameter. This is due to the 'elessi_check_ico_ext' filter reclassifying any filename containing the substring '.ico' …",
+     "description": "The Rencontre – Dating Site plugin for WordPress is vulnerable to Authentication Bypass via CBC Bitflipping in all versions up to, and including, 3.14 The plugin's auto-login tokens encode `ID|user_login|timestamp` using AES-256-CBC and expose both the ciphertext (`rencoo`) and the IV (`rencii`) as unprotected GET para…",
      "vendor": "",
      "product": "",
      "kev": false,
      "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133966"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118236"
     },
     {
-     "id": "CVE-2026-15347",
-     "published": "2026-12-10T12:18:33Z",
+     "id": "CVE-2026-129325",
+     "published": "2026-12-11T12:19:56Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "The Essential Real Estate plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'property_title' parameter in all versions up to, and including, 5.3.6 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in p…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129325"
+    },
+    {
+     "id": "CVE-2026-127338",
+     "published": "2026-12-11T12:19:56Z",
+     "score": 7.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+     "description": "The Tutor LMS Pro plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 4.2.0 via deserialization of untrusted input . This makes it possible for authenticated attackers, with subscriber-level access and above, to inject a PHP Object. No known POP chain is present in the vulne…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127338"
+    },
+    {
+     "id": "CVE-2026-147309",
+     "published": "2026-12-11T10:18:32Z",
+     "score": 7.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+     "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in GS Plugins WordPress Team Members – GS Plugins gs-team-members allows DOM-Based XSS.This issue affects WordPress Team Members – GS Plugins: from n/a before 2.8.6.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00251,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147309"
+    },
+    {
+     "id": "CVE-2026-149121",
+     "published": "2026-12-11T09:17:44Z",
      "score": 7.5,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "description": "The Easy Upload Files During Checkout plugin for WordPress is vulnerable to generic SQL Injection via the 'eufdc' parameter in all versions up to and including 3.0.3 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unaut…",
+     "description": "The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to generic SQL Injection via the 'filter[date_query][before][relation]' parameter in all versions up to, and including, 8.2.3 due to insufficient escaping on the user supplied parameter and …",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15347"
+     "epss": 0.00963,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149121"
     },
     {
-     "id": "CVE-2026-92250",
-     "published": "2026-12-10T12:18:33Z",
+     "id": "CVE-2026-144346",
+     "published": "2026-12-11T09:17:43Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it is served to unauthe…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.01449,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346"
+    },
+    {
+     "id": "CVE-2026-147825",
+     "published": "2026-12-11T09:17:43Z",
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The WP Directory Kit plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 1.6.5 via the 'field_type' parameter parameter. This makes it possible for unauthenticated attackers to include and execute arbitrary .php files on the server, allowing the execution of any PHP code in …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.01449,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147825"
+    },
+    {
+     "id": "CVE-2026-118206",
+     "published": "2026-12-11T09:17:42Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The WPtouch – Make your WordPress Website Mobile-Friendly plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'post_content' parameter in all versions up to, and including, 4.3.62 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to in…",
+     "description": "The ShortPixel Adaptive Images – WebP, AVIF, CDN, Image Optimization plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 3.11.6 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers…",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92250"
+     "epss": 0.00653,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118206"
     },
     {
-     "id": "CVE-2026-139941",
-     "published": "2026-12-10T12:18:30Z",
+     "id": "CVE-2026-145550",
+     "published": "2026-12-11T08:17:43Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The WebP Express plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'alt_text' parameter in all versions up to, and including, 0.25.16 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that wil…",
+     "description": "The Fancy Product Designer plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'product' parameter in all versions up to, and including, 6.5.4 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages t…",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139941"
+     "epss": 0.00386,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145550"
     },
     {
-     "id": "CVE-2026-136480",
-     "published": "2026-12-10T12:18:29Z",
+     "id": "CVE-2026-125010",
+     "published": "2026-12-11T08:17:42Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Vertical News Scroller plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.33 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages th…",
+     "description": "The NOPARCELS / MultiParcels Shipping For WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'set_sender_location' parameter in all versions up to, and including, 1.30.47 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers t…",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136480"
+     "epss": 0.00564,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125010"
     },
     {
-     "id": "CVE-2026-136527",
-     "published": "2026-12-10T12:18:29Z",
+     "id": "CVE-2026-3420",
+     "published": "2026-12-11T07:17:18Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The Advanced Access Manager – Access Governance for WordPress plugin for WordPress is vulnerable to Local PHP File Inclusion in all versions up to, and including, 7.0.11 via the 'aam-post-list' shortcode. This makes it possible for authenticated attackers, with Contributor-level access and above, to include and execute…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.01626,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3420"
+    },
+    {
+     "id": "CVE-2026-144221",
+     "published": "2026-12-11T07:17:18Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Full Width Slider – Responsive Hero, Banner & Image Slider plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'url' parameter in all versions up to, and including, 1.2.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject …",
+     "description": "The HivePress – Business Directory, Listings & Classified Ads Plugin plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'custom attribute slug (e.g. bionotes)' parameter in all versions up to, and including, 1.8.3 due to insufficient input sanitization and output escaping. This makes it possible …",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136527"
+     "epss": 0.00705,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144221"
     },
     {
-     "id": "CVE-2026-136879",
-     "published": "2026-12-10T12:18:29Z",
+     "id": "CVE-2026-144400",
+     "published": "2026-12-11T07:17:18Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The POS Entegratör – Gurmehub Ödeme Eklentisi plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'fail_message' parameter of the public /gpos-callback/<transaction_id>/ payment-callback endpoint in versions up to, and including, 3.8.9 This is due to insufficient input sanitization in gpos_clean()…",
+     "description": "The JetFormBuilder — Dynamic Blocks Form Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'f_body (name of the WYSIWYG field in the public submission form)' parameter in all versions up to, and including, 3.6.8.3 due to insufficient input sanitization and output escaping. This makes it …",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136879"
+     "epss": 0.00833,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144400"
     },
     {
-     "id": "CVE-2026-136886",
-     "published": "2026-12-10T12:18:29Z",
+     "id": "CVE-2026-142139",
+     "published": "2026-12-11T07:17:17Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The PayPal Brasil para WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wc-bcdc-brasil-error' parameter in all versions up to, and including, 1.8.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary w…",
+     "description": "The Advanced Forms for ACF plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'acf[<wysiwyg_field_key>]' parameter in all versions up to, and including, 1.9.3.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web…",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136886"
+     "epss": 0.00705,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142139"
     },
     {
-     "id": "CVE-2026-133366",
-     "published": "2026-12-10T12:18:28Z",
+     "id": "CVE-2026-136889",
+     "published": "2026-12-11T07:17:16Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Custom Payment Gateways for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'alg_wc_cpg_input_fields[<gateway>][<title>] (classic); payment_data gatewayisnames/gatewayisdata (Store API)' parameter in all versions up to, and including, 2.2.0 due to insufficient input sanitizatio…",
+     "description": "The WP Data Access – App Builder for Tables, Forms, Dashboards, Charts & Maps plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'val[<hyperlinked-column>]' parameter in all versions up to, and including, 5.5.95 due to insufficient input sanitization and output escaping. This makes it possible fo…",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133366"
+     "epss": 0.00619,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136889"
     },
     {
-     "id": "CVE-2026-121791",
-     "published": "2026-12-10T12:18:27Z",
+     "id": "CVE-2026-136997",
+     "published": "2026-12-11T07:17:16Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Range Slider Addon for Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'input_<field-id>' parameter in all versions up to, and including, 1.1.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary…",
+     "description": "The WP Photo Album Plus plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wppa-shortcode' parameter in all versions up to, and including, 9.3.08.001 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts i…",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121791"
+     "epss": 0.00619,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136997"
     },
     {
-     "id": "CVE-2026-117689",
-     "published": "2026-12-10T12:18:26Z",
+     "id": "CVE-2026-137005",
+     "published": "2026-12-11T07:17:16Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "The Easy Optimizer – Speed, Cache & Core Web Vitals for PageSpeed (Unused CSS, Delay JS) plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'HTTP_HOST' parameter in all versions up to, and including, 2.8.2 due to insufficient input sanitization and output escaping. This makes it possible for unau…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00705,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137005"
+    },
+    {
+     "id": "CVE-2026-136525",
+     "published": "2026-12-11T07:17:15Z",
      "score": 7.5,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "description": "The Autopay plugin for WordPress is vulnerable to Insecure Direct Object Reference in all versions up to, and including, 5.1.1 via the 'OrderID' parameter due to missing validation on a user controlled key. This makes it possible for unauthenticated attackers to enumerate sequential order IDs and harvest the secret Woo…",
+     "description": "The Support Genix – Helpdesk, AI Chatbot, Knowledge Base & Customer Support Ticketing System plugin for WordPress is vulnerable to time-based SQL Injection via the 'payload' parameter in all versions up to, and including, 1.4.59 due to insufficient escaping on the user supplied parameter and lack of sufficient preparat…",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-117689"
+     "epss": 0.01096,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136525"
     },
     {
-     "id": "CVE-2026-120041",
-     "published": "2026-12-10T12:18:26Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The Tiered Pricing Table for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 8.3.1 via the 'table_style' parameter parameter. This makes it possible for authenticated attackers, with contributor-level access and above, to include and execute arbitrary .php fi…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120041"
-    },
-    {
-     "id": "CVE-2026-120680",
-     "published": "2026-12-10T12:18:26Z",
+     "id": "CVE-2026-132197",
+     "published": "2026-12-11T07:17:15Z",
      "score": 7.2,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The WP Travel – Ultimate Travel Booking System, Tour Management Engine plugin for WordPress is vulnerable to Stored Cross-Site Scripting via traveller-field array keys in versions up to, and including, 12.2.0 This is due to insufficient input sanitization and output escaping in the guest-checkout handler wptravel_book_…",
+     "description": "The WF Magnific Lightbox plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 0.9.14 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages th…",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120680"
-    },
-    {
-     "id": "CVE-2026-109192",
-     "published": "2026-12-10T12:18:23Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Ninja Forms Views – Display & Edit Ninja Forms Submissions on your site frontend plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'formData[settings][decimal_point]' parameter in all versions up to, and including, 3.3.5 due to insufficient input sanitization and output escaping. This makes …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109192"
-    },
-    {
-     "id": "CVE-2026-149061",
-     "published": "2026-12-10T08:18:48Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The BuddyPress plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 14.5.2 via deserialization of untrusted input within the get_profile_field_unserialized_value() function. This makes it possible for authenticated attackers, with Subscriber-level access and above, to inject …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01085,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149061"
-    },
-    {
-     "id": "CVE-2026-131691",
-     "published": "2026-12-10T08:18:47Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Email Encoder – Protect Email Addresses and Phone Numbers plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.5.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inje…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00542,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131691"
-    },
-    {
-     "id": "CVE-2026-119100",
-     "published": "2026-12-10T08:18:46Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Custom WooCommerce Checkout Fields Editor plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the '<custom field name> (e.g. wcfe_probe)' parameter in all versions up to, and including, 1.3.4 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated att…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00416,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119100"
-    },
-    {
-     "id": "CVE-2026-128114",
-     "published": "2026-12-10T08:18:46Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Media Cloud for Bunny CDN, Amazon S3, Cloudflare R2, Google Cloud Storage, DigitalOcean and more plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'request body' parameter in all versions up to, and including, 4.7.5 due to insufficient input sanitization and output escaping. This makes it po…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00493,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128114"
-    },
-    {
-     "id": "CVE-2026-87934",
-     "published": "2026-12-10T07:18:08Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The WP Ghost (Hide My WP Ghost) – Security & Firewall plugin for WordPress is vulnerable to Server-Side Request Forgery in all versions via the getRequest. This makes it possible for unauthenticated attackers to make web requests to arbitrary locations originating from the web application and can be used to query and m…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00414,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87934"
-    },
-    {
-     "id": "CVE-2026-137278",
-     "published": "2026-12-10T07:18:03Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The Ultimate Classified Listings – Classifieds, Directory & Marketplace plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 2.5 This is due to the `allow_attachment_actions()` function being registered as a global filter on WordPress Core's `user_has_cap` hook without valida…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00648,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137278"
+     "epss": 0.00722,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132197"
     }
    ],
    "kev": [
