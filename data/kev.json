@@ -1,7 +1,16 @@
 {
- "count": 1825,
- "catalogVersion": "2026.12.10",
+ "count": 1826,
+ "catalogVersion": "2026.12.11",
  "items": [
+  {
+   "cveID": "CVE-2026-140097",
+   "vendorProject": "Vite",
+   "product": "Vite",
+   "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "dateAdded": "2026-12-11",
+   "dueDate": "2026-12-14",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-136858",
    "vendorProject": "JetBrains",
@@ -531,15 +540,6 @@
    "vulnerabilityName": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
    "dateAdded": "2026-11-03",
    "dueDate": "2026-11-06",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-118527",
-   "vendorProject": "Ivanti",
-   "product": "Connect Secure",
-   "vulnerabilityName": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-   "dateAdded": "2026-10-30",
-   "dueDate": "2026-11-13",
    "ransomware": "Unknown"
   }
  ],

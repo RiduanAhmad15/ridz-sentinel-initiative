@@ -218,6 +218,19 @@
    "name": "Check Point",
    "cves": [
     {
+     "id": "CVE-2026-150006",
+     "published": "2026-12-11T17:20:46Z",
+     "score": 8.6,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Webmin 2.003 before 2.660 contains an incorrect permission assignment vulnerability in syslog/save_log.cgi that allows System Logs module users to change any file's owner and mode as root. Attackers can save a log with a file destination pointing to files like /etc/shadow, applying mode 01204 before ACL checks run, exp…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150006"
+    },
+    {
      "id": "CVE-2026-110538",
      "published": "2026-12-11T08:17:41Z",
      "score": 8.8,
@@ -463,19 +476,6 @@
      "kev": false,
      "epss": 0.00655,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145372"
-    },
-    {
-     "id": "CVE-2026-129974",
-     "published": "2026-12-04T21:17:49Z",
-     "score": 7.7,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "When a table was renamed into a different namespace, Polaris did not validate the table's stored locations against the destination namespace, as it does when a table is created: neither the catalog's allowed locations, nor the namespace boundary (unless ALLOW_UNSTRUCTURED_TABLE_LOCATION is enabled), nor overlap with th…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00879,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129974"
     }
    ],
    "kev": [
@@ -6682,8 +6682,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
      "description": "Use after free in Proxy in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via crafted network traffic. (Chromium security severity: High)",
-     "vendor": "",
-     "product": "",
+     "vendor": "Google",
+     "product": "Chrome",
      "kev": false,
      "epss": 0.00361,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148091"
@@ -7923,6 +7923,84 @@
    "name": "WordPress",
    "cves": [
     {
+     "id": "CVE-2026-149593",
+     "published": "2026-12-12T06:18:58Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The Location Weather – WordPress Weather Forecast, Air Quality & Weather Widget plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.1.2 via the 'attributes[blockName]' parameter parameter. This makes it possible for authenticated attackers, with contributor-level access an…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149593"
+    },
+    {
+     "id": "CVE-2026-144398",
+     "published": "2026-12-12T06:18:54Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "The 워드프레스 결제 심플페이 – 우커머스 결제 플러그인 plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'refund_bank_account' parameter in all versions up to, and including, 5.7.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144398"
+    },
+    {
+     "id": "CVE-2026-149866",
+     "published": "2026-12-12T04:17:30Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "The Custom Checkout Fields for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'order_alg_wc_checkout_field_1' parameter in all versions up to, and including, 1.9.7 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to i…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149866"
+    },
+    {
+     "id": "CVE-2026-148824",
+     "published": "2026-12-12T04:17:29Z",
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The AliNext – AliExpress Dropshipping Plugin for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.7.6 via the 'controller' parameter parameter. This makes it possible for unauthenticated attackers to include and execute arbitrary .php files on the server, al…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148824"
+    },
+    {
+     "id": "CVE-2026-147720",
+     "published": "2026-12-12T04:17:29Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "The Error Log Viewer by BestWebSoft plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'log line' parameter in all versions up to, and including, 1.1.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147720"
+    },
+    {
+     "id": "CVE-2026-137118",
+     "published": "2026-12-12T04:17:28Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "The Easy SwipeBox plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment (an <a href>) submitted via wp-comments-post.php' parameter in all versions up to, and including, 1.1.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137118"
+    },
+    {
      "id": "CVE-2026-116547",
      "published": "2026-12-11T13:17:45Z",
      "score": 7.2,
@@ -8103,84 +8181,6 @@
      "kev": false,
      "epss": 0.00833,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144400"
-    },
-    {
-     "id": "CVE-2026-142139",
-     "published": "2026-12-11T07:17:17Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Advanced Forms for ACF plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'acf[<wysiwyg_field_key>]' parameter in all versions up to, and including, 1.9.3.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00705,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142139"
-    },
-    {
-     "id": "CVE-2026-136889",
-     "published": "2026-12-11T07:17:16Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The WP Data Access – App Builder for Tables, Forms, Dashboards, Charts & Maps plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'val[<hyperlinked-column>]' parameter in all versions up to, and including, 5.5.95 due to insufficient input sanitization and output escaping. This makes it possible fo…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00619,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136889"
-    },
-    {
-     "id": "CVE-2026-136997",
-     "published": "2026-12-11T07:17:16Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The WP Photo Album Plus plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wppa-shortcode' parameter in all versions up to, and including, 9.3.08.001 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts i…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00619,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136997"
-    },
-    {
-     "id": "CVE-2026-137005",
-     "published": "2026-12-11T07:17:16Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Easy Optimizer – Speed, Cache & Core Web Vitals for PageSpeed (Unused CSS, Delay JS) plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'HTTP_HOST' parameter in all versions up to, and including, 2.8.2 due to insufficient input sanitization and output escaping. This makes it possible for unau…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00705,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137005"
-    },
-    {
-     "id": "CVE-2026-136525",
-     "published": "2026-12-11T07:17:15Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "description": "The Support Genix – Helpdesk, AI Chatbot, Knowledge Base & Customer Support Ticketing System plugin for WordPress is vulnerable to time-based SQL Injection via the 'payload' parameter in all versions up to, and including, 1.4.59 due to insufficient escaping on the user supplied parameter and lack of sufficient preparat…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01096,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136525"
-    },
-    {
-     "id": "CVE-2026-132197",
-     "published": "2026-12-11T07:17:15Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The WF Magnific Lightbox plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 0.9.14 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages th…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00722,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132197"
     }
    ],
    "kev": [
