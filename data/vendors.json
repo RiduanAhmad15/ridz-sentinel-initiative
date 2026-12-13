@@ -170,7 +170,7 @@
      "vendor": "F5",
      "product": "Big-Ip Access Policy Manager",
      "kev": true,
-     "epss": 0.32917,
+     "epss": 0.34909,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94127"
     }
    ],
@@ -217,6 +217,19 @@
    "key": "checkpoint",
    "name": "Check Point",
    "cves": [
+    {
+     "id": "CVE-2026-111176",
+     "published": "2026-12-13T05:19:08Z",
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The PTP stack's tlv_mgmt_pre_send() in subsys/net/lib/ptp/tlv.c recovers the TLV container for a CLOCK_DESCRIPTION management TLV with CONTAINER_OF() applied to the TLV pointer itself rather than to the container's tlv member. The computed container->clock_desc therefore overlays the received message bytes, and clock_d…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00825,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111176"
+    },
     {
      "id": "CVE-2026-150006",
      "published": "2026-12-11T17:20:46Z",
@@ -463,19 +476,6 @@
      "kev": false,
      "epss": 0.00316,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143437"
-    },
-    {
-     "id": "CVE-2026-145372",
-     "published": "2026-12-04T22:18:19Z",
-     "score": 7.7,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",
-     "description": "Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, when Kubernetes Gateway API support is disabled (PILOT_ENABLE_GATEWAY_API=false), istiod calls methods on an uninitialized Gateway API controller without a nil check, causing a nil pointer dereference p…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00655,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145372"
     }
    ],
    "kev": [
@@ -4295,7 +4295,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.05121,
+     "epss": 0.04348,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141275"
     },
     {
@@ -7932,7 +7932,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00697,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9020"
     },
     {
@@ -7945,7 +7945,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.01425,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132253"
     },
     {
@@ -7958,7 +7958,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00915,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121654"
     },
     {
@@ -7971,7 +7971,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.0059,
+     "epss": 0.00589,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92614"
     },
     {
@@ -7984,7 +7984,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00869,
+     "epss": 0.00954,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387"
     },
     {
@@ -8023,7 +8023,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00686,
+     "epss": 0.00542,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149866"
     },
     {
@@ -8153,7 +8153,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01449,
+     "epss": 0.01906,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346"
     },
     {
