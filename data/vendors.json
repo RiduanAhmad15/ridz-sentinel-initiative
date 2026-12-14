@@ -218,6 +218,19 @@
    "name": "Check Point",
    "cves": [
     {
+     "id": "CVE-2026-107173",
+     "published": "2026-12-14T12:17:42Z",
+     "score": 8.7,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Cross-site scripting in the mobile GUI in Checkmk versions 2.5.0 before 2.5.0p21, 2.4.0 before 2.4.0p42 and 2.3.0 (EOL) allows an attacker to execute arbitrary JavaScript in the browser of a logged-in user who opens a crafted link to the mobile GUI, in the context of that user's session. The bundled jQuery Mobile loade…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107173"
+    },
+    {
      "id": "CVE-2026-111176",
      "published": "2026-12-13T05:19:08Z",
      "score": 8.1,
@@ -463,19 +476,6 @@
      "kev": false,
      "epss": 0.01093,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640"
-    },
-    {
-     "id": "CVE-2026-143437",
-     "published": "2026-12-05T03:19:55Z",
-     "score": 8.4,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nthermal/drivers/sprd: validate the sensor id from the device tree\n\nsprd_thm_probe() reads each sensor child node's \"reg\" property into\nsen->id and uses it without validation: to compute the sensor's\nregister offsets in sprd_thm_sensor_init(), as the t…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00316,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143437"
     }
    ],
    "kev": [
@@ -3419,7 +3419,7 @@
      "score": 9.8,
      "severity": "CRITICAL",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an …",
+     "description": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an …",
      "vendor": "",
      "product": "",
      "kev": false,
@@ -5073,6 +5073,19 @@
    "name": "Apache",
    "cves": [
     {
+     "id": "CVE-2026-148997",
+     "published": "2026-12-14T12:17:45Z",
+     "score": 8.3,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Missing Authentication for Critical Function in tika-grpc in Apache Tika 3.0.0-BETA2 through 3.3.2, 4.0.0-alpha-1 and 4.0.0-beta-1 \n  on all platforms allows a client with network access to call the gRPC service without a client certificate via a server started \n  with --client-auth-required but without a readable --tr…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148997"
+    },
+    {
      "id": "CVE-2026-132172",
      "published": "2026-12-10T19:20:28Z",
      "score": 7.4,
@@ -5318,19 +5331,6 @@
      "kev": false,
      "epss": 0.0111,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135077"
-    },
-    {
-     "id": "CVE-2026-135086",
-     "published": "2026-12-03T20:17:38Z",
-     "score": 8.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
-     "description": "Direct Request ('Forced Browsing') in the accounting financial account role services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user without accounting update or delete permissions to modify, expire or delete the party roles of any financial account via the updateFinAccountRole…",
-     "vendor": "Apache",
-     "product": "Ofbiz",
-     "kev": false,
-     "epss": 0.0111,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135086"
     }
    ],
    "kev": [
