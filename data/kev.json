@@ -1,7 +1,196 @@
 {
- "count": 1828,
- "catalogVersion": "2026.12.15",
+ "count": 1849,
+ "catalogVersion": "2026.12.16",
  "items": [
+  {
+   "cveID": "CVE-2022-32793",
+   "vendorProject": "Apple",
+   "product": "Multiple Products",
+   "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2022-26771",
+   "vendorProject": "Apple",
+   "product": "Multiple Products",
+   "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2024-3157",
+   "vendorProject": "Google",
+   "product": "Chromium",
+   "vulnerabilityName": "Google Chromium Out-of-Bounds Write Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-30",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-120017",
+   "vendorProject": "SAP",
+   "product": "NetWeaver AS ABAP and ABAP Platform",
+   "vulnerabilityName": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2025-29927",
+   "vendorProject": "Vercel",
+   "product": "Next.js",
+   "vulnerabilityName": "Vercel Next.js Improper Authorization Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-86934",
+   "vendorProject": "Claris",
+   "product": "FileMaker Server",
+   "vulnerabilityName": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-58072",
+   "vendorProject": "Veeam",
+   "product": "Service Provider Console",
+   "vulnerabilityName": "Veeam Service Provider Console Path Traversal Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-58073",
+   "vendorProject": "Veeam",
+   "product": "Service Provider Console",
+   "vulnerabilityName": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-41225",
+   "vendorProject": "F5",
+   "product": "BIG-IP",
+   "vulnerabilityName": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2025-54249",
+   "vendorProject": "Adobe",
+   "product": "Experience Manager",
+   "vulnerabilityName": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-30",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2025-4576",
+   "vendorProject": "Liferay",
+   "product": "Portal and DXP",
+   "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2025-4123",
+   "vendorProject": "Grafana",
+   "product": "Grafana",
+   "vulnerabilityName": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-30",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2025-4388",
+   "vendorProject": "Liferay",
+   "product": "Portal and DXP",
+   "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2025-46337",
+   "vendorProject": "ADOdb",
+   "product": "ADOdb",
+   "vulnerabilityName": "ADOdb SQL Injection Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2024-38474",
+   "vendorProject": "Apache",
+   "product": "HTTP Server",
+   "vulnerabilityName": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2024-25608",
+   "vendorProject": "Liferay",
+   "product": "Portal and DXP",
+   "vulnerabilityName": "Liferay Portal and DXP Open Redirect Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-30",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2024-37152",
+   "vendorProject": "Argo Project",
+   "product": "Argo CD",
+   "vulnerabilityName": "Argo Project Argo CD Improper Authentication Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2023-45648",
+   "vendorProject": "Apache",
+   "product": "Tomcat",
+   "vulnerabilityName": "Apache Tomcat Improper Input Validation Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2022-0342",
+   "vendorProject": "Zyxel",
+   "product": "Multiple Firewalls",
+   "vulnerabilityName": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-142383",
+   "vendorProject": "Fortinet",
+   "product": "FortiWeb",
+   "vulnerabilityName": "Fortinet FortiWeb Path Traversal Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-131524",
+   "vendorProject": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "vulnerabilityName": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-142119",
    "vendorProject": "ONLYOFFICE",
@@ -352,198 +541,18 @@
    "dateAdded": "2026-11-20",
    "dueDate": "2026-11-23",
    "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-123890",
-   "vendorProject": "Broadcom",
-   "product": "VMware vCenter",
-   "vulnerabilityName": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "dateAdded": "2026-11-20",
-   "dueDate": "2026-11-23",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2025-42884",
-   "vendorProject": "SAP",
-   "product": "NetWeaver",
-   "vulnerabilityName": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
-   "dateAdded": "2026-11-20",
-   "dueDate": "2026-11-23",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-76466",
-   "vendorProject": "Cisco",
-   "product": "Expressway Series",
-   "vulnerabilityName": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
-   "dateAdded": "2026-11-20",
-   "dueDate": "2026-11-23",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2024-10441",
-   "vendorProject": "Synology",
-   "product": "DiskStation Manager (DSM)",
-   "vulnerabilityName": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
-   "dateAdded": "2026-11-18",
-   "dueDate": "2026-11-21",
-   "ransomware": "Known"
-  },
-  {
-   "cveID": "CVE-2026-40217",
-   "vendorProject": "BerriAI",
-   "product": "LiteLLM",
-   "vulnerabilityName": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
-   "dateAdded": "2026-11-18",
-   "dueDate": "2026-12-02",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-90817",
-   "vendorProject": "Vanderbilt University",
-   "product": "Research Electronic Data Capture (REDCap)",
-   "vulnerabilityName": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
-   "dateAdded": "2026-11-18",
-   "dueDate": "2026-11-21",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-90436",
-   "vendorProject": "Apache",
-   "product": "Axis",
-   "vulnerabilityName": "Apache Axis Unsafe Reflection Vulnerability",
-   "dateAdded": "2026-11-18",
-   "dueDate": "2026-11-21",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-115731",
-   "vendorProject": "Perforce",
-   "product": "Puppet Enterprise",
-   "vulnerabilityName": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-   "dateAdded": "2026-11-17",
-   "dueDate": "2026-12-01",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-114713",
-   "vendorProject": "UnrealIRCd",
-   "product": "UnrealIRCd",
-   "vulnerabilityName": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
-   "dateAdded": "2026-11-13",
-   "dueDate": "2026-11-16",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-123039",
-   "vendorProject": "Check Point",
-   "product": "Multiple Products",
-   "vulnerabilityName": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
-   "dateAdded": "2026-11-13",
-   "dueDate": "2026-11-16",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-124194",
-   "vendorProject": "Microsoft",
-   "product": "Office",
-   "vulnerabilityName": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
-   "dateAdded": "2026-11-10",
-   "dueDate": "2026-11-24",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-111793",
-   "vendorProject": "Openwave Messaging Limited",
-   "product": "Webtop Media Transcoder",
-   "vulnerabilityName": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
-   "dateAdded": "2026-11-10",
-   "dueDate": "2026-11-24",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-20320",
-   "vendorProject": "Cisco",
-   "product": "BroadWorks",
-   "vulnerabilityName": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
-   "dateAdded": "2026-11-10",
-   "dueDate": "2026-11-24",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-111560",
-   "vendorProject": "Barracuda Networks",
-   "product": "Multiple Products",
-   "vulnerabilityName": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
-   "dateAdded": "2026-11-10",
-   "dueDate": "2026-11-13",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-116606",
-   "vendorProject": "Barracuda Networks",
-   "product": "Barracuda Email Security Gateway (ESG)",
-   "vulnerabilityName": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "dateAdded": "2026-11-10",
-   "dueDate": "2026-11-13",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-125350",
-   "vendorProject": "Google",
-   "product": "Chromium",
-   "vulnerabilityName": "Google Chromium Use-After-Free Vulnerability",
-   "dateAdded": "2026-11-10",
-   "dueDate": "2026-11-24",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-102895",
-   "vendorProject": "GPUStack",
-   "product": "GPUStack",
-   "vulnerabilityName": "GPUStack Improper Authentication Vulnerability",
-   "dateAdded": "2026-11-09",
-   "dueDate": "2026-11-12",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-123158",
-   "vendorProject": "OpenBSD",
-   "product": "OpenSSH",
-   "vulnerabilityName": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
-   "dateAdded": "2026-11-09",
-   "dueDate": "2026-11-12",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-116779",
-   "vendorProject": "SignalWire",
-   "product": "FreeSwitch",
-   "vulnerabilityName": "SignalWire FreeSwitch Code Injection Vulnerability",
-   "dateAdded": "2026-11-09",
-   "dueDate": "2026-11-12",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-123218",
-   "vendorProject": "IBM",
-   "product": "Aspera Faspex",
-   "vulnerabilityName": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
-   "dateAdded": "2026-11-09",
-   "dueDate": "2026-11-12",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-19868",
-   "vendorProject": "SonicWall",
-   "product": "SonicOS SSLVPN",
-   "vulnerabilityName": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
-   "dateAdded": "2026-11-06",
-   "dueDate": "2026-11-20",
-   "ransomware": "Unknown"
   }
  ],
  "watch": [
+  {
+   "cveID": "CVE-2026-41225",
+   "vendorProject": "F5",
+   "product": "BIG-IP",
+   "vulnerabilityName": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-145717",
    "vendorProject": "F5",
@@ -779,6 +788,15 @@
    "ransomware": "Unknown"
   },
   {
+   "cveID": "CVE-2026-131524",
+   "vendorProject": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "vulnerabilityName": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
    "cveID": "CVE-2026-131530",
    "vendorProject": "Cisco",
    "product": "Secure Email Gateway",
@@ -992,15 +1010,6 @@
    "vulnerabilityName": "Cisco Multiple Products Improper Input Validation Vulnerability",
    "dateAdded": "2025-12-17",
    "dueDate": "2025-12-24",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2025-20352",
-   "vendorProject": "Cisco",
-   "product": "IOS and IOS XE",
-   "vulnerabilityName": "Cisco IOS and IOS XE Software SNMP Denial of Service and Remote Code Execution Vulnerability",
-   "dateAdded": "2025-09-29",
-   "dueDate": "2025-10-20",
    "ransomware": "Unknown"
   },
   {
@@ -1496,6 +1505,15 @@
    "vulnerabilityName": "Drupal Core SQL Injection Vulnerability",
    "dateAdded": "2026-05-22",
    "dueDate": "2026-05-27",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-142383",
+   "vendorProject": "Fortinet",
+   "product": "FortiWeb",
+   "vulnerabilityName": "Fortinet FortiWeb Path Traversal Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
    "ransomware": "Unknown"
   },
   {
@@ -2273,6 +2291,24 @@
    "ransomware": "Unknown"
   },
   {
+   "cveID": "CVE-2024-38474",
+   "vendorProject": "Apache",
+   "product": "HTTP Server",
+   "vulnerabilityName": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2023-45648",
+   "vendorProject": "Apache",
+   "product": "Tomcat",
+   "vulnerabilityName": "Apache Tomcat Improper Input Validation Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
    "cveID": "CVE-2026-129448",
    "vendorProject": "Apache",
    "product": "Roller",
@@ -2444,6 +2480,15 @@
    "ransomware": "Unknown"
   },
   {
+   "cveID": "CVE-2026-120017",
+   "vendorProject": "SAP",
+   "product": "NetWeaver AS ABAP and ABAP Platform",
+   "vulnerabilityName": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
    "cveID": "CVE-2025-42884",
    "vendorProject": "SAP",
    "product": "NetWeaver",
@@ -2586,6 +2631,15 @@
    "dateAdded": "2024-09-09",
    "dueDate": "2024-09-30",
    "ransomware": "Known"
+  },
+  {
+   "cveID": "CVE-2024-3157",
+   "vendorProject": "Google",
+   "product": "Chromium",
+   "vulnerabilityName": "Google Chromium Out-of-Bounds Write Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-30",
+   "ransomware": "Unknown"
   },
   {
    "cveID": "CVE-2026-125350",
@@ -2783,6 +2837,24 @@
    "vulnerabilityName": "Google Chromium WebRTC Heap Buffer Overflow Vulnerability",
    "dateAdded": "2024-01-02",
    "dueDate": "2024-01-23",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2022-32793",
+   "vendorProject": "Apple",
+   "product": "Multiple Products",
+   "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2022-26771",
+   "vendorProject": "Apple",
+   "product": "Multiple Products",
+   "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
    "ransomware": "Unknown"
   },
   {
@@ -2990,24 +3062,6 @@
    "vulnerabilityName": "Apple Multiple Products Memory Corruption Vulnerability",
    "dateAdded": "2024-03-06",
    "dueDate": "2024-03-27",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2022-48618",
-   "vendorProject": "Apple",
-   "product": "Multiple Products",
-   "vulnerabilityName": "Apple Multiple Products Memory Corruption Vulnerability",
-   "dateAdded": "2024-01-31",
-   "dueDate": "2024-02-21",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2024-23222",
-   "vendorProject": "Apple",
-   "product": "Multiple Products",
-   "vulnerabilityName": "Apple Multiple Products WebKit Type Confusion Vulnerability",
-   "dateAdded": "2024-01-23",
-   "dueDate": "2024-02-13",
    "ransomware": "Unknown"
   },
   {
