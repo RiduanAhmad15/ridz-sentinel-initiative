@@ -1,7 +1,25 @@
 {
- "count": 1826,
- "catalogVersion": "2026.12.11",
+ "count": 1828,
+ "catalogVersion": "2026.12.15",
  "items": [
+  {
+   "cveID": "CVE-2026-142119",
+   "vendorProject": "ONLYOFFICE",
+   "product": "Workspace",
+   "vulnerabilityName": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "dateAdded": "2026-12-15",
+   "dueDate": "2026-12-18",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-123903",
+   "vendorProject": "Broadcom",
+   "product": "VMware vCenter Server",
+   "vulnerabilityName": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "dateAdded": "2026-12-15",
+   "dueDate": "2026-12-18",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-140097",
    "vendorProject": "Vite",
@@ -523,24 +541,6 @@
    "dateAdded": "2026-11-06",
    "dueDate": "2026-11-20",
    "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2024-27834",
-   "vendorProject": "Apple",
-   "product": "Multiple Products",
-   "vulnerabilityName": "Apple Multiple Products Improper Authentication Vulnerability",
-   "dateAdded": "2026-11-04",
-   "dueDate": "2026-11-18",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-119977",
-   "vendorProject": "WordPress",
-   "product": "WordPress Core",
-   "vulnerabilityName": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
-   "dateAdded": "2026-11-03",
-   "dueDate": "2026-11-06",
-   "ransomware": "Unknown"
   }
  ],
  "watch": [
@@ -641,6 +641,15 @@
    "vulnerabilityName": "MongoDB and MongoDB Server Improper Handling of Length Parameter Inconsistency Vulnerability",
    "dateAdded": "2025-12-29",
    "dueDate": "2026-01-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-123903",
+   "vendorProject": "Broadcom",
+   "product": "VMware vCenter Server",
+   "vulnerabilityName": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "dateAdded": "2026-12-15",
+   "dueDate": "2026-12-18",
    "ransomware": "Unknown"
   },
   {

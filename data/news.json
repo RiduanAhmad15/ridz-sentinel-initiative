@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-16T08:29:14Z"
+  },
+  {
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "source": "BleepingComputer",
+   "published": "2026-12-16T07:19:18Z"
+  },
+  {
+   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+   "source": "The Hacker News",
+   "published": "2026-12-16T07:14:09Z"
+  },
+  {
+   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "source": "The Hacker News",
+   "published": "2026-12-16T06:26:32Z"
+  },
+  {
+   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "source": "The Hacker News",
+   "published": "2026-12-16T05:46:48Z"
+  },
+  {
+   "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+   "link": "https://isc.sans.edu/diary/rss/33630",
+   "source": "SANS ISC",
+   "published": "2026-12-16T04:25:11Z"
+  },
+  {
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "source": "Krebs on Security",
+   "published": "2026-12-16T03:00:29Z"
+  },
+  {
+   "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
+   "link": "https://isc.sans.edu/diary/rss/33628",
+   "source": "SANS ISC",
+   "published": "2026-12-16T00:11:40Z"
+  },
+  {
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "source": "BleepingComputer",
+   "published": "2026-12-15T20:53:52Z"
+  },
+  {
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "source": "BleepingComputer",
+   "published": "2026-12-15T20:00:03Z"
+  },
+  {
+   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "source": "The Hacker News",
+   "published": "2026-12-15T16:22:43Z"
+  },
+  {
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-15T16:18:25Z"
+  },
+  {
+   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+   "source": "The Hacker News",
+   "published": "2026-12-15T16:10:25Z"
+  },
+  {
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-15T16:00:30Z"
+  },
+  {
+   "title": "Cloud security: Credentials can be rotated, but trust can't",
+   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+   "source": "BleepingComputer",
+   "published": "2026-12-15T15:01:11Z"
+  },
+  {
+   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "source": "The Hacker News",
+   "published": "2026-12-15T14:27:17Z"
+  },
+  {
    "title": "Apple Patches December 2026, (Tue, Dec 15th)",
    "link": "https://isc.sans.edu/diary/rss/33626",
    "source": "SANS ISC",
@@ -17,6 +113,96 @@
    "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
    "source": "The Hacker News",
    "published": "2026-12-15T12:35:00Z"
+  },
+  {
+   "title": "Siemens Polarion",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+   "source": "CISA Advisories",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "title": "Siemens COMOS",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+   "source": "CISA Advisories",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "title": "Siemens WIBU CodeMeter Runtime",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+   "source": "CISA Advisories",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "title": "Schneider Electric PowerLogic Engineering Suite",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+   "source": "CISA Advisories",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+   "source": "CISA Advisories",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+   "source": "CISA Advisories",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+   "source": "CISA Advisories",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "title": "Schneider Electric Google Brotli Decoder",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+   "source": "CISA Advisories",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "title": "Siemens SCALANCE LPE9403 and LPE9423",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+   "source": "CISA Advisories",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "title": "Siemens debsbom",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+   "source": "CISA Advisories",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "title": "Siemens Tecnomatix Plant Simulation",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+   "source": "CISA Advisories",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "title": "Siemens Building X Access for Android/iOS",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+   "source": "CISA Advisories",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "title": "Advance Care IP Nurse Call System",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+   "source": "CISA Advisories",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+   "source": "CISA Advisories",
+   "published": "2026-12-15T12:00:00Z"
   },
   {
    "title": "Woolworths reports $180 million sales loss after cyberattacks",
@@ -103,100 +289,16 @@
    "published": "2026-12-14T16:52:05Z"
   },
   {
-   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-   "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-   "source": "BleepingComputer",
-   "published": "2026-12-14T16:36:17Z"
-  },
-  {
    "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
    "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
    "source": "The Hacker News",
    "published": "2026-12-14T15:37:39Z"
   },
   {
-   "title": "Backup is now a security control: Building the 2027 MSP stack",
-   "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-   "source": "BleepingComputer",
-   "published": "2026-12-14T15:01:11Z"
-  },
-  {
-   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "source": "BleepingComputer",
-   "published": "2026-12-14T14:04:56Z"
-  },
-  {
    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
    "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
    "source": "The Hacker News",
    "published": "2026-12-14T13:16:33Z"
-  },
-  {
-   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-   "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-   "source": "The Hacker News",
-   "published": "2026-12-14T13:16:08Z"
-  },
-  {
-   "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-   "source": "BleepingComputer",
-   "published": "2026-12-14T12:53:26Z"
-  },
-  {
-   "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
-   "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
-   "source": "CISA Advisories",
-   "published": "2026-12-14T12:00:00Z"
-  },
-  {
-   "title": "Microsoft says December security updates may fail on some PCs",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-   "source": "BleepingComputer",
-   "published": "2026-12-14T11:46:23Z"
-  },
-  {
-   "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-   "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-   "source": "The Hacker News",
-   "published": "2026-12-14T11:40:03Z"
-  },
-  {
-   "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-   "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-   "source": "The Hacker News",
-   "published": "2026-12-14T10:59:08Z"
-  },
-  {
-   "title": "Deloitte discloses data breach affecting employee payroll info",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-   "source": "BleepingComputer",
-   "published": "2026-12-14T10:40:07Z"
-  },
-  {
-   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-   "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-   "source": "The Hacker News",
-   "published": "2026-12-14T10:03:00Z"
-  },
-  {
-   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
-   "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-   "source": "The Hacker News",
-   "published": "2026-12-14T09:28:23Z"
-  },
-  {
-   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-   "source": "BleepingComputer",
-   "published": "2026-12-14T08:44:29Z"
-  },
-  {
-   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-   "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-   "source": "The Hacker News",
-   "published": "2026-12-14T07:57:25Z"
   },
   {
    "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
@@ -241,106 +343,10 @@
    "published": "2026-12-11T12:00:14Z"
   },
   {
-   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "source": "CISA Advisories",
-   "published": "2026-12-11T12:00:00Z"
-  },
-  {
-   "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-   "link": "https://isc.sans.edu/diary/rss/33606",
-   "source": "SANS ISC",
-   "published": "2026-12-11T02:00:03Z"
-  },
-  {
-   "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
-   "link": "https://isc.sans.edu/diary/rss/33602",
-   "source": "SANS ISC",
-   "published": "2026-12-11T00:04:25Z"
-  },
-  {
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Advisories",
-   "published": "2026-12-10T12:00:00Z"
-  },
-  {
-   "title": "Systerel S2OPC",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
-   "source": "CISA Advisories",
-   "published": "2026-12-10T12:00:00Z"
-  },
-  {
-   "title": "Sunhillo Sureline",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-   "source": "CISA Advisories",
-   "published": "2026-12-10T12:00:00Z"
-  },
-  {
-   "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-   "source": "CISA Advisories",
-   "published": "2026-12-10T12:00:00Z"
-  },
-  {
-   "title": "Dynon SkyView HDX EFIS",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
-   "source": "CISA Advisories",
-   "published": "2026-12-10T12:00:00Z"
-  },
-  {
-   "title": "Sungrow Logger1000A",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-   "source": "CISA Advisories",
-   "published": "2026-12-10T12:00:00Z"
-  },
-  {
-   "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-   "source": "CISA Advisories",
-   "published": "2026-12-10T12:00:00Z"
-  },
-  {
-   "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
-   "source": "CISA Advisories",
-   "published": "2026-12-10T12:00:00Z"
-  },
-  {
-   "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-   "source": "CISA Advisories",
-   "published": "2026-12-10T12:00:00Z"
-  },
-  {
-   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Advisories",
-   "published": "2026-12-09T12:00:00Z"
-  },
-  {
    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
    "source": "Krebs on Security",
    "published": "2026-12-09T00:42:14Z"
-  },
-  {
-   "title": "Schneider Electric Oracle Java SE and OpenJDK",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-   "source": "CISA Advisories",
-   "published": "2026-12-08T12:00:00Z"
-  },
-  {
-   "title": "CISA Malcolm",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-   "source": "CISA Advisories",
-   "published": "2026-12-08T12:00:00Z"
-  },
-  {
-   "title": "Siemens Industrial Edge Management Pro/Virtual",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-   "source": "CISA Advisories",
-   "published": "2026-12-08T12:00:00Z"
   },
   {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
