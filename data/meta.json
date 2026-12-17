@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:02:23Z",
+ "updated": "2026-12-17T13:06:30Z",
  "engine": "github",
  "sample": false,
  "sources": {
@@ -32,7 +32,7 @@
   "news:CISA Advisories": "ok",
   "news:The Hacker News": "ok",
   "news:BleepingComputer": "ok",
-  "news:SANS ISC": "failed",
+  "news:SANS ISC": "ok",
   "news:Krebs on Security": "ok"
  }
 }

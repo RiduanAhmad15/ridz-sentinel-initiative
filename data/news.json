@@ -1,6 +1,72 @@
 {
  "items": [
   {
+   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "source": "BleepingComputer",
+   "published": "2026-12-17T12:21:42Z"
+  },
+  {
+   "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+   "link": "https://isc.sans.edu/diary/rss/33596",
+   "source": "SANS ISC",
+   "published": "2026-12-17T11:41:08Z"
+  },
+  {
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "source": "BleepingComputer",
+   "published": "2026-12-17T11:19:46Z"
+  },
+  {
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "source": "BleepingComputer",
+   "published": "2026-12-17T10:00:00Z"
+  },
+  {
+   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T08:47:35Z"
+  },
+  {
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T08:36:28Z"
+  },
+  {
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T08:30:11Z"
+  },
+  {
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T08:01:26Z"
+  },
+  {
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T07:14:15Z"
+  },
+  {
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T05:16:22Z"
+  },
+  {
+   "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+   "link": "https://isc.sans.edu/diary/rss/33634",
+   "source": "SANS ISC",
+   "published": "2026-12-17T02:55:12Z"
+  },
+  {
    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
    "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
    "source": "BleepingComputer",
@@ -139,42 +205,6 @@
    "published": "2026-12-16T10:24:02Z"
   },
   {
-   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-16T09:34:00Z"
-  },
-  {
-   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-16T08:29:14Z"
-  },
-  {
-   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-   "source": "BleepingComputer",
-   "published": "2026-12-16T07:19:18Z"
-  },
-  {
-   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-   "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-   "source": "The Hacker News",
-   "published": "2026-12-16T07:14:09Z"
-  },
-  {
-   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-   "source": "The Hacker News",
-   "published": "2026-12-16T06:26:32Z"
-  },
-  {
-   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "source": "The Hacker News",
-   "published": "2026-12-16T05:46:48Z"
-  },
-  {
    "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
    "link": "https://isc.sans.edu/diary/rss/33630",
    "source": "SANS ISC",
@@ -191,24 +221,6 @@
    "link": "https://isc.sans.edu/diary/rss/33628",
    "source": "SANS ISC",
    "published": "2026-12-16T00:11:40Z"
-  },
-  {
-   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "source": "The Hacker News",
-   "published": "2026-12-15T16:22:43Z"
-  },
-  {
-   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-   "source": "The Hacker News",
-   "published": "2026-12-15T16:10:25Z"
-  },
-  {
-   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "source": "The Hacker News",
-   "published": "2026-12-15T14:27:17Z"
   },
   {
    "title": "Apple Patches December 2026, (Tue, Dec 15th)",
@@ -325,22 +337,10 @@
    "published": "2026-12-13T15:02:32Z"
   },
   {
-   "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-   "link": "https://isc.sans.edu/diary/rss/33616",
-   "source": "SANS ISC",
-   "published": "2026-12-11T18:57:58Z"
-  },
-  {
    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
    "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
    "source": "Krebs on Security",
    "published": "2026-12-11T13:07:34Z"
-  },
-  {
-   "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-   "link": "https://isc.sans.edu/diary/rss/33604",
-   "source": "SANS ISC",
-   "published": "2026-12-11T12:37:07Z"
   },
   {
    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
