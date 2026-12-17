@@ -1,16 +1,190 @@
 {
  "items": [
   {
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "source": "BleepingComputer",
+   "published": "2026-12-17T20:19:23Z"
+  },
+  {
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T19:48:21Z"
+  },
+  {
+   "title": "Redis suffers security breach exposing customer database backups",
+   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "source": "BleepingComputer",
+   "published": "2026-12-17T19:24:00Z"
+  },
+  {
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T18:55:47Z"
+  },
+  {
+   "title": "Germany sends Android device alerts to Keenadu malware victims",
+   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+   "source": "BleepingComputer",
+   "published": "2026-12-17T17:32:37Z"
+  },
+  {
+   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+   "source": "BleepingComputer",
+   "published": "2026-12-17T16:38:25Z"
+  },
+  {
+   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+   "source": "BleepingComputer",
+   "published": "2026-12-17T15:29:51Z"
+  },
+  {
+   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "source": "BleepingComputer",
+   "published": "2026-12-17T15:01:11Z"
+  },
+  {
+   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+   "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T14:55:00Z"
+  },
+  {
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T14:49:19Z"
+  },
+  {
+   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-17T14:27:54Z"
+  },
+  {
+   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T14:24:20Z"
+  },
+  {
+   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T13:51:19Z"
+  },
+  {
+   "title": "TikTok fined $2 bilion in Europe over addictive design",
+   "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+   "source": "BleepingComputer",
+   "published": "2026-12-17T13:24:48Z"
+  },
+  {
+   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T12:57:41Z"
+  },
+  {
+   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T12:40:00Z"
+  },
+  {
    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
    "source": "BleepingComputer",
    "published": "2026-12-17T12:21:42Z"
   },
   {
+   "title": "Inductive Automation Ignition",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+   "source": "CISA Advisories",
+   "published": "2026-12-17T12:00:00Z"
+  },
+  {
+   "title": "Lantronix Inc. EDS5000",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+   "source": "CISA Advisories",
+   "published": "2026-12-17T12:00:00Z"
+  },
+  {
+   "title": "DPS Telecom NetGuardian832-G5",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+   "source": "CISA Advisories",
+   "published": "2026-12-17T12:00:00Z"
+  },
+  {
+   "title": "Crebri Technologies ERP",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+   "source": "CISA Advisories",
+   "published": "2026-12-17T12:00:00Z"
+  },
+  {
+   "title": "Tenda Technology Co. HG15",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+   "source": "CISA Advisories",
+   "published": "2026-12-17T12:00:00Z"
+  },
+  {
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "published": "2026-12-17T12:00:00Z"
+  },
+  {
+   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+   "source": "CISA Advisories",
+   "published": "2026-12-17T12:00:00Z"
+  },
+  {
+   "title": "Tycon Systems TPDIN-SC48-20",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+   "source": "CISA Advisories",
+   "published": "2026-12-17T12:00:00Z"
+  },
+  {
+   "title": "OFFIS DCMTK",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+   "source": "CISA Advisories",
+   "published": "2026-12-17T12:00:00Z"
+  },
+  {
+   "title": "Netis Systems MW5360",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+   "source": "CISA Advisories",
+   "published": "2026-12-17T12:00:00Z"
+  },
+  {
+   "title": "Oxford Instruments Imaris Viewer",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+   "source": "CISA Advisories",
+   "published": "2026-12-17T12:00:00Z"
+  },
+  {
+   "title": "LPD-MAX LPD-503",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+   "source": "CISA Advisories",
+   "published": "2026-12-17T12:00:00Z"
+  },
+  {
    "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
    "link": "https://isc.sans.edu/diary/rss/33596",
    "source": "SANS ISC",
    "published": "2026-12-17T11:41:08Z"
+  },
+  {
+   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+   "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T11:30:39Z"
   },
   {
    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
@@ -91,118 +265,16 @@
    "published": "2026-12-16T20:46:03Z"
   },
   {
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "source": "BleepingComputer",
-   "published": "2026-12-16T20:42:34Z"
-  },
-  {
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "source": "The Hacker News",
-   "published": "2026-12-16T19:26:51Z"
-  },
-  {
-   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-16T19:04:36Z"
-  },
-  {
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "source": "The Hacker News",
-   "published": "2026-12-16T18:49:03Z"
-  },
-  {
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "source": "BleepingComputer",
-   "published": "2026-12-16T18:15:05Z"
-  },
-  {
-   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "source": "The Hacker News",
-   "published": "2026-12-16T17:00:55Z"
-  },
-  {
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "source": "The Hacker News",
-   "published": "2026-12-16T16:56:17Z"
-  },
-  {
-   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-   "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-   "source": "BleepingComputer",
-   "published": "2026-12-16T16:46:07Z"
-  },
-  {
    "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
    "link": "https://isc.sans.edu/diary/rss/33632",
    "source": "SANS ISC",
    "published": "2026-12-16T15:38:20Z"
   },
   {
-   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-16T15:28:51Z"
-  },
-  {
-   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "source": "The Hacker News",
-   "published": "2026-12-16T15:16:11Z"
-  },
-  {
-   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-   "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-   "source": "BleepingComputer",
-   "published": "2026-12-16T15:00:10Z"
-  },
-  {
-   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-   "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-   "source": "BleepingComputer",
-   "published": "2026-12-16T13:01:09Z"
-  },
-  {
-   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "source": "The Hacker News",
-   "published": "2026-12-16T12:54:08Z"
-  },
-  {
    "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
    "source": "CISA Advisories",
    "published": "2026-12-16T12:00:00Z"
-  },
-  {
-   "title": "Rebuild the planet",
-   "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-   "source": "The Hacker News",
-   "published": "2026-12-16T11:46:04Z"
-  },
-  {
-   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-   "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-   "source": "The Hacker News",
-   "published": "2026-12-16T11:24:34Z"
-  },
-  {
-   "title": "Microsoft fixes Windows Hello issues caused by December updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-   "source": "BleepingComputer",
-   "published": "2026-12-16T10:54:04Z"
-  },
-  {
-   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-   "source": "The Hacker News",
-   "published": "2026-12-16T10:24:02Z"
   },
   {
    "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
@@ -229,86 +301,14 @@
    "published": "2026-12-15T13:33:19Z"
   },
   {
-   "title": "Siemens Polarion",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-   "source": "CISA Advisories",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "Siemens COMOS",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-   "source": "CISA Advisories",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
    "title": "Siemens WIBU CodeMeter Runtime",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
    "source": "CISA Advisories",
    "published": "2026-12-15T12:00:00Z"
   },
   {
-   "title": "Schneider Electric PowerLogic Engineering Suite",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-   "source": "CISA Advisories",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-   "source": "CISA Advisories",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Advisories",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "Siemens SIMATIC S7 PLCs Web Server",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-   "source": "CISA Advisories",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-   "source": "CISA Advisories",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "Schneider Electric Google Brotli Decoder",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-   "source": "CISA Advisories",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "Siemens SCALANCE LPE9403 and LPE9423",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-   "source": "CISA Advisories",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "Siemens debsbom",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-   "source": "CISA Advisories",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "Siemens Tecnomatix Plant Simulation",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-   "source": "CISA Advisories",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "Siemens Building X Access for Android/iOS",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-   "source": "CISA Advisories",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "Advance Care IP Nurse Call System",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+   "title": "Mitsubishi Electric GX Works3",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
    "source": "CISA Advisories",
    "published": "2026-12-15T12:00:00Z"
   },

@@ -1,7 +1,34 @@
 {
- "count": 1850,
- "catalogVersion": "2026.12.16",
+ "count": 1853,
+ "catalogVersion": "2026.12.17",
  "items": [
+  {
+   "cveID": "CVE-2026-151754",
+   "vendorProject": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-17",
+   "dueDate": "2026-12-20",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-154269",
+   "vendorProject": "Drupal",
+   "product": "Core",
+   "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
+   "dateAdded": "2026-12-17",
+   "dueDate": "2026-12-20",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-133146",
+   "vendorProject": "Ping Identity",
+   "product": "PingAM",
+   "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "dateAdded": "2026-12-17",
+   "dueDate": "2026-12-20",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2022-32793",
    "vendorProject": "Apple",
@@ -513,33 +540,6 @@
    "vulnerabilityName": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
    "dateAdded": "2026-11-24",
    "dueDate": "2026-11-27",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-132165",
-   "vendorProject": "Drupal",
-   "product": "Core",
-   "vulnerabilityName": "Drupal Core Remote Code Execution Vulnerability",
-   "dateAdded": "2026-11-24",
-   "dueDate": "2026-11-27",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-133968",
-   "vendorProject": "Project MONAI",
-   "product": "MONAI Label",
-   "vulnerabilityName": "Project MONAI MONAI Label Path Traversal Vulnerability",
-   "dateAdded": "2026-11-23",
-   "dueDate": "2026-11-26",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-134624",
-   "vendorProject": "N-able",
-   "product": "MailAssure",
-   "vulnerabilityName": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-   "dateAdded": "2026-11-23",
-   "dueDate": "2026-11-26",
    "ransomware": "Unknown"
   }
  ],
@@ -1478,6 +1478,15 @@
    "vulnerabilityName": "IBM Langflow Code Injection Vulnerability",
    "dateAdded": "2026-08-04",
    "dueDate": "2026-08-07",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-154269",
+   "vendorProject": "Drupal",
+   "product": "Core",
+   "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
+   "dateAdded": "2026-12-17",
+   "dueDate": "2026-12-20",
    "ransomware": "Unknown"
   },
   {
