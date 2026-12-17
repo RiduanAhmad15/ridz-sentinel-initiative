@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "source": "BleepingComputer",
+   "published": "2026-12-17T01:34:34Z"
+  },
+  {
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "published": "2026-12-16T22:32:21Z"
+  },
+  {
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "source": "BleepingComputer",
+   "published": "2026-12-16T21:37:40Z"
+  },
+  {
    "title": "Resy dining reservation service taken offline after security incident",
    "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
    "source": "BleepingComputer",
@@ -91,6 +109,12 @@
    "published": "2026-12-16T12:54:08Z"
   },
   {
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "published": "2026-12-16T12:00:00Z"
+  },
+  {
    "title": "Rebuild the planet",
    "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
    "source": "The Hacker News",
@@ -169,28 +193,10 @@
    "published": "2026-12-16T00:11:40Z"
   },
   {
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "source": "BleepingComputer",
-   "published": "2026-12-15T20:53:52Z"
-  },
-  {
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "source": "BleepingComputer",
-   "published": "2026-12-15T20:00:03Z"
-  },
-  {
    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
    "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
    "source": "The Hacker News",
    "published": "2026-12-15T16:22:43Z"
-  },
-  {
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-15T16:18:25Z"
   },
   {
    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
@@ -291,12 +297,6 @@
   {
    "title": "Advance Care IP Nurse Call System",
    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-   "source": "CISA Advisories",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
-   "title": "Siemens SIMATIC S7 PLCs Web Server",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
    "source": "CISA Advisories",
    "published": "2026-12-15T12:00:00Z"
   },

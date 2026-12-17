@@ -1,5 +1,5 @@
 {
- "count": 1849,
+ "count": 1850,
  "catalogVersion": "2026.12.16",
  "items": [
   {
@@ -187,6 +187,15 @@
    "vendorProject": "Cisco",
    "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
    "vulnerabilityName": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-145705",
+   "vendorProject": "Microsoft",
+   "product": "Windows",
+   "vulnerabilityName": "Microsoft Windows Out-of-bounds Read Vulnerability",
    "dateAdded": "2026-12-16",
    "dueDate": "2026-12-19",
    "ransomware": "Unknown"
@@ -531,15 +540,6 @@
    "vulnerabilityName": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
    "dateAdded": "2026-11-23",
    "dueDate": "2026-11-26",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-129448",
-   "vendorProject": "Apache",
-   "product": "Roller",
-   "vulnerabilityName": "Apache Roller Deserialization of Untrusted Data Vulnerability",
-   "dateAdded": "2026-11-20",
-   "dueDate": "2026-11-23",
    "ransomware": "Unknown"
   }
  ],
@@ -1013,6 +1013,15 @@
    "ransomware": "Unknown"
   },
   {
+   "cveID": "CVE-2026-145705",
+   "vendorProject": "Microsoft",
+   "product": "Windows",
+   "vulnerabilityName": "Microsoft Windows Out-of-bounds Read Vulnerability",
+   "dateAdded": "2026-12-16",
+   "dueDate": "2026-12-19",
+   "ransomware": "Unknown"
+  },
+  {
    "cveID": "CVE-2026-105519",
    "vendorProject": "Microsoft",
    "product": "Windows",
@@ -1224,15 +1233,6 @@
    "vendorProject": "Microsoft",
    "product": "Windows",
    "vulnerabilityName": "Microsoft Windows Out-of-Bounds Write Vulnerability",
-   "dateAdded": "2025-10-06",
-   "dueDate": "2025-10-27",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2011-3402",
-   "vendorProject": "Microsoft",
-   "product": "Windows",
-   "vulnerabilityName": "Microsoft Windows Remote Code Execution Vulnerability",
    "dateAdded": "2025-10-06",
    "dueDate": "2025-10-27",
    "ransomware": "Unknown"
