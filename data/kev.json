@@ -1,7 +1,97 @@
 {
- "count": 1853,
- "catalogVersion": "2026.12.17",
+ "count": 1861,
+ "catalogVersion": "2026.12.18",
  "items": [
+  {
+   "cveID": "CVE-2026-152070",
+   "vendorProject": "Acronis",
+   "product": "Acronis Backup",
+   "vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability",
+   "dateAdded": "2026-12-18",
+   "dueDate": "2027-01-01",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-152079",
+   "vendorProject": "Acronis",
+   "product": "Acronis Backup",
+   "vulnerabilityName": "Acronis Backup OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-18",
+   "dueDate": "2027-01-01",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-146888",
+   "vendorProject": "Mitel",
+   "product": "MiCollab",
+   "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-18",
+   "dueDate": "2026-12-21",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-146879",
+   "vendorProject": "Mitel",
+   "product": "MiCollab",
+   "vulnerabilityName": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "dateAdded": "2026-12-18",
+   "dueDate": "2026-12-21",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-146868",
+   "vendorProject": "Mitel",
+   "product": "MiCollab and MiVoice",
+   "vulnerabilityName": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "dateAdded": "2026-12-18",
+   "dueDate": "2026-12-21",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-146859",
+   "vendorProject": "Mitel",
+   "product": "MiCollab",
+   "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-18",
+   "dueDate": "2026-12-21",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-146857",
+   "vendorProject": "Mitel",
+   "product": "MiCollab",
+   "vulnerabilityName": "Mitel MiCollab SQL Injection Vulnerability",
+   "dateAdded": "2026-12-18",
+   "dueDate": "2026-12-21",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-155117",
+   "vendorProject": "Mitel",
+   "product": "MiCollab",
+   "vulnerabilityName": "Mitel MiCollab Untrusted Search Path Vulnerability",
+   "dateAdded": "2026-12-18",
+   "dueDate": "2026-12-21",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-155111",
+   "vendorProject": "Mitel",
+   "product": "MiCollab",
+   "vulnerabilityName": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "dateAdded": "2026-12-18",
+   "dueDate": "2026-12-21",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-155112",
+   "vendorProject": "Mitel",
+   "product": "MiCollab",
+   "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-18",
+   "dueDate": "2026-12-21",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-151754",
    "vendorProject": "Barracuda Networks",
@@ -363,24 +453,6 @@
    "ransomware": "Unknown"
   },
   {
-   "cveID": "CVE-2026-80325",
-   "vendorProject": "Ping Identity",
-   "product": "PingIDM",
-   "vulnerabilityName": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-   "dateAdded": "2026-12-04",
-   "dueDate": "2026-12-07",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-80326",
-   "vendorProject": "Ping Identity",
-   "product": "PingIDM",
-   "vulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-   "dateAdded": "2026-12-04",
-   "dueDate": "2026-12-07",
-   "ransomware": "Unknown"
-  },
-  {
    "cveID": "CVE-2026-87887",
    "vendorProject": "Acronis",
    "product": "Acronis Backup",
@@ -468,78 +540,6 @@
    "vulnerabilityName": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
    "dateAdded": "2026-11-25",
    "dueDate": "2026-11-28",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2023-25915",
-   "vendorProject": "Danfoss",
-   "product": "AK-SM 800A Series",
-   "vulnerabilityName": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-   "dateAdded": "2026-11-25",
-   "dueDate": "2026-11-28",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-133324",
-   "vendorProject": "Mitel",
-   "product": "MiCollab",
-   "vulnerabilityName": "Mitel MiCollab Not Failing Securely Vulnerability",
-   "dateAdded": "2026-11-25",
-   "dueDate": "2026-11-28",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-133275",
-   "vendorProject": "Mitel",
-   "product": "MiCollab",
-   "vulnerabilityName": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
-   "dateAdded": "2026-11-25",
-   "dueDate": "2026-11-28",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-133311",
-   "vendorProject": "Mitel",
-   "product": "MiCollab",
-   "vulnerabilityName": "Mitel MiCollab Weak Authentication Vulnerability",
-   "dateAdded": "2026-11-25",
-   "dueDate": "2026-12-09",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-133303",
-   "vendorProject": "Mitel",
-   "product": "MiCollab",
-   "vulnerabilityName": "Mitel MiCollab XML Injection Vulnerability",
-   "dateAdded": "2026-11-25",
-   "dueDate": "2026-11-28",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-133323",
-   "vendorProject": "Mitel",
-   "product": "MiCollab",
-   "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
-   "dateAdded": "2026-11-25",
-   "dueDate": "2026-11-28",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-132224",
-   "vendorProject": "Optimizely",
-   "product": "Web Experimentation",
-   "vulnerabilityName": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-   "dateAdded": "2026-11-24",
-   "dueDate": "2026-11-27",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-131914",
-   "vendorProject": "Idunno",
-   "product": "AntiCsrf",
-   "vulnerabilityName": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-   "dateAdded": "2026-11-24",
-   "dueDate": "2026-11-27",
    "ransomware": "Unknown"
   }
  ],
