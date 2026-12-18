@@ -549,6 +549,19 @@
    "name": "MongoDB",
    "cves": [
     {
+     "id": "CVE-2026-155369",
+     "published": "2026-12-17T23:21:14Z",
+     "score": 7.1,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Rocket.Chat before 9.0.0 contains a NoSQL injection vulnerability that allows authenticated users with manage-own integrations permissions to modify other users' integrations by passing MongoDB operator objects as integrationId. Attackers can supply operators like $ne or $regex so the ownership check matches their own …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155369"
+    },
+    {
      "id": "CVE-2026-155002",
      "published": "2026-12-17T15:26:13Z",
      "score": 8.2,
@@ -794,19 +807,6 @@
      "kev": false,
      "epss": 0.0051,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141626"
-    },
-    {
-     "id": "CVE-2026-141618",
-     "published": "2026-12-08T21:21:38Z",
-     "score": 8.6,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "A logic flaw in the MongoDB Server authorization component can cause connection-source restrictions attached to a database role to not be applied when that role is supplied to the server inside a client certificate rather than read from a stored account. A party that holds a client certificate and key issued by a certi…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00229,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141618"
     }
    ],
    "kev": [
@@ -2215,6 +2215,19 @@
    "name": "Microsoft (other)",
    "cves": [
     {
+     "id": "CVE-2026-139928",
+     "published": "2026-12-17T23:20:38Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+     "description": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139928"
+    },
+    {
      "id": "CVE-2026-139917",
      "published": "2026-12-08T18:23:08Z",
      "score": 7.4,
@@ -2460,19 +2473,6 @@
      "kev": false,
      "epss": 0.00882,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118150"
-    },
-    {
-     "id": "CVE-2026-118151",
-     "published": "2026-11-10T19:19:36Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "description": "External control of file name or path in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
-     "vendor": "Microsoft",
-     "product": "Exchange Server Subscription Edition",
-     "kev": false,
-     "epss": 0.01057,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118151"
     }
    ],
    "kev": [
@@ -5109,6 +5109,19 @@
    "name": "Apache",
    "cves": [
     {
+     "id": "CVE-2026-138234",
+     "published": "2026-12-17T17:20:26Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "A remote attacker can cause excessive memory consumption in SpamAssassin by sending a message with crafted From header fields.\n  This issue affects Apache SpamAssassin: from 4.0.2 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138234"
+    },
+    {
      "id": "CVE-2026-138260",
      "published": "2026-12-17T17:20:26Z",
      "score": 7.5,
@@ -5161,6 +5174,19 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138680"
     },
     {
+     "id": "CVE-2026-138228",
+     "published": "2026-12-17T17:20:25Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "A remote attacker can use SpamAssassin to flood DNS blocklists and other name servers with queries by sending a crafted message.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138228"
+    },
+    {
      "id": "CVE-2026-134621",
      "published": "2026-12-17T17:20:25Z",
      "score": 7.5,
@@ -5200,6 +5226,19 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134737"
     },
     {
+     "id": "CVE-2026-137282",
+     "published": "2026-12-17T17:20:25Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "A remote attacker can cause excessive memory consumption and bypass of spam scanning in SpamAssassin by sending a message with a crafted HTML part.\n  This issue affects Apache SpamAssassin: from 3.2.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137282"
+    },
+    {
      "id": "CVE-2026-137332",
      "published": "2026-12-17T17:20:25Z",
      "score": 7.5,
@@ -5226,6 +5265,19 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137712"
     },
     {
+     "id": "CVE-2026-137808",
+     "published": "2026-12-17T17:20:25Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "A remote attacker can cause excessive memory consumption in SpamAssassin by sending crafted messages.\n  This issue affects Apache SpamAssassin: from 3.4.2 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137808"
+    },
+    {
      "id": "CVE-2026-138116",
      "published": "2026-12-17T17:20:25Z",
      "score": 7.5,
@@ -5237,6 +5289,19 @@
      "kev": false,
      "epss": null,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138116"
+    },
+    {
+     "id": "CVE-2026-138233",
+     "published": "2026-12-17T17:20:25Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "A remote attacker can cause excessive memory consumption in SpamAssassin by sending a message with crafted address header fields, where Bayes is in use.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138233"
     },
     {
      "id": "CVE-2026-120181",
@@ -5302,71 +5367,6 @@
      "kev": false,
      "epss": null,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119455"
-    },
-    {
-     "id": "CVE-2026-119456",
-     "published": "2026-12-17T17:19:40Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header.\nThis issue affects Apache SpamAssassin: from 3.1.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119456"
-    },
-    {
-     "id": "CVE-2026-119464",
-     "published": "2026-12-17T17:19:40Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted HTML attribute.\nThis issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119464"
-    },
-    {
-     "id": "CVE-2026-118980",
-     "published": "2026-12-17T17:19:36Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin, when the ExtractText plugin is enabled, by sending a message with a crafted attachment.\nThis issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the is…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118980"
-    },
-    {
-     "id": "CVE-2026-118416",
-     "published": "2026-12-17T17:19:31Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted Received header field.\nThis issue affects Apache SpamAssassin: from 3.0.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118416"
-    },
-    {
-     "id": "CVE-2026-118473",
-     "published": "2026-12-17T17:19:31Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted address header field.\nThis issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118473"
     }
    ],
    "kev": [

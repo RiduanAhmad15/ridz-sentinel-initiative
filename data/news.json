@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+   "link": "https://isc.sans.edu/diary/rss/33640",
+   "source": "SANS ISC",
+   "published": "2026-12-18T03:05:10Z"
+  },
+  {
+   "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+   "link": "https://isc.sans.edu/diary/rss/33636",
+   "source": "SANS ISC",
+   "published": "2026-12-18T01:04:20Z"
+  },
+  {
    "title": "Booking.com warns of third-party breach exposing ID verification data",
    "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
    "source": "BleepingComputer",
@@ -323,18 +335,6 @@
    "link": "https://isc.sans.edu/diary/rss/33622",
    "source": "SANS ISC",
    "published": "2026-12-14T06:30:32Z"
-  },
-  {
-   "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
-   "link": "https://isc.sans.edu/diary/rss/33620",
-   "source": "SANS ISC",
-   "published": "2026-12-14T02:00:02Z"
-  },
-  {
-   "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-   "link": "https://isc.sans.edu/diary/rss/33618",
-   "source": "SANS ISC",
-   "published": "2026-12-13T15:02:32Z"
   },
   {
    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
