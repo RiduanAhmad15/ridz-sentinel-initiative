@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T12:02:23Z"
+  },
+  {
+   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T11:37:38Z"
+  },
+  {
+   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T11:25:19Z"
+  },
+  {
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-18T11:24:48Z"
+  },
+  {
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T11:13:35Z"
+  },
+  {
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "source": "BleepingComputer",
+   "published": "2026-12-18T10:20:40Z"
+  },
+  {
+   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-18T09:16:32Z"
+  },
+  {
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T08:56:08Z"
+  },
+  {
+   "title": "1Password links November security breach to fake job interview",
+   "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "source": "BleepingComputer",
+   "published": "2026-12-18T08:13:51Z"
+  },
+  {
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T06:04:58Z"
+  },
+  {
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T06:00:54Z"
+  },
+  {
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T05:21:43Z"
+  },
+  {
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T05:21:26Z"
+  },
+  {
+   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T05:18:19Z"
+  },
+  {
    "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
    "link": "https://isc.sans.edu/diary/rss/33640",
    "source": "SANS ISC",
@@ -85,28 +169,10 @@
    "published": "2026-12-17T14:24:20Z"
   },
   {
-   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-   "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-   "source": "The Hacker News",
-   "published": "2026-12-17T13:51:19Z"
-  },
-  {
    "title": "TikTok fined $2 bilion in Europe over addictive design",
    "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
    "source": "BleepingComputer",
    "published": "2026-12-17T13:24:48Z"
-  },
-  {
-   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "source": "The Hacker News",
-   "published": "2026-12-17T12:57:41Z"
-  },
-  {
-   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "source": "The Hacker News",
-   "published": "2026-12-17T12:40:00Z"
   },
   {
    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
@@ -193,12 +259,6 @@
    "published": "2026-12-17T11:41:08Z"
   },
   {
-   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-   "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-   "source": "The Hacker News",
-   "published": "2026-12-17T11:30:39Z"
-  },
-  {
    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
    "source": "BleepingComputer",
@@ -211,70 +271,10 @@
    "published": "2026-12-17T10:00:00Z"
   },
   {
-   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "source": "The Hacker News",
-   "published": "2026-12-17T08:47:35Z"
-  },
-  {
-   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "source": "The Hacker News",
-   "published": "2026-12-17T08:36:28Z"
-  },
-  {
-   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-   "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-   "source": "The Hacker News",
-   "published": "2026-12-17T08:30:11Z"
-  },
-  {
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "source": "The Hacker News",
-   "published": "2026-12-17T08:01:26Z"
-  },
-  {
-   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-   "source": "The Hacker News",
-   "published": "2026-12-17T07:14:15Z"
-  },
-  {
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "source": "The Hacker News",
-   "published": "2026-12-17T05:16:22Z"
-  },
-  {
    "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
    "link": "https://isc.sans.edu/diary/rss/33634",
    "source": "SANS ISC",
    "published": "2026-12-17T02:55:12Z"
-  },
-  {
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "source": "BleepingComputer",
-   "published": "2026-12-17T01:34:34Z"
-  },
-  {
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "source": "BleepingComputer",
-   "published": "2026-12-16T22:32:21Z"
-  },
-  {
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "source": "BleepingComputer",
-   "published": "2026-12-16T21:37:40Z"
-  },
-  {
-   "title": "Resy dining reservation service taken offline after security incident",
-   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "source": "BleepingComputer",
-   "published": "2026-12-16T20:46:03Z"
   },
   {
    "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
