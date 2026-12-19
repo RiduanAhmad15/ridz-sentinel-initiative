@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "source": "BleepingComputer",
+   "published": "2026-12-19T15:26:32Z"
+  },
+  {
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "source": "BleepingComputer",
+   "published": "2026-12-19T15:17:34Z"
+  },
+  {
    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
    "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
    "source": "The Hacker News",
@@ -185,18 +197,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
    "source": "BleepingComputer",
    "published": "2026-12-17T16:38:25Z"
-  },
-  {
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "source": "BleepingComputer",
-   "published": "2026-12-17T15:29:51Z"
-  },
-  {
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "source": "BleepingComputer",
-   "published": "2026-12-17T15:01:11Z"
   },
   {
    "title": "Inductive Automation Ignition",
