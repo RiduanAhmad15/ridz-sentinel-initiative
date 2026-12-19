@@ -1,6 +1,71 @@
 {
  "items": [
   {
+   "id": "CVE-2026-155716",
+   "published": "2026-12-19T06:41:31Z",
+   "score": 8.6,
+   "severity": "HIGH",
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+   "description": "A vulnerability in HPE Integrated\nLights-Out 7 (iLO 7) Firmware Update Manager (FUM)  may allow an\nauthenticated privileged user  to cause memory corruption, potentially\nleading to arbitrary code\nexecution or denial of service through a specially crafted firmware\npackage.",
+   "vendor": "",
+   "product": "",
+   "kev": false,
+   "epss": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155716"
+  },
+  {
+   "id": "CVE-2026-155714",
+   "published": "2026-12-19T06:41:31Z",
+   "score": 8.5,
+   "severity": "HIGH",
+   "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+   "description": "A security vulnerability in HPE Integrated Lights-Out\n7 (iLO 7) SSH configuration access controls may allow to potentially execute code\nwith elevated permissions.",
+   "vendor": "",
+   "product": "",
+   "kev": false,
+   "epss": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155714"
+  },
+  {
+   "id": "CVE-2026-155715",
+   "published": "2026-12-19T06:41:31Z",
+   "score": 8.5,
+   "severity": "HIGH",
+   "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+   "description": "A security vulnerability in HPE Integrated Lights-Out\n7 (iLO 7) in webserver privilege management may allow to potentially execute code with\nelevated permissions.",
+   "vendor": "",
+   "product": "",
+   "kev": false,
+   "epss": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155715"
+  },
+  {
+   "id": "CVE-2026-152009",
+   "published": "2026-12-19T06:38:47Z",
+   "score": 9.4,
+   "severity": "CRITICAL",
+   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+   "description": "Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource plugin can cause its …",
+   "vendor": "",
+   "product": "",
+   "kev": false,
+   "epss": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152009"
+  },
+  {
+   "id": "CVE-2026-128977",
+   "published": "2026-12-19T06:07:42Z",
+   "score": 7.8,
+   "severity": "HIGH",
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Use-after-free in the NXP Vivante/Galcore GPU kernel\ndriver's DRM/Galcore bridge may allow a local low-privileged attacker to\nrelease video memory prematurely through the DRM interface, potentially\nresulting in arbitrary kernel memory modification and privilege escalation. The\naffected code is built only when gcdENABLE…",
+   "vendor": "",
+   "product": "",
+   "kev": false,
+   "epss": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128977"
+  },
+  {
    "id": "CVE-2026-155920",
    "published": "2026-12-18T21:18:30Z",
    "score": 9.3,
@@ -1754,6 +1819,19 @@
    "kev": false,
    "epss": null,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128899"
+  },
+  {
+   "id": "CVE-2026-129697",
+   "published": "2026-12-18T14:18:02Z",
+   "score": 9.8,
+   "severity": "CRITICAL",
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Missing authentication for critical function vulnerability in Myddleware allows unauthenticated attackers with network access to create users with role ROLE_SUPER_ADMIN, thereby take over the Myddleware instance.\n\nThis issue affects Myddleware: from 4.2.0 through 4.3.1.",
+   "vendor": "",
+   "product": "",
+   "kev": false,
+   "epss": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129697"
   },
   {
    "id": "CVE-2026-128898",
@@ -3821,84 +3899,6 @@
    "kev": false,
    "epss": 0.03082,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155181"
-  },
-  {
-   "id": "CVE-2026-147469",
-   "published": "2026-12-18T01:17:49Z",
-   "score": 8.7,
-   "severity": "HIGH",
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-   "description": "DPS Telecom NetGuardian 832A G5 firmware contains a hard coded cryptographic key shared across devices for the optional encrypted configuration transfer feature. An attacker who obtains the key material and captures an affected transfer could decrypt credentials and other sensitive configuration information.",
-   "vendor": "",
-   "product": "",
-   "kev": false,
-   "epss": 0.00409,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147469"
-  },
-  {
-   "id": "CVE-2026-149190",
-   "published": "2026-12-18T01:17:49Z",
-   "score": 8.7,
-   "severity": "HIGH",
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-   "description": "DPS Telecom NetGuardian 832A G5 does not cryptographically verify the authenticity of firmware images before installation. An authenticated attacker with firmware update privileges could install a modified firmware image that persists after the device restarts.",
-   "vendor": "",
-   "product": "",
-   "kev": false,
-   "epss": 0.0032,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149190"
-  },
-  {
-   "id": "CVE-2026-147838",
-   "published": "2026-12-18T01:17:49Z",
-   "score": 7.7,
-   "severity": "HIGH",
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
-   "description": "The fs and fs_sparse accessors need only READ_RESULTS. A deny list keeps VQL users out of /acl, /backups, /config, /orgs, /secrets and /users. That check runs on the path exactly as the user typed it, and the prefix tree is case-sensitive on every OS except Windows. When the subsequent open fails, the accessor retries …",
-   "vendor": "",
-   "product": "",
-   "kev": false,
-   "epss": 0.00354,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147838"
-  },
-  {
-   "id": "CVE-2026-146745",
-   "published": "2026-12-18T01:17:48Z",
-   "score": 8.7,
-   "severity": "HIGH",
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-   "description": "DPS Telecom NetGuardian 832A G5 firmware contains a nonunique TLS private key shared across multiple devices. An attacker who obtains the key could decrypt captured HTTPS communications where the applicable TLS configuration uses RSA key exchange.",
-   "vendor": "",
-   "product": "",
-   "kev": false,
-   "epss": 0.00409,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146745"
-  },
-  {
-   "id": "CVE-2026-146833",
-   "published": "2026-12-18T01:17:48Z",
-   "score": 7.1,
-   "severity": "HIGH",
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-   "description": "Ignition does not correctly enforce the Legacy Database Access client permission on certain database operations. An authenticated Vision client user who lacks this permission could perform unauthorized database operations, including writes, on database connections available to the project.",
-   "vendor": "",
-   "product": "",
-   "kev": false,
-   "epss": 0.00376,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146833"
-  },
-  {
-   "id": "CVE-2026-144495",
-   "published": "2026-12-18T01:17:47Z",
-   "score": 8.8,
-   "severity": "HIGH",
-   "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-   "description": "DPS Telecom NetGuardian 832A G5 contains a stack based buffer overflow in its HTTP request processing. An unauthenticated remote attacker could submit a crafted request to corrupt stack memory and restart the device. The vulnerability may also permit alteration of program control flow.",
-   "vendor": "",
-   "product": "",
-   "kev": false,
-   "epss": 0.00591,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144495"
   }
  ]
 }
