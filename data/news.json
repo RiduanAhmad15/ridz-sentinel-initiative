@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "source": "BleepingComputer",
+   "published": "2026-12-18T22:41:27Z"
+  },
+  {
    "title": "FreshBooks takes accounting platform offline after security threat",
    "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
    "source": "BleepingComputer",
@@ -191,12 +197,6 @@
    "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
    "source": "The Hacker News",
    "published": "2026-12-17T14:55:00Z"
-  },
-  {
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-17T14:27:54Z"
   },
   {
    "title": "Inductive Automation Ignition",
