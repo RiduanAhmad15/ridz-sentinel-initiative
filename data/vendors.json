@@ -2708,6 +2708,71 @@
    "name": "IBM",
    "cves": [
     {
+     "id": "CVE-2026-108370",
+     "published": "2026-12-20T20:14:21Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated attacker to execute arbitrary code on the system due to the deserialization of untrusted data.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00849,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108370"
+    },
+    {
+     "id": "CVE-2026-108369",
+     "published": "2026-12-20T20:14:21Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "description": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote attacker to obtain sensitive information due to improper authentication.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00601,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108369"
+    },
+    {
+     "id": "CVE-2026-107374",
+     "published": "2026-12-20T20:13:20Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote authenticated attacker to read and write arbitrary files due to improper limitation of a pathname to a restricted directory.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00664,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107374"
+    },
+    {
+     "id": "CVE-2026-105462",
+     "published": "2026-12-20T20:11:11Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "IBM Sterling File Gateway 6.2.1.0 through 6.2.1.2_1 and 6.2.2.0 through 6.2.2.2, and IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.2_1 and 6.2.2.0 through 6.2.2.2 are vulnerable to persistent cross-site scripting.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00341,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105462"
+    },
+    {
+     "id": "CVE-2026-102575",
+     "published": "2026-12-20T20:07:59Z",
+     "score": 8.7,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+     "description": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 could allow a remote authenticated attacker to execute arbitrary SQL commands due to improper neutralization of special elements used in an SQL command.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00441,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102575"
+    },
+    {
      "id": "CVE-2026-128891",
      "published": "2026-12-18T21:18:05Z",
      "score": 9.8,
@@ -2901,71 +2966,6 @@
      "kev": false,
      "epss": 0.00673,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119537"
-    },
-    {
-     "id": "CVE-2026-119453",
-     "published": "2026-12-17T19:17:55Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "IBM Content Cortex 26.0.0.0 and  26.0.1.0 could allow a remote authenticated attacker to execute arbitrary code due to use of externally-controlled format string.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01018,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119453"
-    },
-    {
-     "id": "CVE-2026-119538",
-     "published": "2026-12-17T19:17:55Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of generation of code.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00954,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119538"
-    },
-    {
-     "id": "CVE-2026-141292",
-     "published": "2026-12-17T18:18:26Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote attacker to cause a denial of service due to uncontrolled resource consumption.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01028,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141292"
-    },
-    {
-     "id": "CVE-2026-140345",
-     "published": "2026-12-17T18:18:25Z",
-     "score": 8.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
-     "description": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access control.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.006,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140345"
-    },
-    {
-     "id": "CVE-2026-141278",
-     "published": "2026-12-17T18:18:25Z",
-     "score": 7.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
-     "description": "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to obtain sensitive information due to an exposure of sensitive information to an unauthorized actor.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00734,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141278"
     }
    ],
    "kev": [
@@ -4724,6 +4724,45 @@
    "name": "Oracle",
    "cves": [
     {
+     "id": "CVE-2026-127586",
+     "published": "2026-12-20T20:43:03Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "description": "Vulnerability in the Oracle OCI CLI product of Oracle Open Source Projects.   The supported version that is affected is 3.94.1. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle OCI CLI.  Successful attacks require human interaction from a person other th…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00427,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127586"
+    },
+    {
+     "id": "CVE-2026-127503",
+     "published": "2026-12-20T20:42:55Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "description": "Vulnerability in the OpenGrok product of Oracle Open Source Projects.  Supported versions that are affected are 1.3.9 - 1.14.19. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise OpenGrok.  Successful attacks of this vulnerability can result in  unauthorized acc…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00416,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127503"
+    },
+    {
+     "id": "CVE-2026-127465",
+     "published": "2026-12-20T20:42:52Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "Vulnerability in the OpenGrok product of Oracle Open Source Projects.   The supported version that is affected is 1.15.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise OpenGrok.  Successful attacks of this vulnerability can result in takeover of OpenGrok. CV…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00522,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465"
+    },
+    {
      "id": "CVE-2026-73689",
      "published": "2026-12-16T15:18:10Z",
      "score": 9.3,
@@ -4943,45 +4982,6 @@
      "kev": false,
      "epss": 0.00685,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127534"
-    },
-    {
-     "id": "CVE-2026-127536",
-     "published": "2026-12-15T22:19:29Z",
-     "score": 8.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
-     "description": "Vulnerability in the Oracle CRM Technical Foundation product of Oracle E-Business Suite (component: Application Framework).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle CRM Technical Foundation…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00388,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127536"
-    },
-    {
-     "id": "CVE-2026-127539",
-     "published": "2026-12-15T22:19:29Z",
-     "score": 7.7,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
-     "description": "Vulnerability in the Oracle Application Object Library product of Oracle E-Business Suite (component: Core).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Application Object Library.  While the …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00497,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127539"
-    },
-    {
-     "id": "CVE-2026-127537",
-     "published": "2026-12-15T22:19:29Z",
-     "score": 7.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:L",
-     "description": "Vulnerability in the Oracle Common Applications Calendar product of Oracle E-Business Suite (component: Applications Calendar).  Supported versions that are affected are 12.2.3-12.2.15. Difficult to exploit vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Common Application…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00521,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127537"
     }
    ],
    "kev": [
@@ -5108,6 +5108,32 @@
    "key": "apache",
    "name": "Apache",
    "cves": [
+    {
+     "id": "CVE-2026-156015",
+     "published": "2026-12-20T21:16:34Z",
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Wallos before 5.11.3 contains an information disclosure vulnerability that allows unauthenticated attackers to download the SQLite database stored at db/wallos.db inside the web root on Apache deployments. Attackers can request /db/wallos.db to obtain password hashes, plaintext API keys, TOTP secrets, SMTP and OAuth cr…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00623,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156015"
+    },
+    {
+     "id": "CVE-2026-118130",
+     "published": "2026-12-20T20:29:19Z",
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The Gravity Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 3.2.2 via the upload_tmp_file function. This is due to insufficient file extension validation caused by multiple defects: empty allow-list segments are not filtered, the deny-list is checked against the r…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.01181,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118130"
+    },
     {
      "id": "CVE-2026-148715",
      "published": "2026-12-18T11:17:51Z",
@@ -5341,32 +5367,6 @@
      "kev": false,
      "epss": 0.01125,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120183"
-    },
-    {
-     "id": "CVE-2026-120137",
-     "published": "2026-12-17T17:20:06Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted HTML style.\nThis issue affects Apache SpamAssassin: from 3.2.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01125,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120137"
-    },
-    {
-     "id": "CVE-2026-119454",
-     "published": "2026-12-17T17:19:40Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header field.\nThis issue affects Apache SpamAssassin: from 3.1.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01125,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119454"
     }
    ],
    "kev": [
@@ -6423,6 +6423,19 @@
    "key": "sonicwall",
    "name": "SonicWall",
    "cves": [
+    {
+     "id": "CVE-2026-152654",
+     "published": "2026-12-17T20:18:28Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On applianc…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.01925,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+    },
     {
      "id": "CVE-2026-149391",
      "published": "2026-12-16T21:21:41Z",
@@ -7564,6 +7577,19 @@
    "name": "Linux Kernel",
    "cves": [
     {
+     "id": "CVE-2026-155377",
+     "published": "2026-12-20T21:16:05Z",
+     "score": 7.3,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "A flaw existed in the linuxkm (wolfSSL Linux kernel module) km_pkcs1_sign() and km_pkcs1pad_sign() implementations that could result in a kernel stack buffer overflow. The linuxkm pkcs1 sign implementations checked the input digest length was bounded by the RSA key size, but not that it matched exactly the specific dig…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00133,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155377"
+    },
+    {
      "id": "CVE-2026-146235",
      "published": "2026-12-16T16:19:48Z",
      "score": 7.8,
@@ -7809,19 +7835,6 @@
      "kev": false,
      "epss": 0.00329,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146199"
-    },
-    {
-     "id": "CVE-2026-146200",
-     "published": "2026-12-16T16:19:43Z",
-     "score": 7.3,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/sched: act_csum: reject over-long packets before adding the offset\n\ntcf_csum_skb_nextlayer() validates the claimed packet length @ipl by\ncalling pskb_may_pull(skb, ipl + ntkoff), where @ntkoff is the offset of\nthe network header from skb->data and…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.0032,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146200"
     }
    ],
    "kev": [
@@ -8020,6 +8033,45 @@
    "key": "wordpress",
    "name": "WordPress",
    "cves": [
+    {
+     "id": "CVE-2026-152378",
+     "published": "2026-12-20T21:13:55Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "description": "Cross-Site Request Forgery (CSRF) vulnerability in WPManageNinja Fluent Connect &#8211; Connect ThriveCart with your WordPress and FluentCRM fluent-connect allows Cross Site Request Forgery.This issue affects Fluent Connect &#8211; Connect ThriveCart with your WordPress and FluentCRM: from n/a before 0.4.1.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00201,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152378"
+    },
+    {
+     "id": "CVE-2026-152352",
+     "published": "2026-12-20T21:13:53Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "description": "Cross-Site Request Forgery (CSRF) vulnerability in WPCreatix Media Sweep – WordPress Media Cleaner media-sweep allows Cross Site Request Forgery.This issue affects Media Sweep – WordPress Media Cleaner: from n/a before 1.4.1.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00201,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152352"
+    },
+    {
+     "id": "CVE-2026-118130",
+     "published": "2026-12-20T20:29:19Z",
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The Gravity Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 3.2.2 via the upload_tmp_file function. This is due to insufficient file extension validation caused by multiple defects: empty allow-list segments are not filtered, the deny-list is checked against the r…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.01181,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118130"
+    },
     {
      "id": "CVE-2026-150850",
      "published": "2026-12-18T14:18:03Z",
@@ -8240,45 +8292,6 @@
      "kev": false,
      "epss": 0.00385,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132599"
-    },
-    {
-     "id": "CVE-2026-121566",
-     "published": "2026-12-16T10:17:48Z",
-     "score": 9.8,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The Gravity Forms plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 3.2.2 via the copy_post_image function. This is due to insufficient authorization and input validation in the REST API v1 key derivation, a wp_hash() oracle exposed via an unauthenticated admin-ajax handl…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.02067,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121566"
-    },
-    {
-     "id": "CVE-2026-137139",
-     "published": "2026-12-16T09:17:46Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Event Tickets with Ticket Scanner plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'sasoEventtickets_seat_selection' parameter in all versions up to, and including, 3.4.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inje…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00659,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137139"
-    },
-    {
-     "id": "CVE-2026-125284",
-     "published": "2026-12-16T09:17:45Z",
-     "score": 9.8,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.2.23 via the upload function. This is due to missing executable-extension validation in the upload function, which bypasses WordPress file upload APIs entirely by calling mov…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01814,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125284"
     }
    ],
    "kev": [
