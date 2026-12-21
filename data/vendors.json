@@ -227,6 +227,19 @@
    "name": "Check Point",
    "cves": [
     {
+     "id": "CVE-2026-156398",
+     "published": "2026-12-21T09:51:00Z",
+     "score": 7.3,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "FFmpeg 4.3 through 9.1 contains a free of an uninitialized pointer vulnerability in libavfilter/vf_deshake_opencl.c, where deshake_opencl_init() sizes the debug queue from the input frame rate times the smoothing multiplier truncated to an int, and filter_frame() does not check whether writing to and reading from that …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00228,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156398"
+    },
+    {
      "id": "CVE-2026-154405",
      "published": "2026-12-18T16:18:14Z",
      "score": 7.1,
@@ -472,19 +485,6 @@
      "kev": false,
      "epss": 0.01098,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146404"
-    },
-    {
-     "id": "CVE-2026-116963",
-     "published": "2026-12-09T15:18:07Z",
-     "score": 7.7,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "UNIX Symbolic Link (Symlink) Following vulnerability in Erlang OTP ssh (ssh_sftpd module) allows an authenticated SFTP user to read, create, modify, and delete files outside the directory configured with the root option, through a symbolic link inside the root that points outside it.\n\nrelate_file_name/3 in lib/ssh/src/…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00798,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116963"
     }
    ],
    "kev": [
@@ -1069,7 +1069,7 @@
      "vendor": "Vmware",
      "product": "Cloud Foundation",
      "kev": true,
-     "epss": 0.85561,
+     "epss": 0.86046,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
     },
     {
@@ -2717,7 +2717,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.0031,
+     "epss": 0.00424,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95681"
     },
     {
@@ -2730,7 +2730,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00466,
+     "epss": 0.00615,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18088"
     },
     {
@@ -2743,7 +2743,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00849,
+     "epss": 0.0083,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108370"
     },
     {
@@ -2756,7 +2756,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00601,
+     "epss": 0.00615,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108369"
     },
     {
@@ -2769,7 +2769,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00664,
+     "epss": 0.00751,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107374"
     },
     {
@@ -2782,7 +2782,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00341,
+     "epss": 0.0026,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105462"
     },
     {
@@ -4733,7 +4733,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00427,
+     "epss": 0.00304,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127586"
     },
     {
@@ -4746,7 +4746,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00416,
+     "epss": 0.00342,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127503"
     },
     {
@@ -4759,7 +4759,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00522,
+     "epss": 0.00664,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465"
     },
     {
@@ -5118,7 +5118,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00623,
+     "epss": 0.00793,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156015"
     },
     {
@@ -5131,7 +5131,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01181,
+     "epss": 0.01051,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118130"
     },
     {
@@ -6433,7 +6433,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01925,
+     "epss": 0.01991,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
     },
     {
@@ -8043,7 +8043,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00201,
+     "epss": 0.00297,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152378"
     },
     {
@@ -8056,8 +8056,216 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00201,
+     "epss": 0.00291,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152352"
+    },
+    {
+     "id": "CVE-2026-136709",
+     "published": "2026-12-20T20:53:55Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The Ajax Load More  WordPress plugin before 8.0.3 does not restrict the saving of repeater templates, which are written as PHP files to a publicly reachable directory, to users who are allowed to edit code, and does not honour its own option for disabling template editing when saving, allowing an administrator of a sin…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00847,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136709"
+    },
+    {
+     "id": "CVE-2026-135447",
+     "published": "2026-12-20T20:52:23Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The AJAX Auth  WordPress plugin before 4.6.2 does not limit, throttle or invalidate failed attempts at its emailed two-factor verification code, allowing an attacker who already knows a user's password to brute-force the six-digit code and log in as that user, including administrators, bypassing two-factor authenticati…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00543,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135447"
+    },
+    {
+     "id": "CVE-2026-135448",
+     "published": "2026-12-20T20:52:23Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The AJAX Auth  WordPress plugin before 4.6.2 does not require the pending second factor to be completed before letting the account holder register a new passkey during a two-factor login, allowing an attacker who knows a user's password to add their own passkey to that account and then log in with it, bypassing the use…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00463,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135448"
+    },
+    {
+     "id": "CVE-2026-132076",
+     "published": "2026-12-20T20:48:21Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The JetHost Total Care  WordPress plugin before 2.5.2 does not properly sanitise and escape some of its settings before writing them to the wp-config.php file, allowing users with the administrator role on a site of a multisite network to inject arbitrary PHP code that is executed across the whole network.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00687,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132076"
+    },
+    {
+     "id": "CVE-2026-129439",
+     "published": "2026-12-20T20:44:18Z",
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The WP SAML Auth WordPress plugin before 2.3.5 does not ensure the signature validated on a SAML response covers the element the user identity is read from, allowing unauthenticated attackers to forge a response via signature wrapping and log in as any user, including administrators, when they can supply a single artif…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00518,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129439"
+    },
+    {
+     "id": "CVE-2026-128900",
+     "published": "2026-12-20T20:43:39Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The Photo & Video Reviews for WooCommerce — PVR Media Reviews WordPress plugin before 1.3.8 does not properly validate the type of files uploaded with reviews, allowing unauthenticated users to upload arbitrary files, including PHP files, and achieve remote code execution.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.01057,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128900"
+    },
+    {
+     "id": "CVE-2026-127049",
+     "published": "2026-12-20T20:42:16Z",
+     "score": 8.6,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+     "description": "The Library Viewer WordPress plugin before 3.3.2 does not prevent path traversal in its front-end file viewer, allowing unauthenticated users to download arbitrary files from the server, including files outside the WordPress directory, when the viewer is in use on a page. Files whose names contain .php or .ini are refu…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.0082,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127049"
+    },
+    {
+     "id": "CVE-2026-127001",
+     "published": "2026-12-20T20:42:14Z",
+     "score": 8.6,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+     "description": "The Court Reservation  WordPress plugin before 1.12.5 does not properly sanitize and escape a parameter before using it in a SQL statement, allowing unauthenticated users to perform SQL injection attacks and read arbitrary data from the database.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00631,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127001"
+    },
+    {
+     "id": "CVE-2026-124640",
+     "published": "2026-12-20T20:38:52Z",
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The Backup and Staging by WP Time Capsule WordPress plugin before 1.22.30 does not escape the database connection details it writes into a PHP configuration file generated by a restore helper it copies into the web root during a restore, and that helper requires no authentication, allowing unauthenticated attackers who…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00798,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124640"
+    },
+    {
+     "id": "CVE-2026-123048",
+     "published": "2026-12-20T20:36:53Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "description": "The Webcake  WordPress plugin before 1.3 does not properly restrict access to one of its page-management endpoints, relying only on a loose comparison of an attacker-supplied API key, allowing unauthenticated users to create, delete and replace published pages and to store arbitrary JavaScript that executes in the sess…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00632,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123048"
+    },
+    {
+     "id": "CVE-2026-121859",
+     "published": "2026-12-20T20:35:32Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "description": "The Event Tickets with Ticket Scanner WordPress plugin before 3.5.0 does not sanitise and escape per-ticket attendee details supplied during checkout before displaying them on the public ticket page, the ticket scanner and the admin ticket view, allowing unauthenticated users to perform Stored Cross-Site Scripting atta…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00596,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121859"
+    },
+    {
+     "id": "CVE-2026-121867",
+     "published": "2026-12-20T20:35:32Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "description": "The GIGA Slider WordPress plugin before 1.0.1 does not check authorization on, sanitise, or escape the video slide thumbnail URLs it accepts from any visitor, allowing unauthenticated attackers to store arbitrary JavaScript in a slider that executes for every visitor viewing it, including administrators.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00596,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121867"
+    },
+    {
+     "id": "CVE-2026-121634",
+     "published": "2026-12-20T20:35:17Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+     "description": "The Send PDF for Contact Form 7 WordPress plugin before 1.0.3.12 does not sanitise a value submitted with Contact Form 7 forms before using it to build the path of the PDF and CSV files it generates, which could allow unauthenticated attackers to write or overwrite PDF and CSV files in any directory the web server can …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00724,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121634"
+    },
+    {
+     "id": "CVE-2026-121488",
+     "published": "2026-12-20T20:35:03Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "description": "The Ninja Job Board WordPress plugin before 2.0.0 does not validate that file names submitted with an application belong to files it uploaded, and does not escape them when displaying the application to administrators, allowing unauthenticated users to perform Stored Cross-Site Scripting attacks against administrators.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00632,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121488"
+    },
+    {
+     "id": "CVE-2026-121490",
+     "published": "2026-12-20T20:35:03Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "description": "The Ninja Job Board WordPress plugin before 2.0.0 does not sanitise and escape job application field values before storing them and displaying them in the admin dashboard, allowing unauthenticated users to perform Stored Cross-Site Scripting attacks against administrators.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00632,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121490"
+    },
+    {
+     "id": "CVE-2026-121487",
+     "published": "2026-12-20T20:35:03Z",
+     "score": 7.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:H/A:N",
+     "description": "The Ninja Job Board WordPress plugin before 2.0.0 does not have CSRF checks in its administrative actions, which could allow attackers to make logged in admins permanently delete, overwrite or publish arbitrary posts and pages, as well as change Ninja Job Board WordPress plugin before 2.0.0 forms, applications and sett…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00256,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121487"
     },
     {
      "id": "CVE-2026-118130",
@@ -8069,229 +8277,21 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01181,
+     "epss": 0.01051,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118130"
     },
     {
-     "id": "CVE-2026-150850",
-     "published": "2026-12-18T14:18:03Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-     "description": "Cross-Site Request Forgery (CSRF) vulnerability in DevItems HashBar – WordPress Notification Bar hashbar-wp-notification-bar allows Cross Site Request Forgery.This issue affects HashBar – WordPress Notification Bar: from n/a before 2.0.9.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00325,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150850"
-    },
-    {
-     "id": "CVE-2026-89433",
-     "published": "2026-12-17T15:26:27Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The Dokan Pro plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 5.3.5 via deserialization of untrusted input . This makes it possible for authenticated attackers, with subscriber-level access and above, to inject a PHP Object. No known POP chain is present in the vulnerabl…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01238,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89433"
-    },
-    {
-     "id": "CVE-2026-152856",
-     "published": "2026-12-17T15:24:51Z",
-     "score": 8.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The InstaWP Connect – 1-click WP Staging & Migration plugin for WordPress is vulnerable to Authentication Bypass Leading to Privilege Escalation via Account Takeover in all versions up to, and including, 0.1.4.7. This is due to the `handle_auto_login_request()` function storing only the one-time code and timestamp in t…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01308,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152856"
-    },
-    {
-     "id": "CVE-2026-152857",
-     "published": "2026-12-17T15:24:51Z",
+     "id": "CVE-2026-116498",
+     "published": "2026-12-20T20:27:56Z",
      "score": 7.5,
      "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "description": "The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 1.2.24 via the 'cid[0]' parameter parameter. This makes it possible for unauthenticated attackers to read the contents of arbitrary files on the server, which can contain sensiti…",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "description": "The Popup Builder  WordPress plugin before 4.4.8 does not properly sanitize and escape a popup shortcode attribute before storing it and passing it to a client-side script evaluation, allowing unauthenticated users to inject arbitrary JavaScript that executes in the browser session of any visitor, including a logged-in…",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01989,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152857"
-    },
-    {
-     "id": "CVE-2026-152858",
-     "published": "2026-12-17T15:24:51Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "description": "The Events Made Easy plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 3.3.15 via the 'event_properties[booking_attach_ids]' parameter parameter. This makes it possible for unauthenticated attackers to read the contents of arbitrary files on the server, which can contain se…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.02319,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152858"
-    },
-    {
-     "id": "CVE-2026-151956",
-     "published": "2026-12-17T15:24:42Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Responsive Thumbnail Slider plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'url' parameter in all versions up to, and including, 1.1.55 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00642,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151956"
-    },
-    {
-     "id": "CVE-2026-147781",
-     "published": "2026-12-17T15:23:53Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "description": "The MP3 Audio Player – Music Player, Podcast Player & Radio by Sonaar plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 5.17.3 via the 'import_file' parameter parameter. This makes it possible for unauthenticated attackers to read the contents of arbitrary files on the serv…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.02344,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147781"
-    },
-    {
-     "id": "CVE-2026-141422",
-     "published": "2026-12-17T15:23:21Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Product Delivery Date for WooCommerce – Lite plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'delivery_calender_lite' parameter in all versions up to, and including, 4.0.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to in…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00663,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141422"
-    },
-    {
-     "id": "CVE-2026-135013",
-     "published": "2026-12-17T15:23:08Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in Eyal Fitoussi GEO my WordPress geo-my-wp allows PHP Local File Inclusion.This issue affects GEO my WordPress: from n/a before 4.5.5.8.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00826,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135013"
-    },
-    {
-     "id": "CVE-2026-132205",
-     "published": "2026-12-17T15:22:38Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The YITH WooCommerce Subscription plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_address.first_name / billing_address.last_name' parameter in all versions up to, and including, 4.24.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticat…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00678,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132205"
-    },
-    {
-     "id": "CVE-2026-131860",
-     "published": "2026-12-17T15:22:37Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The PeproDev Ultimate Invoice plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_email' parameter in all versions up to, and including, 3.2.50 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00612,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131860"
-    },
-    {
-     "id": "CVE-2026-125299",
-     "published": "2026-12-17T15:22:18Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The Houzez theme for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 4.4.4 via deserialization of untrusted input . This makes it possible for authenticated attackers, with subscriber-level access and above, to inject a PHP Object. No known POP chain is present in the vulnerable so…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00845,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125299"
-    },
-    {
-     "id": "CVE-2026-123126",
-     "published": "2026-12-17T15:22:07Z",
-     "score": 8.0,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
-     "description": "The Export WordPress Pages to Static HTML & PDF — Static Site Export plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 6.0.8.1 via the `download_asset()` function. This is due to a raw strpos-based same-origin check that is bypassed by userinfo URLs, combined with wp_remo…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01144,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123126"
-    },
-    {
-     "id": "CVE-2026-124075",
-     "published": "2026-12-17T15:22:07Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Country and State Selection Addon for Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'input_<id>.1 and input_<id>.2' parameter in all versions up to, and including, 1.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated att…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00535,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124075"
-    },
-    {
-     "id": "CVE-2026-110683",
-     "published": "2026-12-17T15:21:18Z",
-     "score": 9.8,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The RSVPMaker plugin for WordPress is vulnerable to unauthorized modification of data that can lead to privilege escalation due to a missing capability check in all versions up to, and including, 12.3.7 This makes it possible for unauthenticated attackers to update arbitrary options on the WordPress site. This can be l…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01215,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110683"
-    },
-    {
-     "id": "CVE-2026-93397",
-     "published": "2026-12-16T12:18:32Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'gender' parameter in all versions up to, and including, 5.1.17 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject a…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00428,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93397"
-    },
-    {
-     "id": "CVE-2026-132599",
-     "published": "2026-12-16T12:18:19Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Avada theme for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting in versions up to, and including, 7.17 via the legacy Flickr widget (class-fusion-widget-flickr.php). The widget emits an inline JSONP callback (jsonFlickrApi) that concatenates `photo.title` returned by the Flickr `flickr.photos.searc…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00385,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132599"
+     "epss": 0.00596,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116498"
     }
    ],
    "kev": [
