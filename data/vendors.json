@@ -214,6 +214,71 @@
    "name": "Check Point",
    "cves": [
     {
+     "id": "CVE-2026-157876",
+     "published": "2026-12-22T15:18:48Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "openhtmltopdf, a Java library that renders HTML and CSS to PDF and images, reads the whole body of an image into memory, with no size limit, before it checks the format. Web fonts are read the same way. An attacker who can influence the rendered HTML can point an image at a server that sends an endless body, which fill…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157876"
+    },
+    {
+     "id": "CVE-2026-125428",
+     "published": "2026-12-22T12:19:20Z",
+     "score": 9.1,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+     "description": "Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS).\n\nThe broadcast sink used the number of subgroups received in the Broadcast Audio Source Endpoint (BASE) without checking it against the size of the subgroups array. BASS looked up the handler for an…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125428"
+    },
+    {
+     "id": "CVE-2026-125422",
+     "published": "2026-12-22T12:19:19Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "Use After Free vulnerability in Apache NimBLE host Enhanced ATT (EATT).\n\nThe host freed the EATT bearer context while events referencing it were still queued, and when selecting an EATT bearer for sending ATT PDUs it did not check that the bearer was already connected, so a bearer whose L2CAP channel was still being es…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125422"
+    },
+    {
+     "id": "CVE-2026-125416",
+     "published": "2026-12-22T12:19:19Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "Improper Input Validation vulnerability in Apache NimBLE host L2CAP credit based channels.\n\nThe host did not validate channel identifiers received in an L2CAP Credit Based Reconfigure Request, did not check the channel when handling a Reconfigure Response, did not enforce credits on credit based channels, did not check…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125416"
+    },
+    {
+     "id": "CVE-2026-107234",
+     "published": "2026-12-22T12:19:18Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "Improper Input Validation vulnerability in Apache Mynewt OIC (CoAP) implementation.\n\nThe CoAP option parser did not validate extended option lengths against the remaining message length, the CoAP engine kept a pointer to a freed transaction after sending a non-confirmable message, and the OIC representation parser trun…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107234"
+    },
+    {
      "id": "CVE-2026-156847",
      "published": "2026-12-21T19:19:06Z",
      "score": 7.1,
@@ -223,7 +288,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00578,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156847"
     },
     {
@@ -236,7 +301,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00447,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155957"
     },
     {
@@ -249,7 +314,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00228,
+     "epss": 0.00209,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156398"
     },
     {
@@ -407,71 +472,6 @@
      "kev": false,
      "epss": 0.0013,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112927"
-    },
-    {
-     "id": "CVE-2026-125940",
-     "published": "2026-12-14T15:17:59Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In Valkey 9.0.x before 9.0.9, 9.1.x before 9.1.5 and 9.2.x before 9.2.2, RESTORE can load a hash that repeats an already-expired field, because the duplicate-field check in rdbLoadObject() treats expired entries as absent once the hash holds a field with a TTL. After an HSET on that field, active expiry frees one copy …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.0059,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125940"
-    },
-    {
-     "id": "CVE-2026-107173",
-     "published": "2026-12-14T12:17:42Z",
-     "score": 8.7,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Cross-site scripting in the mobile GUI in Checkmk versions 2.5.0 before 2.5.0p21, 2.4.0 before 2.4.0p42 and 2.3.0 (EOL) allows an attacker to execute arbitrary JavaScript in the browser of a logged-in user who opens a crafted link to the mobile GUI, in the context of that user's session. The bundled jQuery Mobile loade…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.006,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107173"
-    },
-    {
-     "id": "CVE-2026-111176",
-     "published": "2026-12-13T05:19:08Z",
-     "score": 8.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The PTP stack's tlv_mgmt_pre_send() in subsys/net/lib/ptp/tlv.c recovers the TLV container for a CLOCK_DESCRIPTION management TLV with CONTAINER_OF() applied to the TLV pointer itself rather than to the container's tlv member. The computed container->clock_desc therefore overlays the received message bytes, and clock_d…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00825,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111176"
-    },
-    {
-     "id": "CVE-2026-150006",
-     "published": "2026-12-11T17:20:46Z",
-     "score": 8.6,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Webmin 2.003 before 2.660 contains an incorrect permission assignment vulnerability in syslog/save_log.cgi that allows System Logs module users to change any file's owner and mode as root. Attackers can save a log with a file destination pointing to files like /etc/shadow, applying mode 01204 before ACL checks run, exp…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00969,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150006"
-    },
-    {
-     "id": "CVE-2026-110538",
-     "published": "2026-12-11T08:17:41Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "A **missing authorization check** flaw has been found in the extended_base_callback() function in extended_dn_in.c of the AD LDAP directory module in the **Samba** package. The directory resolves a WKGUID name by reading otherWellKnownObjects as the system account, then performs the caller’s operation on the DN stored …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01016,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110538"
     }
    ],
    "kev": [
@@ -535,6 +535,19 @@
    "key": "mongodb",
    "name": "MongoDB",
    "cves": [
+    {
+     "id": "CVE-2026-155101",
+     "published": "2026-12-22T18:19:39Z",
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Man…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155101"
+    },
     {
      "id": "CVE-2026-155369",
      "published": "2026-12-17T23:21:14Z",
@@ -781,19 +794,6 @@
      "kev": false,
      "epss": 0.00447,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141622"
-    },
-    {
-     "id": "CVE-2026-141626",
-     "published": "2026-12-08T21:21:39Z",
-     "score": 7.1,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "An inconsistent ordering comparison in the document update execution path of MongoDB Server can cause the same array element to be processed twice, triggering an internal consistency check that terminates the server process. A user authenticated with ordinary write privileges on a single collection may be able to cause…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.0051,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141626"
     }
    ],
    "kev": [
@@ -1238,7 +1238,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01119,
+     "epss": 0.01143,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131525"
     },
     {
@@ -1633,7 +1633,7 @@
     {
      "cveID": "CVE-2026-20122",
      "vendorProject": "Cisco",
-     "product": "Catalyst SD-WAN Manger",
+     "product": "Catalyst SD-WAN Manager",
      "vulnerabilityName": "Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability",
      "dateAdded": "2026-04-20",
      "dueDate": "2026-04-23",
@@ -1809,7 +1809,7 @@
      "vendor": "Microsoft",
      "product": "Sharepoint Server",
      "kev": false,
-     "epss": 0.00685,
+     "epss": 0.0077,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124096"
     },
     {
@@ -2704,7 +2704,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00424,
+     "epss": 0.00448,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95681"
     },
     {
@@ -4711,6 +4711,32 @@
    "name": "Oracle",
    "cves": [
     {
+     "id": "CVE-2026-157271",
+     "published": "2026-12-22T14:20:17Z",
+     "score": 8.7,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "CMSSW through CMSSW_20_0_0_patch2 contains an sql injection vulnerability in the ECAL CondDB web application's build_runselect_sql() function in db_functions.php. Unauthenticated attackers can inject SQL expressions into the run_order parameter of list_runs.php, which is concatenated into the ORDER BY clause, to extrac…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157271"
+    },
+    {
+     "id": "CVE-2026-125425",
+     "published": "2026-12-22T12:19:19Z",
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+     "description": "Improper Input Validation vulnerability in Apache NimBLE Bluetooth Mesh provisioning.\n\nThe Total Length field of a received PB-ADV Transaction Start PDU was not validated against the receive buffer size, the received segment and the number of segments, a PB-ADV Transaction Continuation PDU with segment index 0 was acce…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125425"
+    },
+    {
      "id": "CVE-2026-126043",
      "published": "2026-12-21T15:35:44Z",
      "score": 8.8,
@@ -4720,7 +4746,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00614,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126043"
     },
     {
@@ -4733,7 +4759,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00304,
+     "epss": 0.00281,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127586"
     },
     {
@@ -4746,7 +4772,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00342,
+     "epss": 0.00324,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127503"
     },
     {
@@ -4759,7 +4785,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00664,
+     "epss": 0.00614,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465"
     },
     {
@@ -4943,32 +4969,6 @@
      "kev": false,
      "epss": 0.00758,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127541"
-    },
-    {
-     "id": "CVE-2026-127542",
-     "published": "2026-12-15T22:19:30Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Vulnerability in the Oracle Web Applications Desktop Integrator product of Oracle E-Business Suite (component: File download).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows high privileged attacker with network access via HTTP to compromise Oracle Web Applications Des…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00758,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127542"
-    },
-    {
-     "id": "CVE-2026-127544",
-     "published": "2026-12-15T22:19:30Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Vulnerability in the Oracle Lease and Finance Management product of Oracle E-Business Suite (component: Internal Operations).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows high privileged attacker with network access via HTTP to compromise Oracle Lease and Finance Man…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00758,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127544"
     }
    ],
    "kev": [
@@ -5096,6 +5096,136 @@
    "name": "Apache",
    "cves": [
     {
+     "id": "CVE-2026-154895",
+     "published": "2026-12-22T18:19:38Z",
+     "score": 9.1,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "description": "Authorization bypass through User-Controlled key vulnerability in Apache Syncope.\n\n\n\nA delegated administrator with adequate entitlement for a realm can submit an External Resource update request that references a Connector belonging to another realm. The update request could reassign an ExternalResource to a foreign-r…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00301,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154895"
+    },
+    {
+     "id": "CVE-2026-152139",
+     "published": "2026-12-22T18:19:37Z",
+     "score": 9.1,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "description": "Improper verification of cryptographic signature vulnerability in Apache Syncope.\n\n\n\nApache Syncope's MSEntraJWTSSOProvider resolves a JWT to the configured internal user even when the token's audience does not include the configured Microsoft Entra application ID or when its iat, nbf, or exp claims are missing or outs…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00205,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152139"
+    },
+    {
+     "id": "CVE-2026-152296",
+     "published": "2026-12-22T18:19:37Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+     "description": "Incorrect Authorization vulnerability in Apache Syncope.\n\n\n\nA delegated administrator with adequate entitlements for a given Realm could create, modify, read or delete a delegation involving a User outside that Realm. By delegating a higher-privileged user's authorities to an account under their control, a lower-privil…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00284,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152296"
+    },
+    {
+     "id": "CVE-2026-143863",
+     "published": "2026-12-22T18:19:35Z",
+     "score": 9.1,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "description": "Incorrect Authorization vulnerability in Apache Syncope.\n\n\n\nIt was found that, when updating a client application, Syncope did not verify that the item being changed already belonged to a realm the user was allowed to manage.\nA delegated administrator could therefore move such an item from a realm they do not control i…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.0018,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143863"
+    },
+    {
+     "id": "CVE-2026-143950",
+     "published": "2026-12-22T18:19:35Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+     "description": "Incorrect Authorization vulnerability in Apache Syncope.\n\n\n\nA delegated administrator whose authority is limited to one realm could assign users to groups, or set managers, belonging to another realm.\nThis could allow the administrator to gain or grant administrative control over users outside the realm they are allowe…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.0018,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143950"
+    },
+    {
+     "id": "CVE-2026-141352",
+     "published": "2026-12-22T18:19:34Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "description": "Use of hard-coded cryptographic key vulnerability in Apache Syncope.\n\n\n\nAn administrator with adequate entitlements could retrieve propagation data containing encrypted passwords. Because the encryption used a publicly known, fixed key from one of third party dependencies, those passwords could be decrypted.\nThis issue…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00118,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141352"
+    },
+    {
+     "id": "CVE-2026-135903",
+     "published": "2026-12-22T18:19:30Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "Improper Privilege Management vulnerability in Apache Syncope.\n\n\n\nSelf-update endpoint allows any authenticated user to move their identity to an arbitrary Realm without administrative approval.\n\nThis issue affects Apache Syncope: from 4.0.7 through 4.0.9, from 4.1.2 through 4.1.4.\n\n\n\nUsers are recommended to upgrade t…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.0018,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135903"
+    },
+    {
+     "id": "CVE-2026-136896",
+     "published": "2026-12-22T18:19:30Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "Improper preservation of permissions vulnerability in Apache Syncope.\n\n\n\nThe Apache Syncope JWT authentication system maintains inconsistent authorization states where role revocations do not propagate to existing tokens, allowing users to retain elevated privileges indefinitely through new login or token refresh opera…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.0023,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136896"
+    },
+    {
+     "id": "CVE-2026-135104",
+     "published": "2026-12-22T18:19:29Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "Improper neutralization of special elements used in a Cypher query vulnerability in Apache Syncope with Neo4j persistence.\n\n\n\nWhen a search value ends with a backslash, the character escapes the closing double quote in the generated Cypher query, resulting in an unterminated string literal. This vulnerability can lead …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00224,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135104"
+    },
+    {
+     "id": "CVE-2026-127107",
+     "published": "2026-12-22T18:19:26Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "Improper isolation or compartmentalization, Improper neutralization of special elements used in an expression language statement ('expression language injection') vulnerability in Apache Syncope.\n\n\n\nAn administrator with adequate entitlements can import arbitrary BPMN process definitions via the REST API and then start…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00224,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127107"
+    },
+    {
      "id": "CVE-2026-147195",
      "published": "2026-12-22T13:19:09Z",
      "score": 8.2,
@@ -5109,251 +5239,121 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147195"
     },
     {
-     "id": "CVE-2026-152665",
-     "published": "2026-12-21T15:36:16Z",
-     "score": 7.3,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
-     "description": "Cross-Site request forgery (CSRF) vulnerability in Apache Syncope.\n\n\n\nThe OIDCC4UI extension does not verify the OAuth/OIDC \"state\" parameter when processing an authentication callback. An attacker who obtains an authorization code for their own account can trick a victim with an active Syncope UI session into submitti…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152665"
-    },
-    {
-     "id": "CVE-2026-152231",
-     "published": "2026-12-21T15:36:08Z",
-     "score": 9.6,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
-     "description": "Improper neutralization of special elements used in an expression language statement ('expression language injection') vulnerability in Apache Syncope.\n\n\n\nSome annotations placed on Groovy Implementations are processed directly by the application framework, outside the sandbox.\nA delegated administrator with adequate e…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152231"
-    },
-    {
-     "id": "CVE-2026-149407",
-     "published": "2026-12-21T15:36:00Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Improper isolation or compartmentalization vulnerability in Apache Syncope.\n\nApache Syncope includes the ConnId CMD connector bundle by default. This bundle executes operating-system commands taken from the connector configuration. An administrator with entitlements to create or update connectors can have such a config…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149407"
-    },
-    {
-     "id": "CVE-2026-138302",
-     "published": "2026-12-21T15:35:55Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Improperly controlled modification of object attributes in Apache Roller allows any registered user to change another user's account, including a global administrator's, through request parameters added to the form that saves their own profile, and so take over that account.\n\n\n\nThis issue affects Apache Roller from 5.0…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138302"
-    },
-    {
-     "id": "CVE-2026-137900",
-     "published": "2026-12-21T15:35:54Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Improper isolation or compartmentalization vulnerability in Apache Syncope.\n\n\n\nThe Groovy sandbox used for user-provided Implementations in Apache Syncope did not sufficiently restrict execution primitives. An authenticated user or delegated administrator with adequate privileges could bypass sandbox restrictions — inc…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137900"
-    },
-    {
-     "id": "CVE-2026-135064",
-     "published": "2026-12-21T15:35:53Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Improper isolation or compartmentalization, Improper neutralization of special elements used in an expression language statement ('expression language injection') vulnerability in Apache Syncope.\n\n\n\nFlowable-based workflow module did not restrict the Unified Expression Language (UEL) expressions embedded in BPMN 2.0 pr…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135064"
-    },
-    {
-     "id": "CVE-2026-134743",
-     "published": "2026-12-21T15:35:52Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "Inefficient Regular Expression Complexity vulnerability in Apache Roller 6.1.6 through 6.1.7. When HTML comments were enabled, formatting a comment's HTML took time that grew quadratically with the length of the text, so an unauthenticated attacker could keep the server's CPU busy by previewing or posting a few very lo…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134743"
-    },
-    {
-     "id": "CVE-2026-134626",
-     "published": "2026-12-21T15:35:51Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-     "description": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') vulnerability in Apache Roller 5.1.2 through 6.1.7. When a weblog administrator used Ping Now and the ping server answered with an error, Roller looked up the server's error message as a message key, a…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134626"
-    },
-    {
-     "id": "CVE-2026-134184",
-     "published": "2026-12-21T15:35:50Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "description": "Improper Restriction of XML External Entity Reference vulnerability in Apache Roller 5.1.2 through 6.1.7. The OpenID login handler was active even when OpenID login was not enabled, and the OpenID library it used parsed discovery documents with external entities enabled, so an unauthenticated attacker could make the se…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134184"
-    },
-    {
-     "id": "CVE-2026-134186",
-     "published": "2026-12-21T15:35:50Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "Inefficient Regular Expression Complexity vulnerability in Apache Roller 5.1.2 through 6.1.7. Comments were checked against the banned-words list before their length was limited, and some bundled rules took time that grew quadratically with the length of the text, so an unauthenticated attacker could keep the server's …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134186"
-    },
-    {
-     "id": "CVE-2026-134187",
-     "published": "2026-12-21T15:35:50Z",
-     "score": 7.4,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "description": "Improper Authentication vulnerability in Apache Roller 5.1.2 through 6.1.7. For users who log in through LDAP, Roller stores a placeholder value in place of a password, and its password checks accepted that placeholder as a password. When XML-RPC or AtomPub is enabled, or after a site that used LDAP switches to databas…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134187"
-    },
-    {
-     "id": "CVE-2026-134176",
-     "published": "2026-12-21T15:35:49Z",
+     "id": "CVE-2026-125427",
+     "published": "2026-12-22T12:19:20Z",
      "score": 9.8,
      "severity": "CRITICAL",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') vulnerability in Apache Roller 6.1.6 through 6.1.7. The installer took its page title from the request and looked it up as a message key, and the Struts framework evaluated part of an unknown key as an…",
+     "description": "Stack-based Buffer Overflow vulnerability in Apache Mynewt JSON decoder (encoding/json).\n\nThe decoder checked the length of decoded string values only for regular characters and not for escape sequences. A specially crafted JSON document containing a string with many escape sequences could write attacker controlled dat…",
      "vendor": "",
      "product": "",
      "kev": false,
      "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134176"
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125427"
     },
     {
-     "id": "CVE-2026-111799",
-     "published": "2026-12-21T15:35:40Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "External Control of System or Configuration Setting in the multi-stage query (MSQ) task engine in Apache Druid 37.0.0 through 38.0.0 allows an authenticated user with read access to a datasource to execute arbitrary code as the Druid process user via query context parameters that the task runner applies as JVM options …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00216,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111799"
-    },
-    {
-     "id": "CVE-2026-156015",
-     "published": "2026-12-20T21:16:34Z",
-     "score": 9.3,
+     "id": "CVE-2026-125428",
+     "published": "2026-12-22T12:19:20Z",
+     "score": 9.1,
      "severity": "CRITICAL",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "Wallos before 5.11.3 contains an information disclosure vulnerability that allows unauthenticated attackers to download the SQLite database stored at db/wallos.db inside the web root on Apache deployments. Attackers can request /db/wallos.db to obtain password hashes, plaintext API keys, TOTP secrets, SMTP and OAuth cr…",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+     "description": "Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS).\n\nThe broadcast sink used the number of subgroups received in the Broadcast Audio Source Endpoint (BASE) without checking it against the size of the subgroups array. BASS looked up the handler for an…",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00793,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156015"
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125428"
     },
     {
-     "id": "CVE-2026-118130",
-     "published": "2026-12-20T20:29:19Z",
+     "id": "CVE-2026-125417",
+     "published": "2026-12-22T12:19:19Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "Improper Authentication vulnerability in Apache NimBLE host security manager.\n\nWhen initiating LE legacy pairing with passkey or OOB authentication, the host accepted a pairing confirm value from the peer before sending its own. During key distribution the host also accepted keys that were not negotiated and did not va…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125417"
+    },
+    {
+     "id": "CVE-2026-125422",
+     "published": "2026-12-22T12:19:19Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "Use After Free vulnerability in Apache NimBLE host Enhanced ATT (EATT).\n\nThe host freed the EATT bearer context while events referencing it were still queued, and when selecting an EATT bearer for sending ATT PDUs it did not check that the bearer was already connected, so a bearer whose L2CAP channel was still being es…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125422"
+    },
+    {
+     "id": "CVE-2026-125425",
+     "published": "2026-12-22T12:19:19Z",
      "score": 8.1,
      "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The Gravity Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 3.2.2 via the upload_tmp_file function. This is due to insufficient file extension validation caused by multiple defects: empty allow-list segments are not filtered, the deny-list is checked against the r…",
+     "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+     "description": "Improper Input Validation vulnerability in Apache NimBLE Bluetooth Mesh provisioning.\n\nThe Total Length field of a received PB-ADV Transaction Start PDU was not validated against the receive buffer size, the received segment and the number of segments, a PB-ADV Transaction Continuation PDU with segment index 0 was acce…",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01051,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118130"
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125425"
     },
     {
-     "id": "CVE-2026-148715",
-     "published": "2026-12-18T11:17:51Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Incorrect Authorization vulnerability in Apache Camel Karavan.\n\n\n\nIncorrect Authorization vulnerability in Apache Camel Karavan. Setting a Karavan user to inactive, or deleting the user, from the access management page only changed the status recorded on the user. None of the authentication paths read that status: pass…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00856,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148715"
-    },
-    {
-     "id": "CVE-2026-138234",
-     "published": "2026-12-17T17:20:26Z",
+     "id": "CVE-2026-125413",
+     "published": "2026-12-22T12:19:19Z",
      "score": 7.5,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "A remote attacker can cause excessive memory consumption in SpamAssassin by sending a message with crafted From header fields.\n  This issue affects Apache SpamAssassin: from 4.0.2 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+     "description": "Out-of-bounds Read vulnerability in Apache Mynewt lwIP socket adaptation layer (lwip_mn).\n\nThe TCP and UDP receive handlers copied chained packet buffers using the length of the first buffer for every element of the chain, reading beyond shorter buffers and exposing heap memory in data delivered to the application. The…",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01085,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138234"
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125413"
     },
     {
-     "id": "CVE-2026-138260",
-     "published": "2026-12-17T17:20:26Z",
+     "id": "CVE-2026-125416",
+     "published": "2026-12-22T12:19:19Z",
      "score": 7.5,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "A remote attacker can cause excessive CPU and memory consumption in SpamAssassin by sending a message with crafted MIME parts.\n  This issue affects Apache SpamAssassin: from 3.4.3 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+     "description": "Improper Input Validation vulnerability in Apache NimBLE host L2CAP credit based channels.\n\nThe host did not validate channel identifiers received in an L2CAP Credit Based Reconfigure Request, did not check the channel when handling a Reconfigure Response, did not enforce credits on credit based channels, did not check…",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01085,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138260"
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125416"
     },
     {
-     "id": "CVE-2026-138587",
-     "published": "2026-12-17T17:20:26Z",
+     "id": "CVE-2026-125420",
+     "published": "2026-12-22T12:19:19Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "description": "Out-of-bounds Read vulnerability in Apache NimBLE host advertising data parser.\n\nAn advertising data field with zero length caused an integer underflow of the field value length. A nearby unauthenticated advertiser could make host advertising data consumers read up to 255 bytes beyond the received data, exposing memory…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125420"
+    },
+    {
+     "id": "CVE-2026-125421",
+     "published": "2026-12-22T12:19:19Z",
      "score": 7.5,
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted HTML meta refresh tag.\n  This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+     "description": "Missing Release of Memory after Effective Lifetime vulnerability in Apache NimBLE host ATT server.\n\nThe host leaked a buffer for every malformed ATT Multiple Handle Value Notification. A connected, unauthenticated peer could exhaust the shared buffer pool, stopping communication on all connections (denial of service). …",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01125,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138587"
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125421"
     }
    ],
    "kev": [
@@ -6605,7 +6605,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.0044,
+     "epss": 0.00642,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155412"
     },
     {
@@ -6618,7 +6618,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.0044,
+     "epss": 0.00642,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155413"
     },
     {
@@ -6657,7 +6657,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00839,
+     "epss": 0.00862,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155252"
     },
     {
@@ -6670,7 +6670,7 @@
      "vendor": "Google",
      "product": "Chrome",
      "kev": false,
-     "epss": 0.00377,
+     "epss": 0.00363,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155255"
     },
     {
@@ -6722,7 +6722,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00945,
+     "epss": 0.00971,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155247"
     },
     {
@@ -6735,7 +6735,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00945,
+     "epss": 0.00971,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155248"
     },
     {
@@ -6748,7 +6748,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01126,
+     "epss": 0.01157,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155242"
     },
     {
@@ -6839,7 +6839,7 @@
      "vendor": "Google",
      "product": "Chrome",
      "kev": false,
-     "epss": 0.00486,
+     "epss": 0.00549,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153324"
     },
     {
@@ -7077,11 +7077,37 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
      "description": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremel…",
+     "vendor": "Apple",
+     "product": "Ipados",
+     "kev": true,
+     "epss": 0.00355,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    },
+    {
+     "id": "CVE-2026-111953",
+     "published": "2026-12-20T20:21:08Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "When curl is built with GnuTLS and Apple SecTrust, a flaw in the OCSP stapling\nlogic makes curl accept some staples as fine when it should not.",
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+     "epss": 0.00263,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111953"
+    },
+    {
+     "id": "CVE-2026-111484",
+     "published": "2026-12-20T20:20:32Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "When Apple SecTrust handles certificate chain verification during OCSP\nstapling, curl skips its internal check and defers staple evaluation entirely\nto SecTrust. A staple it cannot validate counts as 'no information' and the\nhandshake succeeds. This makes curl wrongly accept a staple with a forged\nsignature, a stale 'g…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00191,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111484"
     },
     {
      "id": "CVE-2026-135702",
@@ -7303,35 +7329,18 @@
      "kev": false,
      "epss": 0.00215,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114942"
-    },
-    {
-     "id": "CVE-2026-114938",
-     "published": "2026-11-17T22:18:23Z",
-     "score": 8.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and  21.0.13.0.3;…",
-     "vendor": "Oracle",
-     "product": "Jdk",
-     "kev": false,
-     "epss": 0.72739,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114938"
-    },
-    {
-     "id": "CVE-2026-114939",
-     "published": "2026-11-17T22:18:23Z",
-     "score": 7.4,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "description": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JGSS).  Supported versions that are affected are Oracle Java SE: 8u511b33, 8u511b33-perf, 11.0.33.0.3, 17.0.21.0.3,  21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.0031,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114939"
     }
    ],
    "kev": [
+    {
+     "cveID": "CVE-2026-145459",
+     "vendorProject": "Apple",
+     "product": "iOS and iPadOS",
+     "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+     "dateAdded": "2026-12-22",
+     "dueDate": "2026-12-25",
+     "ransomware": "Unknown"
+    },
     {
      "cveID": "CVE-2022-32793",
      "vendorProject": "Apple",
@@ -7547,283 +7556,13 @@
      "dateAdded": "2024-03-06",
      "dueDate": "2024-03-27",
      "ransomware": "Unknown"
-    },
-    {
-     "cveID": "CVE-2024-23296",
-     "vendorProject": "Apple",
-     "product": "Multiple Products",
-     "vulnerabilityName": "Apple Multiple Products Memory Corruption Vulnerability",
-     "dateAdded": "2024-03-06",
-     "dueDate": "2024-03-27",
-     "ransomware": "Unknown"
     }
    ]
   },
   {
    "key": "linux",
    "name": "Linux Kernel",
-   "cves": [
-    {
-     "id": "CVE-2026-155377",
-     "published": "2026-12-20T21:16:05Z",
-     "score": 7.3,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "A flaw existed in the linuxkm (wolfSSL Linux kernel module) km_pkcs1_sign() and km_pkcs1pad_sign() implementations that could result in a kernel stack buffer overflow. The linuxkm pkcs1 sign implementations checked the input digest length was bounded by the RSA key size, but not that it matched exactly the specific dig…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00133,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155377"
-    },
-    {
-     "id": "CVE-2026-146235",
-     "published": "2026-12-16T16:19:48Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nRISC-V: KVM: Flush TLBs *before* dropping mmu_lock, e.g. when yielding\n\nWhen unmapping a GPA range, flush TLBs for the processed GPA range *before*\ndropping mmu_lock.  The ENTIRE point of holding mmu_lock is to ensure other\nMMU operations will either …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00295,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146235"
-    },
-    {
-     "id": "CVE-2026-146238",
-     "published": "2026-12-16T16:19:48Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: x86/mmu: Flush TLBs if child SPTE is zapped when splitting a huge SPTE\n\nQueue a TLB flush when eagerly splitting a huge SPTE and adding a child\nSPTE to the rmap fails due to hitting the recycle threshold.  If adding to\nthe rmap fails, __rmap_add(…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00275,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146238"
-    },
-    {
-     "id": "CVE-2026-146240",
-     "published": "2026-12-16T16:19:48Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/amdgpu: clear the entire mapping when partially unmapping\n\nWhen we partially clear a BO mapping, we only add the partially unmapped\nregion to the freed list. That will update the page table to clear that\nmapping and leave the other endpoints mappe…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00275,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146240"
-    },
-    {
-     "id": "CVE-2026-146237",
-     "published": "2026-12-16T16:19:48Z",
-     "score": 7.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: x86: Disable hypervisor (VMX Preemption) timer if TSC deadline wraps\n\nDisable the VMX Preemption Timer, by configuring the deadline to be '0',\nif converting from a one-shot/periodic expiry to a deadline would wrap the\nTSC, i.e. would result in a …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.0036,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146237"
-    },
-    {
-     "id": "CVE-2026-146227",
-     "published": "2026-12-16T16:19:47Z",
-     "score": 8.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: arm64: vgic-its: Bound PINTID during ITE table restore\n\nDuring ITS table restore (KVM_DEV_ARM_ITS_RESTORE_TABLES), vgic_its_restore_ite()\nvalidates only that the restored interrupt ID satisfies `lpi_id >= VGIC_MIN_LPI`\n(8192) and fails to validat…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00298,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146227"
-    },
-    {
-     "id": "CVE-2026-146231",
-     "published": "2026-12-16T16:19:47Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: Invalidate all GFN=>PFN caches when VM and/or its process is dying\n\nInvalidate all GPCs in kvm_flush_shadow_all(), i.e. when a VM or its owning\nprocess is dying, to ensure a GPC can't be used after the associated mm has\nexited, e.g. via a timer c…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00268,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146231"
-    },
-    {
-     "id": "CVE-2026-146232",
-     "published": "2026-12-16T16:19:47Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: x86/mmu: Flush TLBs in kvm_unmap_gfn_range() if the unmap may block/yield\n\nImmediately flush TLBs if a flush is pending after unmapping a GFN range,\n*before* returning to the caller, if the overall unmap operation may block,\ni.e. if a *future* ca…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00268,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146232"
-    },
-    {
-     "id": "CVE-2026-146234",
-     "published": "2026-12-16T16:19:47Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nLoongArch: KVM: Flush TLBs *before* dropping mmu_lock\n\nWhen flushing/unmapping stage-2 mappings in response to a memslot updates\n(including the \"flush everything\" when a VM is being destroyed), flush TLBs\n*before* dropping mmu_lock, as KVM relies on t…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00267,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146234"
-    },
-    {
-     "id": "CVE-2026-146233",
-     "published": "2026-12-16T16:19:47Z",
-     "score": 7.0,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: x86/mmu: Flush all TLB entries, not a precise range, when yielding\n\nFlush *all* TLB entries, not just the currently visible range of GFNs, when\nyielding and dropping mmu_lock the shadow MMU, as a pending flush may cover\na bigger range than what i…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00278,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146233"
-    },
-    {
-     "id": "CVE-2026-146221",
-     "published": "2026-12-16T16:19:46Z",
-     "score": 8.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: do not pass a BPF reqsk to an MPTCP listener\n\nA slab-out-of-bounds write and a panic can occur if a tc BPF program\nthat validates SYN cookies assigns an ACK to a TCP listener, and the ACK\nthen goes to an MPTCP listener of the same SO_REUSEPORT gr…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00896,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146221"
-    },
-    {
-     "id": "CVE-2026-146224",
-     "published": "2026-12-16T16:19:46Z",
-     "score": 7.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: arm64: vgic: Linearise AP list pruning process\n\nThe algorithm used to prune IRQs sitting in the AP list has a quadratic\ncomplexity, as any concurrent change in the list results in a restart of\nthe processing. The locking is also rather complicate…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00309,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146224"
-    },
-    {
-     "id": "CVE-2026-146226",
-     "published": "2026-12-16T16:19:46Z",
-     "score": 7.0,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nirqchip/gic-v4: Contain VMAPTI vINTID to the expected boundaries\n\nDo not blindly trust the vINTID field coming from KVM, and reject\nanything that is out of the boundaries that the hardware ITS is\nconfigured to support. These LPIs can still be injected…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00299,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146226"
-    },
-    {
-     "id": "CVE-2026-146217",
-     "published": "2026-12-16T16:19:45Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nrxrpc: Fix kvec overflow when padding a path-MTU probe ACK\n\nrxrpc_send_ACK() pads a PMTUD PING ACK out to call->peer->pmtud_trial +\nsizeof(struct rxrpc_wire_header) by appending one PAGE_SIZE zeropage kvec\nper page.  The table it fills is call->local-…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00284,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146217"
-    },
-    {
-     "id": "CVE-2026-146212",
-     "published": "2026-12-16T16:19:45Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnvmet: bound zone append to BIO_MAX_VECS segments\n\nnvmet_bdev_execute_zone_append() builds a single bio with req->sg_cnt\nentries. A fabric host can submit a zone append whose data length\nexceeds BIO_MAX_VECS pages, and bio_alloc() then hits the BUG() …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01028,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146212"
-    },
-    {
-     "id": "CVE-2026-146218",
-     "published": "2026-12-16T16:19:45Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nr8169: clear RxOverflow before unmasking interrupts\n\nWhen the RTL8125B runs out of RX descriptors it sets RxOverflow\n(RxDescUnavail in the vendor driver) and stops receiving until\nRxOverflow is cleared in IntrStatus, even after the driver has returned…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01121,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146218"
-    },
-    {
-     "id": "CVE-2026-146209",
-     "published": "2026-12-16T16:19:44Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: af_key: fix use-after-free in dump_sp() on policy migrate\n\npfkey_xfrm_policy2msg_size() derives an exported policy's message length\nfrom xfrm_vec[].encap_family. dump_sp() derives it twice: once through\npfkey_xfrm_policy2msg_prep(), which allocat…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.0028,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146209"
-    },
-    {
-     "id": "CVE-2026-146206",
-     "published": "2026-12-16T16:19:44Z",
-     "score": 7.7,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: openvswitch: make transport checksums writable\n\nOVS can still rewrite an IP address after transport-header extraction\nfails. The checksum helpers check skb->len, which includes non-linear\ndata, before directly accessing the L4 checksum. If the tr…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00849,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146206"
-    },
-    {
-     "id": "CVE-2026-146211",
-     "published": "2026-12-16T16:19:44Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnvmet: zero the reservation report tail beyond NUMD\n\nThe reservation report handler allocates a buffer of 4 * (NUMD + 1)\nbytes and copies it to the command SGL, but the data is sent back to\nthe host using the SGL length, which is independent of NUMD. …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00888,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146211"
-    },
-    {
-     "id": "CVE-2026-146199",
-     "published": "2026-12-16T16:19:43Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nfork: clear p->mm when copy_process() fails\n\nWhen copy_process() fails after copy_mm(), the error path drops the mm\nreference but leaves p->mm set. Perf and BPF can still reach the\ntask, and take a reference on the already freed mm through get_task_mm…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00329,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146199"
-    }
-   ],
+   "cves": [],
    "kev": [
     {
      "cveID": "CVE-2026-52910",
@@ -8030,7 +7769,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00406,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157106"
     },
     {
@@ -8043,7 +7782,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00962,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147724"
     },
     {
@@ -8056,7 +7795,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00186,
+     "epss": 0.00684,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86704"
     },
     {
@@ -8069,7 +7808,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00342,
+     "epss": 0.00907,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87751"
     },
     {
@@ -8082,7 +7821,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00241,
+     "epss": 0.00681,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6436"
     },
     {
@@ -8095,7 +7834,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00208,
+     "epss": 0.00687,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149114"
     },
     {
@@ -8108,7 +7847,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00284,
+     "epss": 0.00436,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147203"
     },
     {

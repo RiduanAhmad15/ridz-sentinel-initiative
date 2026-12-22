@@ -1,7 +1,25 @@
 {
- "count": 1861,
- "catalogVersion": "2026.12.18",
+ "count": 1863,
+ "catalogVersion": "2026.12.22",
  "items": [
+  {
+   "cveID": "CVE-2026-138442",
+   "vendorProject": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "dateAdded": "2026-12-22",
+   "dueDate": "2026-12-25",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-145459",
+   "vendorProject": "Apple",
+   "product": "iOS and iPadOS",
+   "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "dateAdded": "2026-12-22",
+   "dueDate": "2026-12-25",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-152070",
    "vendorProject": "Acronis",
@@ -523,24 +541,6 @@
    "dateAdded": "2026-11-25",
    "dueDate": "2026-11-28",
    "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2025-41450",
-   "vendorProject": "Danfoss",
-   "product": "AK-SM 800A Series",
-   "vulnerabilityName": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-   "dateAdded": "2026-11-25",
-   "dueDate": "2026-12-09",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2023-25914",
-   "vendorProject": "Danfoss",
-   "product": "AK-SM 800A Series",
-   "vulnerabilityName": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-   "dateAdded": "2026-11-25",
-   "dueDate": "2026-11-28",
-   "ransomware": "Unknown"
   }
  ],
  "watch": [
@@ -943,7 +943,7 @@
   {
    "cveID": "CVE-2026-20122",
    "vendorProject": "Cisco",
-   "product": "Catalyst SD-WAN Manger",
+   "product": "Catalyst SD-WAN Manager",
    "vulnerabilityName": "Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability",
    "dateAdded": "2026-04-20",
    "dueDate": "2026-04-23",
@@ -2849,6 +2849,15 @@
    "ransomware": "Unknown"
   },
   {
+   "cveID": "CVE-2026-145459",
+   "vendorProject": "Apple",
+   "product": "iOS and iPadOS",
+   "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "dateAdded": "2026-12-22",
+   "dueDate": "2026-12-25",
+   "ransomware": "Unknown"
+  },
+  {
    "cveID": "CVE-2022-32793",
    "vendorProject": "Apple",
    "product": "Multiple Products",
@@ -3057,15 +3066,6 @@
   },
   {
    "cveID": "CVE-2024-23225",
-   "vendorProject": "Apple",
-   "product": "Multiple Products",
-   "vulnerabilityName": "Apple Multiple Products Memory Corruption Vulnerability",
-   "dateAdded": "2024-03-06",
-   "dueDate": "2024-03-27",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2024-23296",
    "vendorProject": "Apple",
    "product": "Multiple Products",
    "vulnerabilityName": "Apple Multiple Products Memory Corruption Vulnerability",
