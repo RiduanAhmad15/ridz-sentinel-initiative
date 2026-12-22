@@ -1,6 +1,84 @@
 {
  "items": [
   {
+   "title": "Archetyp dark web marketplace admin gets nine years in prison",
+   "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "source": "BleepingComputer",
+   "published": "2026-12-22T12:17:34Z"
+  },
+  {
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "source": "The Hacker News",
+   "published": "2026-12-22T12:01:04Z"
+  },
+  {
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "source": "The Hacker News",
+   "published": "2026-12-22T12:00:00Z"
+  },
+  {
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "published": "2026-12-22T11:11:31Z"
+  },
+  {
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-22T10:05:05Z"
+  },
+  {
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "source": "BleepingComputer",
+   "published": "2026-12-22T09:01:11Z"
+  },
+  {
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "source": "The Hacker News",
+   "published": "2026-12-22T08:51:20Z"
+  },
+  {
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "source": "The Hacker News",
+   "published": "2026-12-22T07:33:08Z"
+  },
+  {
+   "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
+   "link": "https://isc.sans.edu/diary/rss/33648",
+   "source": "SANS ISC",
+   "published": "2026-12-22T06:48:16Z"
+  },
+  {
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "source": "The Hacker News",
+   "published": "2026-12-22T02:39:40Z"
+  },
+  {
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "source": "The Hacker News",
+   "published": "2026-12-22T02:28:11Z"
+  },
+  {
+   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "source": "The Hacker News",
+   "published": "2026-12-22T02:26:28Z"
+  },
+  {
+   "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+   "link": "https://isc.sans.edu/diary/rss/33646",
+   "source": "SANS ISC",
+   "published": "2026-12-22T02:00:02Z"
+  },
+  {
    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
    "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
    "source": "Krebs on Security",
@@ -79,7 +157,7 @@
    "published": "2026-12-21T12:56:24Z"
   },
   {
-   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
    "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
    "source": "The Hacker News",
    "published": "2026-12-21T12:29:54Z"
@@ -109,18 +187,6 @@
    "published": "2026-12-21T11:30:25Z"
   },
   {
-   "title": "Your Post-Quantum Migration Needs Five Deadlines",
-   "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-   "source": "The Hacker News",
-   "published": "2026-12-21T11:30:00Z"
-  },
-  {
-   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-   "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-   "source": "The Hacker News",
-   "published": "2026-12-21T07:27:23Z"
-  },
-  {
    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
    "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
    "source": "BleepingComputer",
@@ -143,60 +209,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
    "source": "BleepingComputer",
    "published": "2026-12-19T15:26:32Z"
-  },
-  {
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "source": "BleepingComputer",
-   "published": "2026-12-19T15:17:34Z"
-  },
-  {
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "source": "The Hacker News",
-   "published": "2026-12-19T07:23:54Z"
-  },
-  {
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "source": "The Hacker News",
-   "published": "2026-12-19T06:57:04Z"
-  },
-  {
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "source": "The Hacker News",
-   "published": "2026-12-19T06:49:06Z"
-  },
-  {
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "source": "BleepingComputer",
-   "published": "2026-12-18T22:41:27Z"
-  },
-  {
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "source": "BleepingComputer",
-   "published": "2026-12-18T21:11:31Z"
-  },
-  {
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "source": "BleepingComputer",
-   "published": "2026-12-18T20:12:09Z"
-  },
-  {
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "source": "The Hacker News",
-   "published": "2026-12-18T17:45:31Z"
-  },
-  {
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "source": "The Hacker News",
-   "published": "2026-12-18T17:44:35Z"
   },
   {
    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
@@ -323,18 +335,6 @@
    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "source": "Krebs on Security",
    "published": "2026-12-16T03:00:29Z"
-  },
-  {
-   "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
-   "link": "https://isc.sans.edu/diary/rss/33628",
-   "source": "SANS ISC",
-   "published": "2026-12-16T00:11:40Z"
-  },
-  {
-   "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-   "link": "https://isc.sans.edu/diary/rss/33626",
-   "source": "SANS ISC",
-   "published": "2026-12-15T13:33:19Z"
   },
   {
    "title": "Siemens Polarion",

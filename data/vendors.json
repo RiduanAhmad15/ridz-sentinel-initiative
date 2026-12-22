@@ -5096,6 +5096,19 @@
    "name": "Apache",
    "cves": [
     {
+     "id": "CVE-2026-147195",
+     "published": "2026-12-22T13:19:09Z",
+     "score": 8.2,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:N/AU:N/R:A/V:D/RE:L/U:Red",
+     "description": "Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an unauthenticated attacker to cause a denial of service for authenticated users via memory exhaustion.\nUsers are recommended to upgrade to version 3.5.4, which fixes this issue.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147195"
+    },
+    {
      "id": "CVE-2026-152665",
      "published": "2026-12-21T15:36:16Z",
      "score": 7.3,
@@ -5341,19 +5354,6 @@
      "kev": false,
      "epss": 0.01125,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138587"
-    },
-    {
-     "id": "CVE-2026-138601",
-     "published": "2026-12-17T17:20:26Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted address headers.\n  This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01125,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138601"
     }
    ],
    "kev": [
@@ -8021,6 +8021,32 @@
    "name": "WordPress",
    "cves": [
     {
+     "id": "CVE-2026-157106",
+     "published": "2026-12-22T09:18:04Z",
+     "score": 7.1,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "In the Ultimate Member WordPress plugin, administrators can restrict a profile field to its owner using the Privacy options \"profile owner plus users who can edit members\" or \"profile owner plus specific roles\". The file download endpoint (/um-download/... or ?um_action=download) does not enforce these restrictions. An…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157106"
+    },
+    {
+     "id": "CVE-2026-147724",
+     "published": "2026-12-22T05:20:04Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The Bricksforge plugin for WordPress is vulnerable to Unauthenticated Arbitrary File Upload leading to Remote Code Execution in all versions up to, and including, 4.1.0. Bricksforge's 3D Model element registers an 'add_attachment' hook that, for any newly created attachment ending in .zip, extracts the archive server-s…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147724"
+    },
+    {
      "id": "CVE-2026-86704",
      "published": "2026-12-21T19:19:11Z",
      "score": 9.8,
@@ -8253,32 +8279,6 @@
      "kev": false,
      "epss": 0.00596,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121859"
-    },
-    {
-     "id": "CVE-2026-121867",
-     "published": "2026-12-20T20:35:32Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-     "description": "The GIGA Slider WordPress plugin before 1.0.1 does not check authorization on, sanitise, or escape the video slide thumbnail URLs it accepts from any visitor, allowing unauthenticated attackers to store arbitrary JavaScript in a slider that executes for every visitor viewing it, including administrators.",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00596,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121867"
-    },
-    {
-     "id": "CVE-2026-121634",
-     "published": "2026-12-20T20:35:17Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
-     "description": "The Send PDF for Contact Form 7 WordPress plugin before 1.0.3.12 does not sanitise a value submitted with Contact Form 7 forms before using it to build the path of the PDF and CSV files it generates, which could allow unauthenticated attackers to write or overwrite PDF and CSV files in any directory the web server can …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00724,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121634"
     }
    ],
    "kev": [
