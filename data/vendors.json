@@ -214,6 +214,19 @@
    "name": "Check Point",
    "cves": [
     {
+     "id": "CVE-2026-158644",
+     "published": "2026-12-23T09:18:09Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "Crypto++ through 8.9.0 does not check that the x coordinate of a compressed point decoded by EC2N::DecodePoint (ec2n.cpp) is a reduced field element. On binary curves with a trinomial basis (GF2NT, e.g., sect193r1/r2, sect233r1/k1, or sect409r1/k1), an x coordinate equal to the field modulus passes the zero check, its …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158644"
+    },
+    {
      "id": "CVE-2026-126718",
      "published": "2026-12-23T05:19:45Z",
      "score": 8.1,
@@ -238,6 +251,58 @@
      "kev": false,
      "epss": null,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157876"
+    },
+    {
+     "id": "CVE-2026-146282",
+     "published": "2026-12-22T14:19:34Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:N",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nselinux: prevent stale AVC insertions after policy changes\n\nA cache miss can compute a decision under the old policy and pass the\nlatest_notif check in avc_insert(), then be delayed until after a policy\nchange has flushed the AVC and updated latest_no…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146282"
+    },
+    {
+     "id": "CVE-2026-146269",
+     "published": "2026-12-22T14:19:32Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: client: don't use server->smbd_conn without a reference or lock\n\nsmbd_get_parameters(), smbd_register_mr() and smbd_debug_proc_show()\nused server->smbd_conn without any locking, while\ncifs_abort_connection() can destroy it via smbd_destroy() at a…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146269"
+    },
+    {
+     "id": "CVE-2026-146264",
+     "published": "2026-12-22T14:19:32Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: smbdirect: don't deregister an MR before its registration completed\n\nIf the connection is no longer connected,\nsmbdirect_connection_deregister_mr_io() disables the mr right away,\nwhich deregisters mr->mr and unmaps its pages. But the QP is only\nd…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146264"
+    },
+    {
+     "id": "CVE-2026-146249",
+     "published": "2026-12-22T14:19:30Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/amdgpu: switch vm->tlb_seq to dma_fence_chain handling v4\n\nThe vm->tlb_seq handling for per VMID based TLB invalidation was always\nrather fragile and relied on grabbing the dma_fence spinlock to make sure\nthat callbacks executed in the right order…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146249"
     },
     {
      "id": "CVE-2026-125428",
@@ -407,71 +472,6 @@
      "kev": false,
      "epss": 0.00849,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146206"
-    },
-    {
-     "id": "CVE-2026-146152",
-     "published": "2026-12-16T16:19:33Z",
-     "score": 7.0,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: keep old state references until migration deletion completes\n\nxfrm_migrate() must retain the references returned by\nxfrm_migrate_state_find() until it finishes using the old states. The\nsuccessful migration path instead calls xfrm_states_put() b…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00291,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146152"
-    },
-    {
-     "id": "CVE-2026-146149",
-     "published": "2026-12-16T16:19:32Z",
-     "score": 8.4,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nvirtio_console: defer HVC polling out of the virtqueue callback\n\nThe input virtqueue callback calls hvc_poll() on port->cons.hvc\nwithout any synchronization against HVC adapter removal.  A port\nremoved via a VIRTIO_CONSOLE_PORT_REMOVE control message …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00232,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146149"
-    },
-    {
-     "id": "CVE-2026-146053",
-     "published": "2026-12-16T16:19:19Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntracing/histograms: Reject non-string fields for synthetic string fields\n\nIn check_synth_field(), when a synthetic event field is a string\n(field->is_string) and the histogram field does not match the \"char[\"\ndynamic string shortcut, validation falls …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00192,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146053"
-    },
-    {
-     "id": "CVE-2026-146014",
-     "published": "2026-12-16T16:19:14Z",
-     "score": 7.0,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: clear inet_opt in the child of an IPv6 listener\n\nWith SELinux, an IPv6 MPTCP listener and its children can cause a double\nfree of one CIPSO option, and then a use-after-free read of it, if\nNetLabel uses CIPSO for IPv4 and selects the IPv6 label…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.0015,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146014"
-    },
-    {
-     "id": "CVE-2026-152723",
-     "published": "2026-12-16T11:17:57Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "A user who is allowed to upload files can change the values of their own upload tokens without knowing the secret that signs them. With the default local storage, one request can delete the completed uploads of all users. A form can also be made to accept the upload of another user whose path is known. The size and typ…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00272,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152723"
     }
    ],
    "kev": [
@@ -5096,6 +5096,45 @@
    "name": "Apache",
    "cves": [
     {
+     "id": "CVE-2026-126058",
+     "published": "2026-12-23T10:18:28Z",
+     "score": 8.3,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:Clear",
+     "description": "A Missing Authorization vulnerability in Google Cloud Managed Service for Apache Spark prior to 2026-10-24 on Google Cloud Platform allows an authenticated attacker to read unauthorized session template configurations, including sensitive runtime properties, from other projects via a crafted session creation request.\n\n…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126058"
+    },
+    {
+     "id": "CVE-2026-156462",
+     "published": "2026-12-23T09:18:09Z",
+     "score": 8.6,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Missing Authentication for Critical Function vulnerability in Apache APISIX Ingress Controller.\n\n\n\nAny workload that can reach the webhook over the cluster network can use this to run arbitrary code in the APISIX gateway and obtain Secrets from any namespace, without Kubernetes permissions or the Admin API key.\n\n\n\nOnly…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156462"
+    },
+    {
+     "id": "CVE-2026-156463",
+     "published": "2026-12-23T09:18:09Z",
+     "score": 8.5,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection') vulnerability in Apache APISIX Ingress Controller.\n\n\n\nA user who can create Ingress or route resources in a watched namespace can obtain the gateway's secrets, including the Admin API key, leading to full control of the g…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156463"
+    },
+    {
      "id": "CVE-2026-154895",
      "published": "2026-12-22T18:19:38Z",
      "score": 9.1,
@@ -5315,45 +5354,6 @@
      "kev": false,
      "epss": null,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125413"
-    },
-    {
-     "id": "CVE-2026-125416",
-     "published": "2026-12-22T12:19:19Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "Improper Input Validation vulnerability in Apache NimBLE host L2CAP credit based channels.\n\nThe host did not validate channel identifiers received in an L2CAP Credit Based Reconfigure Request, did not check the channel when handling a Reconfigure Response, did not enforce credits on credit based channels, did not check…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125416"
-    },
-    {
-     "id": "CVE-2026-125420",
-     "published": "2026-12-22T12:19:19Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "description": "Out-of-bounds Read vulnerability in Apache NimBLE host advertising data parser.\n\nAn advertising data field with zero length caused an integer underflow of the field value length. A nearby unauthenticated advertiser could make host advertising data consumers read up to 255 bytes beyond the received data, exposing memory…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125420"
-    },
-    {
-     "id": "CVE-2026-125421",
-     "published": "2026-12-22T12:19:19Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "Missing Release of Memory after Effective Lifetime vulnerability in Apache NimBLE host ATT server.\n\nThe host leaked a buffer for every malformed ATT Multiple Handle Value Notification. A connected, unauthenticated peer could exhaust the shared buffer pool, stopping communication on all connections (denial of service). …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125421"
     }
    ],
    "kev": [
@@ -7760,6 +7760,58 @@
    "name": "WordPress",
    "cves": [
     {
+     "id": "CVE-2026-15504",
+     "published": "2026-12-23T07:18:09Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The Challan Pro plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 5.0.1 via the woo_invoice_font_download_ajax function. This is due to insufficient file type validation that only blocks .zip files and lack of capability checks on the AJAX handler. This makes it possible …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15504"
+    },
+    {
+     "id": "CVE-2026-144413",
+     "published": "2026-12-23T07:18:06Z",
+     "score": 9.1,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "description": "The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 1.2.16 This is due to the `add_multiple_email_recipients()` function falling back to reading the `_wmep_email_2` parameter directly from `$_REQUEST` — without a…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144413"
+    },
+    {
+     "id": "CVE-2026-85039",
+     "published": "2026-12-23T06:18:21Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "The Massive Cryptocurrency Widgets | Crypto Plugin plugin for WordPress is vulnerable to Stored Cross-Site Scripting via 'default_currency_format[symbol]' Parameter in all versions up to, and including, 3.3.1 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers,…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85039"
+    },
+    {
+     "id": "CVE-2026-147719",
+     "published": "2026-12-23T06:18:15Z",
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "description": "The Product Option Kit – Product Options & Addons for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'pkset_field_data' parameter in all versions up to, and including, 1.6.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated atta…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147719"
+    },
+    {
      "id": "CVE-2026-151988",
      "published": "2026-12-23T05:19:57Z",
      "score": 7.5,
@@ -7966,58 +8018,6 @@
      "kev": false,
      "epss": null,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151991"
-    },
-    {
-     "id": "CVE-2026-151963",
-     "published": "2026-12-23T04:17:56Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Event Booking Manager for WooCommerce – Sell Tickets, Event Registration, RSVP & Event Calendar plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'mep_event_location_cart' parameter in all versions up to, and including, 5.7.18 due to insufficient input sanitization and output escaping. This …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151963"
-    },
-    {
-     "id": "CVE-2026-149704",
-     "published": "2026-12-23T04:17:55Z",
-     "score": 8.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H",
-     "description": "The Easy PayPal Events & Tickets plugin for WordPress is vulnerable to Cross-Site Request Forgery in all versions up to, and including, 1.4.3. This is due to missing or incorrect nonce validation on the wpeevent_plugin_orders function. This makes it possible for unauthenticated attackers to permanently force-delete any…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149704"
-    },
-    {
-     "id": "CVE-2026-149925",
-     "published": "2026-12-23T04:17:55Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The GeoDirectory – WP Business Directory Plugin and Classified Listings Directory plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'post_content' parameter in all versions up to, and including, 2.8.211 due to insufficient input sanitization and output escaping. This makes it possible …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149925"
-    },
-    {
-     "id": "CVE-2026-151676",
-     "published": "2026-12-23T04:17:55Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "description": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'content' parameter in all versions up to, and including, 7.10.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attac…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": null,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151676"
     }
    ],
    "kev": [
