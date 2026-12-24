@@ -223,7 +223,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.0046,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55560"
     },
     {
@@ -236,7 +236,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00199,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159041"
     },
     {
@@ -249,7 +249,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00209,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159042"
     },
     {
@@ -262,7 +262,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00347,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158226"
     },
     {
@@ -275,7 +275,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00228,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120760"
     },
     {
@@ -288,7 +288,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00196,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102614"
     },
     {
@@ -301,7 +301,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00309,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158889"
     },
     {
@@ -314,7 +314,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00595,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12674"
     },
     {
@@ -545,7 +545,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00529,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159121"
     },
     {
@@ -558,7 +558,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00346,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159017"
     },
     {
@@ -571,7 +571,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00225,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158119"
     },
     {
@@ -584,7 +584,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00496,
+     "epss": 0.00526,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155101"
     },
     {
@@ -1056,7 +1056,7 @@
      "vendor": "Vmware",
      "product": "Cloud Foundation",
      "kev": true,
-     "epss": 0.86046,
+     "epss": 0.83586,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
     },
     {
@@ -1715,8 +1715,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
      "description": "Heap-based buffer overflow in Microsoft Windows Codecs Library allows an unauthorized attacker to execute code over a network.",
-     "vendor": "",
-     "product": "",
+     "vendor": "Microsoft",
+     "product": "Windows 10 1607",
      "kev": false,
      "epss": 0.0095,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142730"
@@ -2704,7 +2704,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.0054,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155723"
     },
     {
@@ -2717,7 +2717,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00258,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-13517"
     },
     {
@@ -2730,7 +2730,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00451,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127068"
     },
     {
@@ -2743,7 +2743,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00433,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128883"
     },
     {
@@ -2756,7 +2756,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00472,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130564"
     },
     {
@@ -2769,7 +2769,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00281,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118361"
     },
     {
@@ -2782,7 +2782,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00291,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107344"
     },
     {
@@ -2795,7 +2795,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00366,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6054"
     },
     {
@@ -2808,7 +2808,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00359,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17127"
     },
     {
@@ -2821,7 +2821,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00178,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154976"
     },
     {
@@ -2834,7 +2834,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00279,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133123"
     },
     {
@@ -2847,7 +2847,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00394,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128882"
     },
     {
@@ -2860,7 +2860,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00214,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130570"
     },
     {
@@ -2873,7 +2873,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00462,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130559"
     },
     {
@@ -2886,7 +2886,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00152,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130558"
     },
     {
@@ -2899,7 +2899,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.0029,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130568"
     },
     {
@@ -2912,7 +2912,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00426,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128880"
     },
     {
@@ -2925,7 +2925,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00607,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19495"
     },
     {
@@ -2938,7 +2938,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00402,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19497"
     },
     {
@@ -2951,7 +2951,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00483,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17205"
     }
    ],
@@ -3437,7 +3437,7 @@
      "vendor": "Fortinet",
      "product": "Fortiweb",
      "kev": true,
-     "epss": 0.75921,
+     "epss": 0.71915,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
     },
     {
@@ -5096,6 +5096,19 @@
    "name": "Apache",
    "cves": [
     {
+     "id": "CVE-2026-159436",
+     "published": "2026-12-24T14:19:39Z",
+     "score": 8.5,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "rConfig Core 8.0.0 before 8.3.11 on native installs contains an incorrect permission assignment in setup_apache.sh that lets the web server user control the symlinked Apache site configuration rconfig-vhost.local.conf. Attackers with code execution as the web server user can replace this file with a piped CustomLog com…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159436"
+    },
+    {
      "id": "CVE-2026-126058",
      "published": "2026-12-23T10:18:28Z",
      "score": 8.3,
@@ -5341,19 +5354,6 @@
      "kev": false,
      "epss": 0.00405,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125425"
-    },
-    {
-     "id": "CVE-2026-125413",
-     "published": "2026-12-22T12:19:19Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "description": "Out-of-bounds Read vulnerability in Apache Mynewt lwIP socket adaptation layer (lwip_mn).\n\nThe TCP and UDP receive handlers copied chained packet buffers using the length of the first buffer for every element of the chain, reading beyond shorter buffers and exposing heap memory in data delivered to the application. The…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00608,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125413"
     }
    ],
    "kev": [
@@ -6683,7 +6683,7 @@
      "vendor": "Google",
      "product": "Chrome",
      "kev": false,
-     "epss": 0.01102,
+     "epss": 0.01009,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155243"
     },
     {
@@ -6696,7 +6696,7 @@
      "vendor": "Google",
      "product": "Chrome",
      "kev": false,
-     "epss": 0.0092,
+     "epss": 0.00842,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155245"
     },
     {
@@ -6748,7 +6748,7 @@
      "vendor": "Google",
      "product": "Chrome",
      "kev": false,
-     "epss": 0.01157,
+     "epss": 0.01103,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155242"
     },
     {
