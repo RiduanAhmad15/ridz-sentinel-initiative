@@ -6680,8 +6680,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
      "description": "Use after free in XML in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-     "vendor": "",
-     "product": "",
+     "vendor": "Google",
+     "product": "Chrome",
      "kev": false,
      "epss": 0.01102,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155243"
@@ -6693,8 +6693,8 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
      "description": "Use after free in Paint in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to read memory inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-     "vendor": "",
-     "product": "",
+     "vendor": "Google",
+     "product": "Chrome",
      "kev": false,
      "epss": 0.0092,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155245"
@@ -6745,8 +6745,8 @@
      "severity": "CRITICAL",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
      "description": "Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
-     "vendor": "",
-     "product": "",
+     "vendor": "Google",
+     "product": "Chrome",
      "kev": false,
      "epss": 0.01157,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155242"
