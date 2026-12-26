@@ -214,6 +214,19 @@
    "name": "Check Point",
    "cves": [
     {
+     "id": "CVE-2026-71197",
+     "published": "2026-12-26T06:17:27Z",
+     "score": 7.0,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "In OpenStack Glance before 32.0.1, the web-download URI validator does not resolve hostnames before checking them against the host deny list. An attacker can bypass disallowed_hosts entries by using an attacker-controlled domain whose DNS record points to a blocked IP address (e.g., 169.254.169.254). Additionally, vali…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71197"
+    },
+    {
      "id": "CVE-2026-55560",
      "published": "2026-12-23T22:19:21Z",
      "score": 7.4,
@@ -459,19 +472,6 @@
      "kev": false,
      "epss": 0.01169,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107234"
-    },
-    {
-     "id": "CVE-2026-156847",
-     "published": "2026-12-21T19:19:06Z",
-     "score": 7.1,
-     "severity": "HIGH",
-     "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-     "description": "iwd 0.13 through 3.12 contains an integer underflow vulnerability in eap_tls_handle_fragmented_request() that allows rogue network operators to write outside a heap reassembly buffer. Attackers operating a rogue access point or authentication server can send an L-flagged fragment under four bytes before credential chec…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00578,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156847"
     }
    ],
    "kev": [

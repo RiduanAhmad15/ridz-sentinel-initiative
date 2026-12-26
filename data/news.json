@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "source": "The Hacker News",
+   "published": "2026-12-26T08:47:44Z"
+  },
+  {
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "source": "The Hacker News",
+   "published": "2026-12-26T06:46:11Z"
+  },
+  {
    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
    "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
    "source": "The Hacker News",
@@ -119,18 +131,6 @@
    "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
    "source": "The Hacker News",
    "published": "2026-12-24T09:24:19Z"
-  },
-  {
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "source": "The Hacker News",
-   "published": "2026-12-24T09:24:16Z"
-  },
-  {
-   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "source": "The Hacker News",
-   "published": "2026-12-24T06:32:03Z"
   },
   {
    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
