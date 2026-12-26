@@ -14,7 +14,7 @@
      "vendor": "F5",
      "product": "Big-Ip Access Policy Manager",
      "kev": true,
-     "epss": 0.13865,
+     "epss": 0.21494,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
     },
     {
@@ -66,7 +66,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00848,
+     "epss": 0.01654,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123637"
     },
     {
@@ -92,7 +92,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00765,
+     "epss": 0.01492,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121805"
     },
     {
@@ -131,7 +131,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00765,
+     "epss": 0.01492,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120292"
     },
     {
@@ -144,7 +144,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00765,
+     "epss": 0.01492,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120285"
     },
     {
@@ -157,7 +157,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00765,
+     "epss": 0.01492,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116953"
     }
    ],
@@ -223,7 +223,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00584,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71197"
     },
     {
@@ -249,7 +249,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00365,
+     "epss": 0.00372,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159041"
     },
     {
@@ -262,7 +262,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.0033,
+     "epss": 0.00336,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159042"
     },
     {
@@ -288,7 +288,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00204,
+     "epss": 0.00208,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120760"
     },
     {
@@ -301,7 +301,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.003,
+     "epss": 0.00345,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102614"
     },
     {
@@ -327,7 +327,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01178,
+     "epss": 0.01179,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12674"
     },
     {
@@ -340,7 +340,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00846,
+     "epss": 0.00847,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158644"
     },
     {
@@ -444,7 +444,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01061,
+     "epss": 0.01165,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125422"
     },
     {
@@ -597,7 +597,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00387,
+     "epss": 0.00414,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155369"
     },
     {
@@ -675,7 +675,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00736,
+     "epss": 0.00906,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149921"
     },
     {
@@ -701,7 +701,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00519,
+     "epss": 0.0052,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147581"
     },
     {
@@ -714,7 +714,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00499,
+     "epss": 0.005,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147582"
     },
     {
@@ -753,7 +753,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.004,
+     "epss": 0.00432,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141646"
     },
     {
@@ -779,7 +779,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.0033,
+     "epss": 0.00331,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141641"
     },
     {
@@ -792,7 +792,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.0033,
+     "epss": 0.00331,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141642"
     }
    ],
@@ -1056,7 +1056,7 @@
      "vendor": "Vmware",
      "product": "Cloud Foundation",
      "kev": true,
-     "epss": 0.83586,
+     "epss": 0.83139,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
     },
     {
@@ -1238,7 +1238,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01143,
+     "epss": 0.02463,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131525"
     },
     {
@@ -1731,7 +1731,7 @@
      "vendor": "Microsoft",
      "product": "Windows 10 1607",
      "kev": false,
-     "epss": 0.00264,
+     "epss": 0.003,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125505"
     },
     {
@@ -1744,7 +1744,7 @@
      "vendor": "Microsoft",
      "product": "Windows 10 1607",
      "kev": false,
-     "epss": 0.00466,
+     "epss": 0.0053,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125497"
     },
     {
@@ -1757,7 +1757,7 @@
      "vendor": "Microsoft",
      "product": "Windows 10 1607",
      "kev": false,
-     "epss": 0.00819,
+     "epss": 0.00928,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125488"
     },
     {
@@ -1770,7 +1770,7 @@
      "vendor": "Microsoft",
      "product": "Windows 10 1607",
      "kev": false,
-     "epss": 0.00333,
+     "epss": 0.00379,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125473"
     },
     {
@@ -1783,7 +1783,7 @@
      "vendor": "Microsoft",
      "product": "Windows 10 1607",
      "kev": false,
-     "epss": 0.00819,
+     "epss": 0.00928,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125145"
     },
     {
@@ -1796,7 +1796,7 @@
      "vendor": "Microsoft",
      "product": "Windows 11 24H2",
      "kev": false,
-     "epss": 0.00333,
+     "epss": 0.0034,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124119"
     },
     {
@@ -1822,7 +1822,7 @@
      "vendor": "Microsoft",
      "product": "Windows 10 1607",
      "kev": false,
-     "epss": 0.00819,
+     "epss": 0.00702,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122899"
     },
     {
@@ -1835,7 +1835,7 @@
      "vendor": "Microsoft",
      "product": "Windows 10 21H2",
      "kev": false,
-     "epss": 0.00202,
+     "epss": 0.00206,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122716"
     },
     {
@@ -2250,7 +2250,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00858,
+     "epss": 0.0115,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132578"
     },
     {
@@ -2276,7 +2276,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01021,
+     "epss": 0.01368,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132573"
     },
     {
@@ -2302,7 +2302,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.02744,
+     "epss": 0.03516,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132569"
     },
     {
@@ -2315,7 +2315,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00996,
+     "epss": 0.04164,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131664"
     },
     {
@@ -2367,7 +2367,7 @@
      "vendor": "Microsoft",
      "product": "Exchange Server",
      "kev": true,
-     "epss": 0.30282,
+     "epss": 0.37377,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
     },
     {
@@ -2393,7 +2393,7 @@
      "vendor": "Microsoft",
      "product": "Exchange Server Subscription Edition",
      "kev": false,
-     "epss": 0.01176,
+     "epss": 0.0117,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118207"
     },
     {
@@ -2704,7 +2704,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00885,
+     "epss": 0.00985,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155723"
     },
     {
@@ -2743,7 +2743,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00656,
+     "epss": 0.00708,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128883"
     },
     {
@@ -2860,7 +2860,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00352,
+     "epss": 0.00391,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130570"
     },
     {
@@ -2886,7 +2886,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00256,
+     "epss": 0.00285,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130558"
     },
     {
@@ -3094,7 +3094,7 @@
      "vendor": "Drupal",
      "product": "Drupal",
      "kev": true,
-     "epss": 0.77298,
+     "epss": 0.93866,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
     },
     {
@@ -3107,7 +3107,7 @@
      "vendor": "Drupal",
      "product": "Drupal",
      "kev": true,
-     "epss": 0.55343,
+     "epss": 0.65115,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
     },
     {
@@ -3307,7 +3307,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01808,
+     "epss": 0.02221,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149137"
     },
     {
@@ -3346,7 +3346,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00783,
+     "epss": 0.01269,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149135"
     },
     {
@@ -3359,7 +3359,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01012,
+     "epss": 0.01551,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149134"
     },
     {
@@ -3372,7 +3372,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.0071,
+     "epss": 0.01111,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149133"
     },
     {
@@ -3385,7 +3385,7 @@
      "vendor": "Fortinet",
      "product": "Fortianalyzer",
      "kev": true,
-     "epss": 0.10608,
+     "epss": 0.12421,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
     },
     {
@@ -3398,7 +3398,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01733,
+     "epss": 0.01934,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142388"
     },
     {
@@ -3411,7 +3411,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00552,
+     "epss": 0.0068,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142386"
     },
     {
@@ -3424,7 +3424,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00822,
+     "epss": 0.01004,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142385"
     },
     {
@@ -3437,7 +3437,7 @@
      "vendor": "Fortinet",
      "product": "Fortiweb",
      "kev": true,
-     "epss": 0.71915,
+     "epss": 0.78185,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
     },
     {
@@ -3769,7 +3769,7 @@
      "vendor": "Paloaltonetworks",
      "product": "Prisma Access",
      "kev": true,
-     "epss": 0.04342,
+     "epss": 0.05104,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
     },
     {
@@ -3782,7 +3782,7 @@
      "vendor": "Paloaltonetworks",
      "product": "Pan-Os",
      "kev": true,
-     "epss": 0.02365,
+     "epss": 0.02937,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0322"
     }
    ],
@@ -4115,7 +4115,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00979,
+     "epss": 0.08817,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141110"
     },
     {
@@ -4318,7 +4318,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.167,
+     "epss": 0.21934,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141275"
     },
     {
@@ -4331,7 +4331,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.0386,
+     "epss": 0.05192,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124"
     },
     {
@@ -4759,7 +4759,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00281,
+     "epss": 0.00303,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127586"
     },
     {
@@ -4772,7 +4772,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00324,
+     "epss": 0.00349,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127503"
     },
     {
@@ -4785,7 +4785,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00614,
+     "epss": 0.00663,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465"
     },
     {
@@ -4798,7 +4798,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00869,
+     "epss": 0.0105,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73689"
     },
     {
@@ -4902,7 +4902,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00615,
+     "epss": 0.00639,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127566"
     },
     {
@@ -4915,7 +4915,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00334,
+     "epss": 0.00413,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127556"
     },
     {
@@ -4928,7 +4928,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00315,
+     "epss": 0.004,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127551"
     },
     {
@@ -4941,7 +4941,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00685,
+     "epss": 0.00686,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127540"
     },
     {
@@ -4954,7 +4954,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00685,
+     "epss": 0.00686,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127543"
     },
     {
@@ -4967,7 +4967,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00758,
+     "epss": 0.00759,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127541"
     }
    ],
@@ -5157,7 +5157,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00653,
+     "epss": 0.00722,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154895"
     },
     {
@@ -5170,7 +5170,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00408,
+     "epss": 0.00463,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152139"
     },
     {
@@ -5261,7 +5261,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00799,
+     "epss": 0.00909,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135104"
     },
     {
@@ -5274,7 +5274,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00755,
+     "epss": 0.00859,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127107"
     },
     {
@@ -5287,7 +5287,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00668,
+     "epss": 0.00642,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147195"
     },
     {
@@ -5300,7 +5300,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01191,
+     "epss": 0.01316,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125427"
     },
     {
@@ -5326,7 +5326,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00779,
+     "epss": 0.00825,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125417"
     },
     {
@@ -5339,7 +5339,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01061,
+     "epss": 0.01165,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125422"
     },
     {
@@ -5638,7 +5638,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00521,
+     "epss": 0.00543,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21608"
     },
     {
@@ -5703,7 +5703,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00718,
+     "epss": 0.00746,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21605"
     },
     {
@@ -5729,7 +5729,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00448,
+     "epss": 0.00503,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21607"
     },
     {
@@ -5742,7 +5742,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00331,
+     "epss": 0.00344,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21603"
     },
     {
@@ -5755,7 +5755,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00331,
+     "epss": 0.00344,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21602"
     }
    ],
@@ -5842,7 +5842,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00509,
+     "epss": 0.00643,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103409"
     },
     {
@@ -5881,7 +5881,7 @@
      "vendor": "Juniper",
      "product": "Session Smart Conductor",
      "kev": true,
-     "epss": 0.01822,
+     "epss": 0.01904,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406"
     },
     {
@@ -6098,7 +6098,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00542,
+     "epss": 0.00585,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89109"
     },
     {
@@ -6150,7 +6150,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00569,
+     "epss": 0.00562,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109792"
     },
     {
@@ -6189,7 +6189,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00976,
+     "epss": 0.01745,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76964"
     },
     {
@@ -6228,7 +6228,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00414,
+     "epss": 0.00422,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76970"
     },
     {
@@ -6280,7 +6280,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00254,
+     "epss": 0.00273,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120008"
     },
     {
@@ -6332,7 +6332,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00543,
+     "epss": 0.00584,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109795"
     },
     {
@@ -6433,7 +6433,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00972,
+     "epss": 0.0093,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149391"
     },
     {
@@ -6446,7 +6446,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00855,
+     "epss": 0.00797,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149392"
     },
     {
@@ -6631,7 +6631,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00898,
+     "epss": 0.00899,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155253"
     },
     {
@@ -6644,7 +6644,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00939,
+     "epss": 0.0094,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155254"
     },
     {
@@ -6683,7 +6683,7 @@
      "vendor": "Google",
      "product": "Chrome",
      "kev": false,
-     "epss": 0.01009,
+     "epss": 0.0101,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155243"
     },
     {
@@ -6696,7 +6696,7 @@
      "vendor": "Google",
      "product": "Chrome",
      "kev": false,
-     "epss": 0.00842,
+     "epss": 0.00843,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155245"
     },
     {
@@ -6709,7 +6709,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.01089,
+     "epss": 0.0109,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155249"
     },
     {
@@ -7080,7 +7080,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00704,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160088"
     },
     {
@@ -7171,7 +7171,7 @@
      "vendor": "Supertokens",
      "product": "Supertokens",
      "kev": false,
-     "epss": 0.00623,
+     "epss": 0.00674,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146634"
     },
     {
@@ -7184,7 +7184,7 @@
      "vendor": "Supertokens",
      "product": "Supertokens",
      "kev": false,
-     "epss": 0.00612,
+     "epss": 0.00663,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146635"
     },
     {
@@ -7197,7 +7197,7 @@
      "vendor": "Supertokens",
      "product": "Supertokens",
      "kev": false,
-     "epss": 0.00595,
+     "epss": 0.00644,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146636"
     },
     {
@@ -7236,7 +7236,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.0033,
+     "epss": 0.00338,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141283"
     },
     {
