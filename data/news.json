@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+   "link": "https://isc.sans.edu/diary/rss/33656",
+   "source": "SANS ISC",
+   "published": "2026-12-27T09:37:43Z"
+  },
+  {
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
    "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
    "source": "BleepingComputer",
@@ -329,12 +335,6 @@
    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
    "source": "CISA Advisories",
    "published": "2026-12-17T12:00:00Z"
-  },
-  {
-   "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
-   "link": "https://isc.sans.edu/diary/rss/33596",
-   "source": "SANS ISC",
-   "published": "2026-12-17T11:41:08Z"
   },
   {
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
