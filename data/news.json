@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "BleepingComputer",
+   "published": "2026-12-27T16:40:59Z"
+  },
+  {
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "source": "BleepingComputer",
+   "published": "2026-12-27T15:37:46Z"
+  },
+  {
    "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
    "link": "https://isc.sans.edu/diary/rss/33656",
    "source": "SANS ISC",
@@ -179,18 +191,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
    "source": "BleepingComputer",
    "published": "2026-12-23T17:40:49Z"
-  },
-  {
-   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-23T15:00:10Z"
-  },
-  {
-   "title": "Game marketplace itch.io discloses data breach affecting early users",
-   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "source": "BleepingComputer",
-   "published": "2026-12-23T13:54:39Z"
   },
   {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",

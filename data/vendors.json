@@ -5096,6 +5096,58 @@
    "name": "Apache",
    "cves": [
     {
+     "id": "CVE-2026-145781",
+     "published": "2026-12-27T20:19:36Z",
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+     "description": "Improper workflow enforcement in component sshd-core in Apache MINA SSHD, versions <= 2.20.1 and 3.0.0-M1 to 3.0.0-M7 can lead to an SSH server accepting multiple SSH_MSG_SERVICE_REQUESTs for the same SSH service.\n\n\n\n\nApache MINA SSHD is a Java library for client- and server-side SSH. The server may accept multiple SSH…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145781"
+    },
+    {
+     "id": "CVE-2026-133125",
+     "published": "2026-12-27T20:19:36Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "description": "An out-of-memory condition in component sshd-core of Apache MINA SSHD, versions < 2.21.0 and 3.0.0-M1 to 3.0.0-M7, may lead to pre-auth DoS in SSH servers implemented using the library.\n\n\n\n\nApache MINA SSHD is a library for client- and server-side SSH. A bug in component sshd-core can be triggered by a malicious client…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133125"
+    },
+    {
+     "id": "CVE-2026-113878",
+     "published": "2026-12-27T20:19:35Z",
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+     "description": "Missing critical step in gssapi-with-mic SSH authentication in sshd-core in Apache MINA SSHD, versions 0.6.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7.\n\n\n\n\nApache MINA SSHD is a Java library for client- and server-side SSH. In the server-side implementation of gssapi-with-mic authentication, checking the MIC can be bypassed.\n…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113878"
+    },
+    {
+     "id": "CVE-2026-160568",
+     "published": "2026-12-27T14:19:44Z",
+     "score": 7.1,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "OpenProject before 17.9.7 contains an incorrect authorization vulnerability in SCM::GitAuthorizationPolicy#readonly_request? that misclassifies git-receive-pack requests with appended query strings as read-only. Project members with only browse_repository permission can send a git-receive-pack POST with a query string …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160568"
+    },
+    {
      "id": "CVE-2026-159436",
      "published": "2026-12-24T14:19:39Z",
      "score": 8.5,
@@ -5302,58 +5354,6 @@
      "kev": false,
      "epss": 0.01316,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125427"
-    },
-    {
-     "id": "CVE-2026-125428",
-     "published": "2026-12-22T12:19:20Z",
-     "score": 9.1,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
-     "description": "Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS).\n\nThe broadcast sink used the number of subgroups received in the Broadcast Audio Source Endpoint (BASE) without checking it against the size of the subgroups array. BASS looked up the handler for an…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00996,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125428"
-    },
-    {
-     "id": "CVE-2026-125417",
-     "published": "2026-12-22T12:19:19Z",
-     "score": 9.8,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Improper Authentication vulnerability in Apache NimBLE host security manager.\n\nWhen initiating LE legacy pairing with passkey or OOB authentication, the host accepted a pairing confirm value from the peer before sending its own. During key distribution the host also accepted keys that were not negotiated and did not va…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00825,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125417"
-    },
-    {
-     "id": "CVE-2026-125422",
-     "published": "2026-12-22T12:19:19Z",
-     "score": 9.8,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "Use After Free vulnerability in Apache NimBLE host Enhanced ATT (EATT).\n\nThe host freed the EATT bearer context while events referencing it were still queued, and when selecting an EATT bearer for sending ATT PDUs it did not check that the bearer was already connected, so a bearer whose L2CAP channel was still being es…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.01165,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125422"
-    },
-    {
-     "id": "CVE-2026-125425",
-     "published": "2026-12-22T12:19:19Z",
-     "score": 8.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
-     "description": "Improper Input Validation vulnerability in Apache NimBLE Bluetooth Mesh provisioning.\n\nThe Total Length field of a received PB-ADV Transaction Start PDU was not validated against the receive buffer size, the received segment and the number of segments, a PB-ADV Transaction Continuation PDU with segment index 0 was acce…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00608,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125425"
     }
    ],
    "kev": [
@@ -7080,7 +7080,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00704,
+     "epss": 0.00851,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160088"
     },
     {
