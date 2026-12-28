@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T05:46:55Z"
+  },
+  {
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T04:34:56Z"
+  },
+  {
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T04:16:20Z"
+  },
+  {
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T03:49:24Z"
+  },
+  {
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T03:04:29Z"
+  },
+  {
    "title": "Vodafone data breach exposes banking details of some UK customers",
    "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
    "source": "BleepingComputer",
@@ -109,34 +139,10 @@
    "published": "2026-12-25T06:09:38Z"
   },
   {
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "source": "The Hacker News",
-   "published": "2026-12-25T05:46:28Z"
-  },
-  {
    "title": "Singapore healthcare data breach impacts 1.1 million people",
    "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
    "source": "BleepingComputer",
    "published": "2026-12-24T20:35:45Z"
-  },
-  {
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "source": "The Hacker News",
-   "published": "2026-12-24T16:02:30Z"
-  },
-  {
-   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "source": "The Hacker News",
-   "published": "2026-12-24T14:09:37Z"
-  },
-  {
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "source": "The Hacker News",
-   "published": "2026-12-24T14:06:20Z"
   },
   {
    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -161,12 +167,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
    "source": "BleepingComputer",
    "published": "2026-12-24T09:49:51Z"
-  },
-  {
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "source": "The Hacker News",
-   "published": "2026-12-24T09:24:19Z"
   },
   {
    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
