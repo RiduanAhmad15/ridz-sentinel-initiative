@@ -1,7 +1,34 @@
 {
- "count": 1867,
- "catalogVersion": "2026.12.23",
+ "count": 1870,
+ "catalogVersion": "2026.12.28",
  "items": [
+  {
+   "cveID": "CVE-2026-152654",
+   "vendorProject": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "vulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "dateAdded": "2026-12-28",
+   "dueDate": "2026-12-31",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-139968",
+   "vendorProject": "Six Apart",
+   "product": "Movable Type",
+   "vulnerabilityName": "Six Apart Movable Type Code Injection Vulnerability",
+   "dateAdded": "2026-12-28",
+   "dueDate": "2026-12-31",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-155261",
+   "vendorProject": "Rocket Software",
+   "product": "Rocket Terminal Emulator",
+   "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "dateAdded": "2026-12-28",
+   "dueDate": "2026-12-31",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-156442",
    "vendorProject": "Quantum",
@@ -513,33 +540,6 @@
    "vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
    "dateAdded": "2026-12-03",
    "dueDate": "2026-12-17",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-125160",
-   "vendorProject": "TYPO3",
-   "product": "TYPO3 CMS",
-   "vulnerabilityName": "TYPO3 CMS Information Disclosure Vulnerability",
-   "dateAdded": "2026-11-30",
-   "dueDate": "2026-12-14",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-61500",
-   "vendorProject": "Rejetto",
-   "product": "HTTP File Server (HFS)",
-   "vulnerabilityName": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-   "dateAdded": "2026-11-30",
-   "dueDate": "2026-12-03",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-120705",
-   "vendorProject": "OSGeo",
-   "product": "GeoServer",
-   "vulnerabilityName": "OSGeo GeoServer XML Injection Vulnerability",
-   "dateAdded": "2026-11-27",
-   "dueDate": "2026-11-30",
    "ransomware": "Unknown"
   }
  ],
@@ -2540,6 +2540,15 @@
    "vulnerabilityName": "SAP Commerce Cloud Deserialization of Untrusted Data Vulnerability",
    "dateAdded": "2024-09-30",
    "dueDate": "2024-10-21",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-152654",
+   "vendorProject": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "vulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "dateAdded": "2026-12-28",
+   "dueDate": "2026-12-31",
    "ransomware": "Unknown"
   },
   {

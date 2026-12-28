@@ -1,6 +1,84 @@
 {
  "items": [
   {
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "source": "BleepingComputer",
+   "published": "2026-12-28T21:37:41Z"
+  },
+  {
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-28T19:59:35Z"
+  },
+  {
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T17:00:39Z"
+  },
+  {
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T16:27:40Z"
+  },
+  {
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T16:09:24Z"
+  },
+  {
+   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T16:04:50Z"
+  },
+  {
+   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T15:47:05Z"
+  },
+  {
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "BleepingComputer",
+   "published": "2026-12-28T15:45:22Z"
+  },
+  {
+   "title": "Anthropic removes Claude app system scanner after privacy backlash",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "source": "BleepingComputer",
+   "published": "2026-12-28T15:23:54Z"
+  },
+  {
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "source": "BleepingComputer",
+   "published": "2026-12-28T14:39:18Z"
+  },
+  {
+   "title": "Microsoft Teams now lets admins block custom file extensions",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+   "source": "BleepingComputer",
+   "published": "2026-12-28T13:28:56Z"
+  },
+  {
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "source": "BleepingComputer",
+   "published": "2026-12-28T12:23:41Z"
+  },
+  {
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "published": "2026-12-28T12:00:00Z"
+  },
+  {
    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
    "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
    "source": "The Hacker News",
@@ -97,12 +175,6 @@
    "published": "2026-12-25T17:19:21Z"
   },
   {
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "source": "The Hacker News",
-   "published": "2026-12-25T15:53:47Z"
-  },
-  {
    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
    "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
    "source": "BleepingComputer",
@@ -115,30 +187,6 @@
    "published": "2026-12-25T10:15:10Z"
   },
   {
-   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-   "source": "The Hacker News",
-   "published": "2026-12-25T10:01:01Z"
-  },
-  {
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "source": "The Hacker News",
-   "published": "2026-12-25T09:15:38Z"
-  },
-  {
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "source": "The Hacker News",
-   "published": "2026-12-25T06:53:34Z"
-  },
-  {
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "source": "The Hacker News",
-   "published": "2026-12-25T06:09:38Z"
-  },
-  {
    "title": "Singapore healthcare data breach impacts 1.1 million people",
    "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
    "source": "BleepingComputer",
@@ -149,48 +197,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
    "source": "BleepingComputer",
    "published": "2026-12-24T14:00:43Z"
-  },
-  {
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-24T13:02:50Z"
-  },
-  {
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "source": "BleepingComputer",
-   "published": "2026-12-24T10:50:25Z"
-  },
-  {
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "source": "BleepingComputer",
-   "published": "2026-12-24T09:49:51Z"
-  },
-  {
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "source": "BleepingComputer",
-   "published": "2026-12-23T20:56:29Z"
-  },
-  {
-   "title": "Australian agencies pause online services over holidays to thwart hackers",
-   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "source": "BleepingComputer",
-   "published": "2026-12-23T20:19:22Z"
-  },
-  {
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "source": "BleepingComputer",
-   "published": "2026-12-23T18:33:14Z"
-  },
-  {
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "source": "BleepingComputer",
-   "published": "2026-12-23T17:40:49Z"
   },
   {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -327,12 +333,6 @@
   {
    "title": "Netis Systems MW5360",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-   "source": "CISA Advisories",
-   "published": "2026-12-17T12:00:00Z"
-  },
-  {
-   "title": "Oxford Instruments Imaris Viewer",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
    "source": "CISA Advisories",
    "published": "2026-12-17T12:00:00Z"
   },
