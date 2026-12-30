@@ -1,7 +1,79 @@
 {
- "count": 1874,
- "catalogVersion": "2026.12.29",
+ "count": 1882,
+ "catalogVersion": "2026.12.30",
  "items": [
+  {
+   "cveID": "CVE-2026-107105",
+   "vendorProject": "Trellix",
+   "product": "Trellix HX Console",
+   "vulnerabilityName": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-149566",
+   "vendorProject": "Broadcom",
+   "product": "VMware vCenter",
+   "vulnerabilityName": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-13403",
+   "vendorProject": "Trellix",
+   "product": "Trellix HX Console",
+   "vulnerabilityName": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-107101",
+   "vendorProject": "Trellix",
+   "product": "Trellix HX Console",
+   "vulnerabilityName": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-94182",
+   "vendorProject": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "vulnerabilityName": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-160616",
+   "vendorProject": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "vulnerabilityName": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-13",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-160618",
+   "vendorProject": "PaperCut",
+   "product": "NG/MF",
+   "vulnerabilityName": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-13",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-160619",
+   "vendorProject": "PaperCut",
+   "product": "MF",
+   "vulnerabilityName": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-161211",
    "vendorProject": "Validator",
@@ -469,78 +541,6 @@
    "dateAdded": "2026-12-10",
    "dueDate": "2026-12-13",
    "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-147577",
-   "vendorProject": "Fortinet",
-   "product": "FortiAnalyzer and FortiManager",
-   "vulnerabilityName": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-   "dateAdded": "2026-12-10",
-   "dueDate": "2026-12-13",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-0342",
-   "vendorProject": "Palo Alto Networks",
-   "product": "PAN-OS",
-   "vulnerabilityName": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-   "dateAdded": "2026-12-10",
-   "dueDate": "2026-12-24",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-105519",
-   "vendorProject": "Microsoft",
-   "product": "Windows",
-   "vulnerabilityName": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "dateAdded": "2026-12-10",
-   "dueDate": "2026-12-13",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-23871",
-   "vendorProject": "Meta Platforms",
-   "product": "WhatsApp",
-   "vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-   "dateAdded": "2026-12-09",
-   "dueDate": "2026-12-23",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-52910",
-   "vendorProject": "Linux",
-   "product": "Kernel",
-   "vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-   "dateAdded": "2026-12-09",
-   "dueDate": "2026-12-12",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-142748",
-   "vendorProject": "Microsoft",
-   "product": ".NET Framework",
-   "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability",
-   "dateAdded": "2026-12-09",
-   "dueDate": "2026-12-12",
-   "ransomware": "Known"
-  },
-  {
-   "cveID": "CVE-2026-145717",
-   "vendorProject": "F5",
-   "product": "BIG-IP APM",
-   "vulnerabilityName": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-   "dateAdded": "2026-12-09",
-   "dueDate": "2026-12-12",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-144435",
-   "vendorProject": "F5",
-   "product": "AI Guardrails and Red Team",
-   "vulnerabilityName": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-   "dateAdded": "2026-12-09",
-   "dueDate": "2026-12-23",
-   "ransomware": "Unknown"
   }
  ],
  "watch": [
@@ -650,6 +650,15 @@
    "vulnerabilityName": "MongoDB and MongoDB Server Improper Handling of Length Parameter Inconsistency Vulnerability",
    "dateAdded": "2025-12-29",
    "dueDate": "2026-01-19",
+   "ransomware": "Unknown"
+  },
+  {
+   "cveID": "CVE-2026-149566",
+   "vendorProject": "Broadcom",
+   "product": "VMware vCenter",
+   "vulnerabilityName": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
    "ransomware": "Unknown"
   },
   {

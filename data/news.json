@@ -1,6 +1,84 @@
 {
  "items": [
   {
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "source": "BleepingComputer",
+   "published": "2026-12-30T16:31:42Z"
+  },
+  {
+   "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+   "link": "https://isc.sans.edu/diary/rss/33662",
+   "source": "SANS ISC",
+   "published": "2026-12-30T15:45:03Z"
+  },
+  {
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "source": "BleepingComputer",
+   "published": "2026-12-30T15:26:18Z"
+  },
+  {
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "source": "The Hacker News",
+   "published": "2026-12-30T15:18:58Z"
+  },
+  {
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "source": "The Hacker News",
+   "published": "2026-12-30T15:07:26Z"
+  },
+  {
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "source": "BleepingComputer",
+   "published": "2026-12-30T13:58:29Z"
+  },
+  {
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "source": "BleepingComputer",
+   "published": "2026-12-30T13:10:18Z"
+  },
+  {
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "source": "BleepingComputer",
+   "published": "2026-12-30T12:51:52Z"
+  },
+  {
+   "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "published": "2026-12-30T12:00:00Z"
+  },
+  {
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "source": "The Hacker News",
+   "published": "2026-12-30T11:42:48Z"
+  },
+  {
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "source": "BleepingComputer",
+   "published": "2026-12-30T09:16:32Z"
+  },
+  {
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "source": "BleepingComputer",
+   "published": "2026-12-30T08:14:11Z"
+  },
+  {
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "source": "The Hacker News",
+   "published": "2026-12-30T07:57:59Z"
+  },
+  {
    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
    "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
    "source": "The Hacker News",
@@ -127,12 +205,6 @@
    "published": "2026-12-29T09:16:32Z"
   },
   {
-   "title": "Citrix discloses breach, urges customers to rotate credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-   "source": "BleepingComputer",
-   "published": "2026-12-29T08:14:58Z"
-  },
-  {
    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
    "source": "The Hacker News",
@@ -143,66 +215,6 @@
    "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
    "source": "The Hacker News",
    "published": "2026-12-29T04:18:04Z"
-  },
-  {
-   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-   "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-   "source": "The Hacker News",
-   "published": "2026-12-29T04:07:44Z"
-  },
-  {
-   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-   "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-   "source": "The Hacker News",
-   "published": "2026-12-29T03:48:40Z"
-  },
-  {
-   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-   "source": "The Hacker News",
-   "published": "2026-12-29T03:36:54Z"
-  },
-  {
-   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-   "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-   "source": "The Hacker News",
-   "published": "2026-12-29T03:18:00Z"
-  },
-  {
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-   "source": "BleepingComputer",
-   "published": "2026-12-28T22:51:08Z"
-  },
-  {
-   "title": "Blackboard confirms security breach behind global LMS outage",
-   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-   "source": "BleepingComputer",
-   "published": "2026-12-28T21:37:41Z"
-  },
-  {
-   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-28T19:59:35Z"
-  },
-  {
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "source": "BleepingComputer",
-   "published": "2026-12-28T15:45:22Z"
-  },
-  {
-   "title": "Anthropic removes Claude app system scanner after privacy backlash",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-   "source": "BleepingComputer",
-   "published": "2026-12-28T15:23:54Z"
-  },
-  {
-   "title": "Microsoft to disable Exchange Online basic auth by default in January",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-   "source": "BleepingComputer",
-   "published": "2026-12-28T14:39:18Z"
   },
   {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -271,12 +283,6 @@
    "published": "2026-12-21T12:07:47Z"
   },
   {
-   "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-   "link": "https://isc.sans.edu/diary/rss/33642",
-   "source": "SANS ISC",
-   "published": "2026-12-21T02:05:17Z"
-  },
-  {
    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
    "source": "CISA Advisories",
@@ -333,12 +339,6 @@
   {
    "title": "OFFIS DCMTK",
    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-   "source": "CISA Advisories",
-   "published": "2026-12-17T12:00:00Z"
-  },
-  {
-   "title": "LPD-MAX LPD-503",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
    "source": "CISA Advisories",
    "published": "2026-12-17T12:00:00Z"
   }

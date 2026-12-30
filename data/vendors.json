@@ -223,7 +223,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00448,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162119"
     },
     {
@@ -236,8 +236,60 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00167,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162142"
+    },
+    {
+     "id": "CVE-2026-161597",
+     "published": "2026-12-29T12:19:31Z",
+     "score": 8.4,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ngpio: grgpio: reject irqmap values outside the uirqs array\n\ngrgpio_probe() takes the index of the underlying irq that serves a line\nfrom the irqmap property and stores it in lirq->index, which is used to\nindex priv->uirqs[].  The previous patch made s…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00333,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161597"
+    },
+    {
+     "id": "CVE-2026-157839",
+     "published": "2026-12-29T12:19:22Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: fix IPv4/IPv6 type confusion on receive\n\ntcp_v6_early_demux() attaches the found socket's cached input route\nwithout checking its family. A v4-mapped socket caches an IPv4 route\nand is hashed by its IPv4 tuple, so an IPv6 packet from ::ffff:R to\n…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00262,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157839"
+    },
+    {
+     "id": "CVE-2026-157818",
+     "published": "2026-12-29T12:19:20Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nvirtiofs: fix DAX range leak on unmount\n\ngeneric_shutdown_super() clears SB_ACTIVE before calling evict_inodes(),\nso at unmount time fuse_evict_inode() skipped fuse_vdax_inode_cleanup()\nfor every remaining inode.  The DAX ranges owned by those inodes …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00293,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157818"
+    },
+    {
+     "id": "CVE-2026-157808",
+     "published": "2026-12-29T12:19:18Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ni2c: mediatek: reset hardware before unmapping and freeing DMA buffers\n\nIn mtk_i2c_do_transfer(), dma_unmap_single() and\ni2c_put_dma_safe_msg_buf() are called before checking for transfer\ntimeouts or ACK errors and before mtk_i2c_init_hw() resets the …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00293,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157808"
     },
     {
      "id": "CVE-2026-120028",
@@ -420,58 +472,6 @@
      "kev": false,
      "epss": 0.00149,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146282"
-    },
-    {
-     "id": "CVE-2026-146269",
-     "published": "2026-12-22T14:19:32Z",
-     "score": 9.8,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: client: don't use server->smbd_conn without a reference or lock\n\nsmbd_get_parameters(), smbd_register_mr() and smbd_debug_proc_show()\nused server->smbd_conn without any locking, while\ncifs_abort_connection() can destroy it via smbd_destroy() at a…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00816,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146269"
-    },
-    {
-     "id": "CVE-2026-146264",
-     "published": "2026-12-22T14:19:32Z",
-     "score": 8.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: smbdirect: don't deregister an MR before its registration completed\n\nIf the connection is no longer connected,\nsmbdirect_connection_deregister_mr_io() disables the mr right away,\nwhich deregisters mr->mr and unmaps its pages. But the QP is only\nd…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00364,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146264"
-    },
-    {
-     "id": "CVE-2026-146249",
-     "published": "2026-12-22T14:19:30Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/amdgpu: switch vm->tlb_seq to dma_fence_chain handling v4\n\nThe vm->tlb_seq handling for per VMID based TLB invalidation was always\nrather fragile and relied on grabbing the dma_fence spinlock to make sure\nthat callbacks executed in the right order…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00158,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146249"
-    },
-    {
-     "id": "CVE-2026-125428",
-     "published": "2026-12-22T12:19:20Z",
-     "score": 9.1,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
-     "description": "Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS).\n\nThe broadcast sink used the number of subgroups received in the Broadcast Audio Source Endpoint (BASE) without checking it against the size of the subgroups array. BASS looked up the handler for an…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00996,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125428"
     }
    ],
    "kev": [
@@ -545,7 +545,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00885,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162164"
     },
     {
@@ -688,7 +688,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00906,
+     "epss": 0.00931,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149921"
     },
     {
@@ -845,9 +845,9 @@
      "severity": "HIGH",
      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
      "description": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter.\nVMware vCenter 9.1.x.x: fixed in 9.1.2.0100\nVMware vCenter 9.0.x.x: affected (see advisory f…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
+     "vendor": "Vmware",
+     "product": "Vcenter Server",
+     "kev": true,
      "epss": 0.01263,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
     },
@@ -1074,6 +1074,15 @@
     }
    ],
    "kev": [
+    {
+     "cveID": "CVE-2026-149566",
+     "vendorProject": "Broadcom",
+     "product": "VMware vCenter",
+     "vulnerabilityName": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+     "dateAdded": "2026-12-30",
+     "dueDate": "2027-01-02",
+     "ransomware": "Unknown"
+    },
     {
      "cveID": "CVE-2026-123903",
      "vendorProject": "Broadcom",
@@ -3094,7 +3103,7 @@
      "vendor": "Drupal",
      "product": "Drupal",
      "kev": true,
-     "epss": 0.93866,
+     "epss": 0.94233,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
     },
     {
@@ -4720,7 +4729,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.0083,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162163"
     },
     {
@@ -4733,8 +4742,21 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00885,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162164"
+    },
+    {
+     "id": "CVE-2026-157839",
+     "published": "2026-12-29T12:19:22Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: fix IPv4/IPv6 type confusion on receive\n\ntcp_v6_early_demux() attaches the found socket's cached input route\nwithout checking its family. A v4-mapped socket caches an IPv4 route\nand is hashed by its IPv4 tuple, so an IPv6 packet from ::ffff:R to\n…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00262,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157839"
     },
     {
      "id": "CVE-2026-161174",
@@ -4759,7 +4781,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00209,
+     "epss": 0.00282,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160301"
     },
     {
@@ -4956,19 +4978,6 @@
      "kev": false,
      "epss": 0.00639,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127566"
-    },
-    {
-     "id": "CVE-2026-127556",
-     "published": "2026-12-15T22:19:32Z",
-     "score": 8.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "description": "Vulnerability in the Siebel CRM Deployment product of Oracle Siebel CRM (component: Siebel Management Console).  Supported versions that are affected are 17.0-26.10. Easily exploitable vulnerability allows unauthenticated attacker with access to the physical communication segment attached to the hardware where the Sieb…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00413,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127556"
     }
    ],
    "kev": [
@@ -5105,7 +5114,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00228,
+     "epss": 0.00454,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135460"
     },
     {
@@ -5118,7 +5127,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00238,
+     "epss": 0.00393,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135461"
     },
     {
@@ -5131,7 +5140,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.0079,
+     "epss": 0.02322,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154397"
     },
     {
@@ -5144,7 +5153,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00343,
+     "epss": 0.00597,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154398"
     },
     {
@@ -5157,7 +5166,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00402,
+     "epss": 0.00848,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151086"
     },
     {
@@ -5170,7 +5179,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00427,
+     "epss": 0.00739,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141098"
     },
     {
@@ -5196,7 +5205,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00311,
+     "epss": 0.0106,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137904"
     },
     {
@@ -5209,7 +5218,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00305,
+     "epss": 0.00679,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156475"
     },
     {
@@ -5222,7 +5231,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00215,
+     "epss": 0.00491,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128840"
     },
     {
@@ -5235,7 +5244,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00316,
+     "epss": 0.00634,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135274"
     },
     {
@@ -5248,7 +5257,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00218,
+     "epss": 0.00155,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139910"
     },
     {
@@ -5261,7 +5270,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00235,
+     "epss": 0.00526,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137361"
     },
     {
@@ -5274,7 +5283,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00315,
+     "epss": 0.00694,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119463"
     },
     {
@@ -5287,7 +5296,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00181,
+     "epss": 0.00379,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128823"
     },
     {
@@ -5300,7 +5309,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00311,
+     "epss": 0.00621,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113376"
     },
     {
@@ -5313,7 +5322,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00311,
+     "epss": 0.00621,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113462"
     },
     {
@@ -5326,7 +5335,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00312,
+     "epss": 0.00636,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157016"
     },
     {
@@ -5339,7 +5348,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00312,
+     "epss": 0.00625,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158212"
     },
     {
@@ -5352,7 +5361,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00202,
+     "epss": 0.00428,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154292"
     }
    ],
@@ -6420,7 +6429,7 @@
      "vendor": "Sonicwall",
      "product": "Sma8200V",
      "kev": true,
-     "epss": 0.02665,
+     "epss": 0.02702,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
     },
     {
@@ -7080,6 +7089,19 @@
    "name": "Apple",
    "cves": [
     {
+     "id": "CVE-2026-82030",
+     "published": "2026-12-30T18:19:44Z",
+     "score": 9.1,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "Invoice Ninja through 5.14.3 contains a two-factor authentication bypass vulnerability in the OAuth login endpoint POST /api/v1/oauth_login. The password login calls verifyTwoFactor() before returning an API token, but the Google, Microsoft, and Apple sign-in paths in existingOauthUser(), handleGoogleOauth(), and login…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82030"
+    },
+    {
      "id": "CVE-2026-160088",
      "published": "2026-12-26T02:18:54Z",
      "score": 9.2,
@@ -7325,19 +7347,6 @@
      "kev": false,
      "epss": 0.0031,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114940"
-    },
-    {
-     "id": "CVE-2026-114941",
-     "published": "2026-11-17T22:18:24Z",
-     "score": 7.0,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H",
-     "description": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK product of Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 21.0.13.0.3, 25.0.5.0.3 and  27.0.1.0.3; Oracle GraalVM for JDK: 21.0.13.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with net…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00215,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114941"
     }
    ],
    "kev": [
@@ -7571,7 +7580,268 @@
   {
    "key": "linux",
    "name": "Linux Kernel",
-   "cves": [],
+   "cves": [
+    {
+     "id": "CVE-2026-161722",
+     "published": "2026-12-29T16:20:17Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: x86/xen: Pin kvm->mm prior to borrowing mm when setting event channel\n\nWhen setting a Xen event channel from a kthread, get a reference to the\nVM's mm prior to borrowing the mm, and bail with -EFAULT if the mm is dead\nor dying.  The VM's irqfds a…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00304,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161722"
+    },
+    {
+     "id": "CVE-2026-161715",
+     "published": "2026-12-29T16:20:16Z",
+     "score": 7.0,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: conntrack: prevent helper extension relocation\n\nnf_ct_ext_add() may relocate an unconfirmed conntrack's extension blob\nwhen the current allocation is too small. struct nf_conn_help embeds the\nhlist head for the master's expectations. The fi…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00304,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161715"
+    },
+    {
+     "id": "CVE-2026-161688",
+     "published": "2026-12-29T16:20:13Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: client: don't fail writeback preparation if the task is dying\n\ncifs_prepare_write() may need to reopen an invalidated handle and to wait\nfor credits, both from the context of the task doing writeback.  A dying\ntask gets the reopen refused at send…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00296,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161688"
+    },
+    {
+     "id": "CVE-2026-161680",
+     "published": "2026-12-29T16:20:12Z",
+     "score": 7.7,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/vmwgfx: avoid underflow when stripping short GuestInfo replies\n\nvmw_host_get_guestinfo subtracts the two-byte reply prefix using\nmax(reply_len - 2, (size_t)0). Since reply_len is unsigned, a one-byte\nreply wraps to SIZE_MAX instead of being clampe…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00304,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161680"
+    },
+    {
+     "id": "CVE-2026-161667",
+     "published": "2026-12-29T16:20:11Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nmemstick: rtsx_usb_ms: disable poll_card work on removal\n\nrtsx_usb_ms_drv_remove() sets host->eject and cancels poll_card, but a\nconcurrent rtsx_usb_ms_set_param() that already read eject as false\ncan queue the work after the cancel. Its callers, mems…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00296,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161667"
+    },
+    {
+     "id": "CVE-2026-161656",
+     "published": "2026-12-29T16:20:09Z",
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: make room for the tunnel header in skb_segment_list()\n\nskb_segment_list() pushes each frag_list member back to the outer MAC\nheader and copies the tunnel headers in front of it, but never checks\nthat the member has the headroom. A fraglist GRO pa…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00304,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161656"
+    },
+    {
+     "id": "CVE-2026-161637",
+     "published": "2026-12-29T16:20:07Z",
+     "score": 8.4,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ngpiolib: fix stack out-of-bounds access in gpiochip_add_hog()\n\nIn gpiochip_add_hog(), parsing a device tree with an excessively large\n\"#gpio-cells\" property causes a stack out-of-bounds write when populating\nthe GPIO specification.\n\nThe value read fro…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00274,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161637"
+    },
+    {
+     "id": "CVE-2026-161640",
+     "published": "2026-12-29T16:20:07Z",
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: client: unlock reconnect_mutex before putting session on terminate\n\nIn smb2_reconnect_server(), when server->terminate is set, the early\nexit path calls cifs_put_tcp_session(server, true) while still holding\npserver->reconnect_mutex and unlocks p…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00304,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161640"
+    },
+    {
+     "id": "CVE-2026-161628",
+     "published": "2026-12-29T16:20:06Z",
+     "score": 7.4,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ngpio: keep the chip reference when deferred setup fails\n\ngpiochip_setup_devs() runs once gpiolib has been initialized and\nfinishes the registration of the chips that were added before that.\nWhen the registration of such a chip fails, the function drop…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00296,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161628"
+    },
+    {
+     "id": "CVE-2026-161618",
+     "published": "2026-12-29T12:19:34Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: skbuff: limit folio refcount when rearranging skb frags\n\nVarious networking features take additional references to frag pages\nthat are still referenced elsewhere when rearranging skb frags, for\nexample software GSO segmentation, TCP receive coale…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00333,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161618"
+    },
+    {
+     "id": "CVE-2026-161612",
+     "published": "2026-12-29T12:19:33Z",
+     "score": 8.4,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nDrivers: hv: util: Fix transport teardown on util_probe() failure\n\nCommit 07a756a49f4b (\"Drivers: hv: util: Avoid accessing a ringbuffer\nnot initialized yet\") moved the creation of the KVP and VSS transports\nafter vmbus_open(). util_probe() still call…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00333,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161612"
+    },
+    {
+     "id": "CVE-2026-161597",
+     "published": "2026-12-29T12:19:31Z",
+     "score": 8.4,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ngpio: grgpio: reject irqmap values outside the uirqs array\n\ngrgpio_probe() takes the index of the underlying irq that serves a line\nfrom the irqmap property and stores it in lirq->index, which is used to\nindex priv->uirqs[].  The previous patch made s…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00333,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161597"
+    },
+    {
+     "id": "CVE-2026-161599",
+     "published": "2026-12-29T12:19:31Z",
+     "score": 8.4,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ngpio: davinci: Validate ngpio against MAX_REGS_BANKS in davinci_gpio_probe()\n\ndavinci_gpio_probe() validates nirq against MAX_INT_PER_BANK (32) but\nnever bounds ngpio against MAX_REGS_BANKS (5, supporting at most 160\nGPIOs).  A larger ti,ngpio value c…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00333,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161599"
+    },
+    {
+     "id": "CVE-2026-157840",
+     "published": "2026-12-29T12:19:22Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: ignore ICMP errors for IPv6 sockets that never send IPv4\n\ntcp_v4_err() and udp_err() look up the socket that sent the quoted\npacket by its IPv4 address fields, and can find an IPv6 socket that\nnever sends IPv4. Such a socket holds the LOOPBACK4_…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00883,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157840"
+    },
+    {
+     "id": "CVE-2026-157839",
+     "published": "2026-12-29T12:19:22Z",
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: fix IPv4/IPv6 type confusion on receive\n\ntcp_v6_early_demux() attaches the found socket's cached input route\nwithout checking its family. A v4-mapped socket caches an IPv4 route\nand is hashed by its IPv4 tuple, so an IPv6 packet from ::ffff:R to\n…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00262,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157839"
+    },
+    {
+     "id": "CVE-2026-157835",
+     "published": "2026-12-29T12:19:22Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nmacvlan: drop the conntrack entry of source-mode clones to fix a double free\n\nmacvlan_forward_source_one() hands a clone of each frame from a listed\nsource address to a source-mode macvlan device, while the original goes\non up the lower device. The cl…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00293,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157835"
+    },
+    {
+     "id": "CVE-2026-157836",
+     "published": "2026-12-29T12:19:22Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nmacsec: drop the conntrack entry of delivered clones to fix a double free\n\nWhen validation is not strict, macsec delivers a clone of a frame that\nhas no SecTAG, or a SecTAG with an unknown SCI, to each macsec device on\nthe lower device, while the orig…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00293,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157836"
+    },
+    {
+     "id": "CVE-2026-157841",
+     "published": "2026-12-29T12:19:22Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nipmr: Fix use-after-free when resolving queued packets\n\nUDP early demux attaches the socket's cached dst to the skb without\ntaking a reference. Such a dst is only valid in the current RCU\nread-side critical section.\n\nWhen a multicast packet does not m…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00293,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157841"
+    },
+    {
+     "id": "CVE-2026-157834",
+     "published": "2026-12-29T12:19:21Z",
+     "score": 7.0,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm/huge_memory: order the MMF_HUGE_ZERO_FOLIO test before the huge_zero_folio load\n\nWith CONFIG_PERSISTENT_HUGE_ZERO_FOLIO=n, mm_get_huge_zero_folio() tests\nMMF_HUGE_ZERO_FOLIO with a plain test_bit() and then loads\nhuge_zero_folio, ordered only by a …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00293,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157834"
+    },
+    {
+     "id": "CVE-2026-157818",
+     "published": "2026-12-29T12:19:20Z",
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nvirtiofs: fix DAX range leak on unmount\n\ngeneric_shutdown_super() clears SB_ACTIVE before calling evict_inodes(),\nso at unmount time fuse_evict_inode() skipped fuse_vdax_inode_cleanup()\nfor every remaining inode.  The DAX ranges owned by those inodes …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00293,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157818"
+    }
+   ],
    "kev": [
     {
      "cveID": "CVE-2026-52910",
@@ -7769,6 +8039,19 @@
    "name": "WordPress",
    "cves": [
     {
+     "id": "CVE-2026-157155",
+     "published": "2026-12-30T10:18:06Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "Deserialization of Untrusted Data vulnerability in KaizenCoders Update URLs & Quick and Easy way to search old links and replace them with new links in WordPress update-urls allows Object Injection.This issue affects Update URLs & Quick and Easy way to search old links and replace them with new links in WordPress: from…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": 0.00564,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157155"
+    },
+    {
      "id": "CVE-2026-162159",
      "published": "2026-12-29T22:19:35Z",
      "score": 7.6,
@@ -7778,7 +8061,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.00569,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162159"
     },
     {
@@ -7791,7 +8074,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": null,
+     "epss": 0.01004,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160797"
     },
     {
@@ -8014,19 +8297,6 @@
      "kev": false,
      "epss": 0.00549,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115737"
-    },
-    {
-     "id": "CVE-2026-132059",
-     "published": "2026-12-25T06:18:21Z",
-     "score": 8.1,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The Webcomic WordPress plugin through 5.0.8 does not validate user-supplied request values before unserializing them, allowing unauthenticated attackers to inject arbitrary PHP objects. If a suitable gadget chain is present on the site, for example via another installed Webcomic WordPress plugin through 5.0.8 or , this…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00759,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132059"
     }
    ],
    "kev": [
