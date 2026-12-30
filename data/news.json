@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "published": "2026-12-30T05:18:45Z"
+  },
+  {
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "source": "The Hacker News",
+   "published": "2026-12-30T02:38:42Z"
+  },
+  {
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "source": "Krebs on Security",
+   "published": "2026-12-29T23:17:21Z"
+  },
+  {
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-29T20:36:45Z"
+  },
+  {
    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
    "source": "BleepingComputer",
@@ -145,18 +169,6 @@
    "published": "2026-12-29T03:18:00Z"
   },
   {
-   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-   "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-   "source": "The Hacker News",
-   "published": "2026-12-29T03:17:05Z"
-  },
-  {
-   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-   "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-   "source": "The Hacker News",
-   "published": "2026-12-29T03:01:25Z"
-  },
-  {
    "title": "Japan suspends some online services after My Number Portal breach",
    "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
    "source": "BleepingComputer",
@@ -191,12 +203,6 @@
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
    "source": "BleepingComputer",
    "published": "2026-12-28T14:39:18Z"
-  },
-  {
-   "title": "Microsoft Teams now lets admins block custom file extensions",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-   "source": "BleepingComputer",
-   "published": "2026-12-28T13:28:56Z"
   },
   {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -335,12 +341,6 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
    "source": "CISA Advisories",
    "published": "2026-12-17T12:00:00Z"
-  },
-  {
-   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "source": "Krebs on Security",
-   "published": "2026-12-16T03:00:29Z"
   }
  ]
 }
