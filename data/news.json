@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "source": "The Hacker News",
+   "published": "2026-12-31T02:17:50Z"
+  },
+  {
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "source": "The Hacker News",
+   "published": "2026-12-31T01:18:44Z"
+  },
+  {
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "source": "The Hacker News",
+   "published": "2026-12-31T01:14:13Z"
+  },
+  {
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "source": "BleepingComputer",
+   "published": "2026-12-30T22:47:28Z"
+  },
+  {
    "title": "Princess Cruises phishing emails use real customer booking data",
    "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
    "source": "BleepingComputer",
@@ -175,12 +199,6 @@
    "published": "2026-12-29T12:15:11Z"
   },
   {
-   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-   "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-   "source": "The Hacker News",
-   "published": "2026-12-29T12:03:05Z"
-  },
-  {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
    "source": "CISA Advisories",
@@ -197,24 +215,6 @@
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
    "source": "BleepingComputer",
    "published": "2026-12-29T10:56:50Z"
-  },
-  {
-   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-29T09:16:32Z"
-  },
-  {
-   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-   "source": "The Hacker News",
-   "published": "2026-12-29T07:50:25Z"
-  },
-  {
-   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-   "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-   "source": "The Hacker News",
-   "published": "2026-12-29T04:18:04Z"
   },
   {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
