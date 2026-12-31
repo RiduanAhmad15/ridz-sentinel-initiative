@@ -1,6 +1,72 @@
 {
  "items": [
   {
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "source": "BleepingComputer",
+   "published": "2026-12-31T16:14:11Z"
+  },
+  {
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "source": "BleepingComputer",
+   "published": "2026-12-31T15:49:47Z"
+  },
+  {
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "source": "The Hacker News",
+   "published": "2026-12-31T15:17:26Z"
+  },
+  {
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "source": "BleepingComputer",
+   "published": "2026-12-31T14:45:30Z"
+  },
+  {
+   "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+   "link": "https://isc.sans.edu/diary/rss/33664",
+   "source": "SANS ISC",
+   "published": "2026-12-31T12:39:55Z"
+  },
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "source": "CISA Advisories",
+   "published": "2026-12-31T12:00:00Z"
+  },
+  {
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "source": "The Hacker News",
+   "published": "2026-12-31T11:54:01Z"
+  },
+  {
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "source": "The Hacker News",
+   "published": "2026-12-31T08:51:31Z"
+  },
+  {
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "published": "2026-12-31T08:48:35Z"
+  },
+  {
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "source": "The Hacker News",
+   "published": "2026-12-31T08:34:19Z"
+  },
+  {
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+   "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "source": "BleepingComputer",
+   "published": "2026-12-31T08:15:23Z"
+  },
+  {
    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
    "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
    "source": "The Hacker News",
@@ -145,58 +211,10 @@
    "published": "2026-12-29T16:11:48Z"
   },
   {
-   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-   "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-   "source": "The Hacker News",
-   "published": "2026-12-29T16:11:45Z"
-  },
-  {
-   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-   "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-   "source": "The Hacker News",
-   "published": "2026-12-29T16:07:53Z"
-  },
-  {
    "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
    "link": "https://isc.sans.edu/diary/rss/33660",
    "source": "SANS ISC",
    "published": "2026-12-29T15:39:31Z"
-  },
-  {
-   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-   "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-   "source": "BleepingComputer",
-   "published": "2026-12-29T15:00:16Z"
-  },
-  {
-   "title": "Hidden Claude Code data collector used on less than 10% of users",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-   "source": "BleepingComputer",
-   "published": "2026-12-29T14:43:10Z"
-  },
-  {
-   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-   "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-   "source": "The Hacker News",
-   "published": "2026-12-29T12:46:39Z"
-  },
-  {
-   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-   "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-   "source": "The Hacker News",
-   "published": "2026-12-29T12:31:15Z"
-  },
-  {
-   "title": "Red Hat takes Ansible Galaxy offline following security breach",
-   "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-   "source": "BleepingComputer",
-   "published": "2026-12-29T12:28:42Z"
-  },
-  {
-   "title": "A Defensive Framework to Mitigate Agentic Attacks",
-   "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-   "source": "The Hacker News",
-   "published": "2026-12-29T12:15:11Z"
   },
   {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -209,12 +227,6 @@
    "link": "https://isc.sans.edu/diary/rss/33658",
    "source": "SANS ISC",
    "published": "2026-12-29T11:22:43Z"
-  },
-  {
-   "title": "Microsoft Defender fails to block malicious sites on iPhones",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-   "source": "BleepingComputer",
-   "published": "2026-12-29T10:56:50Z"
   },
   {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -277,70 +289,10 @@
    "published": "2026-12-21T23:05:56Z"
   },
   {
-   "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
-   "link": "https://isc.sans.edu/diary/rss/33644",
-   "source": "SANS ISC",
-   "published": "2026-12-21T12:07:47Z"
-  },
-  {
    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
    "source": "CISA Advisories",
    "published": "2026-12-18T12:00:00Z"
-  },
-  {
-   "title": "Inductive Automation Ignition",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-   "source": "CISA Advisories",
-   "published": "2026-12-17T12:00:00Z"
-  },
-  {
-   "title": "Lantronix Inc. EDS5000",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-   "source": "CISA Advisories",
-   "published": "2026-12-17T12:00:00Z"
-  },
-  {
-   "title": "DPS Telecom NetGuardian832-G5",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
-   "source": "CISA Advisories",
-   "published": "2026-12-17T12:00:00Z"
-  },
-  {
-   "title": "Crebri Technologies ERP",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
-   "source": "CISA Advisories",
-   "published": "2026-12-17T12:00:00Z"
-  },
-  {
-   "title": "Tenda Technology Co. HG15",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
-   "source": "CISA Advisories",
-   "published": "2026-12-17T12:00:00Z"
-  },
-  {
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Advisories",
-   "published": "2026-12-17T12:00:00Z"
-  },
-  {
-   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-   "source": "CISA Advisories",
-   "published": "2026-12-17T12:00:00Z"
-  },
-  {
-   "title": "Tycon Systems TPDIN-SC48-20",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-   "source": "CISA Advisories",
-   "published": "2026-12-17T12:00:00Z"
-  },
-  {
-   "title": "OFFIS DCMTK",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-   "source": "CISA Advisories",
-   "published": "2026-12-17T12:00:00Z"
   }
  ]
 }

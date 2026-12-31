@@ -1,7 +1,16 @@
 {
- "count": 1882,
- "catalogVersion": "2026.12.30",
+ "count": 1883,
+ "catalogVersion": "2026.12.31",
  "items": [
+  {
+   "cveID": "CVE-2026-160777",
+   "vendorProject": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "vulnerabilityName": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "dateAdded": "2026-12-31",
+   "dueDate": "2027-01-03",
+   "ransomware": "Unknown"
+  },
   {
    "cveID": "CVE-2026-107105",
    "vendorProject": "Trellix",
@@ -531,15 +540,6 @@
    "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
    "dateAdded": "2026-12-11",
    "dueDate": "2026-12-14",
-   "ransomware": "Unknown"
-  },
-  {
-   "cveID": "CVE-2026-136858",
-   "vendorProject": "JetBrains",
-   "product": "TeamCity",
-   "vulnerabilityName": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-   "dateAdded": "2026-12-10",
-   "dueDate": "2026-12-13",
    "ransomware": "Unknown"
   }
  ],
