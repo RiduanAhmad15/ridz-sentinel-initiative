@@ -848,7 +848,7 @@
      "vendor": "Vmware",
      "product": "Vcenter Server",
      "kev": true,
-     "epss": 0.02206,
+     "epss": 0.04528,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
     },
     {
@@ -7604,7 +7604,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00272,
+     "epss": 0.00386,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161715"
     },
     {
@@ -7643,7 +7643,7 @@
      "vendor": "",
      "product": "",
      "kev": false,
-     "epss": 0.00287,
+     "epss": 0.00297,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161667"
     },
     {
@@ -8039,6 +8039,19 @@
    "name": "WordPress",
    "cves": [
     {
+     "id": "CVE-2026-159979",
+     "published": "2027-01-01T11:17:43Z",
+     "score": 7.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+     "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in miniOrange WordPress Social Login and Register miniorange-login-openid allows Reflected XSS.This issue affects WordPress Social Login and Register: from n/a before 7.9.5.",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159979"
+    },
+    {
      "id": "CVE-2026-157155",
      "published": "2026-12-30T10:18:06Z",
      "score": 9.8,
@@ -8284,19 +8297,6 @@
      "kev": false,
      "epss": 0.00588,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155922"
-    },
-    {
-     "id": "CVE-2026-115737",
-     "published": "2026-12-25T06:18:21Z",
-     "score": 9.1,
-     "severity": "CRITICAL",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "description": "The Bigship REST API WordPress plugin before 1.0.11 does not correctly restrict access to several of its REST API routes, as their shared permission check fails to deny unauthenticated requests, allowing any unauthenticated user to disclose a store administrator's WooCommerce API credentials, change the status of arbit…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00549,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115737"
     }
    ],
    "kev": [

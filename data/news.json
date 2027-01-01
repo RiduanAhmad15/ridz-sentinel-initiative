@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "source": "BleepingComputer",
+   "published": "2027-01-01T13:31:39Z"
+  },
+  {
+   "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+   "link": "https://isc.sans.edu/diary/rss/33666",
+   "source": "SANS ISC",
+   "published": "2027-01-01T13:20:57Z"
+  },
+  {
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T11:30:00Z"
+  },
+  {
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T11:20:28Z"
+  },
+  {
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T10:32:44Z"
+  },
+  {
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T07:02:29Z"
+  },
+  {
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T06:54:38Z"
+  },
+  {
    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
    "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
    "source": "The Hacker News",
@@ -127,18 +169,6 @@
    "published": "2026-12-30T15:26:18Z"
   },
   {
-   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-   "source": "The Hacker News",
-   "published": "2026-12-30T15:18:58Z"
-  },
-  {
-   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-   "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-   "source": "The Hacker News",
-   "published": "2026-12-30T15:07:26Z"
-  },
-  {
    "title": "Apache Software Foundation discloses breach, resets credentials",
    "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
    "source": "BleepingComputer",
@@ -163,12 +193,6 @@
    "published": "2026-12-30T12:00:00Z"
   },
   {
-   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-   "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-   "source": "The Hacker News",
-   "published": "2026-12-30T11:42:48Z"
-  },
-  {
    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
    "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
    "source": "BleepingComputer",
@@ -181,18 +205,6 @@
    "published": "2026-12-30T08:14:11Z"
   },
   {
-   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-   "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-   "source": "The Hacker News",
-   "published": "2026-12-30T07:57:59Z"
-  },
-  {
-   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-   "source": "The Hacker News",
-   "published": "2026-12-30T05:18:45Z"
-  },
-  {
    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
    "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
    "source": "Krebs on Security",
@@ -203,12 +215,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
    "source": "BleepingComputer",
    "published": "2026-12-29T20:36:45Z"
-  },
-  {
-   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-   "source": "BleepingComputer",
-   "published": "2026-12-29T19:17:32Z"
   },
   {
    "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
@@ -277,22 +283,10 @@
    "published": "2026-12-22T06:48:16Z"
   },
   {
-   "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-   "link": "https://isc.sans.edu/diary/rss/33646",
-   "source": "SANS ISC",
-   "published": "2026-12-22T02:00:02Z"
-  },
-  {
    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
    "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
    "source": "Krebs on Security",
    "published": "2026-12-21T23:05:56Z"
-  },
-  {
-   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Advisories",
-   "published": "2026-12-18T12:00:00Z"
   }
  ]
 }
