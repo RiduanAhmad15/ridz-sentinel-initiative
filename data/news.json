@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T05:47:13Z"
+  },
+  {
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T02:03:26Z"
+  },
+  {
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "source": "BleepingComputer",
+   "published": "2026-12-31T20:56:54Z"
+  },
+  {
    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
    "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
    "source": "BleepingComputer",
@@ -175,12 +193,6 @@
    "published": "2026-12-30T05:18:45Z"
   },
   {
-   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-   "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-   "source": "The Hacker News",
-   "published": "2026-12-30T02:38:42Z"
-  },
-  {
    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
    "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
    "source": "Krebs on Security",
@@ -197,18 +209,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
    "source": "BleepingComputer",
    "published": "2026-12-29T19:17:32Z"
-  },
-  {
-   "title": "Wyoming declares state of emergency after flood of cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-   "source": "BleepingComputer",
-   "published": "2026-12-29T16:32:43Z"
-  },
-  {
-   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-   "source": "The Hacker News",
-   "published": "2026-12-29T16:11:48Z"
   },
   {
    "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
