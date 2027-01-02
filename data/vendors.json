@@ -214,6 +214,19 @@
    "name": "Check Point",
    "cves": [
     {
+     "id": "CVE-2026-163990",
+     "published": "2027-01-01T20:18:35Z",
+     "score": 7.7,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "description": "lscgid in LiteSpeed Web Server Enterprise before 6.3.7 and OpenLiteSpeed before 1.9.3 allows a user who can write .htaccess files and execute CGI scripts in a virtual host to write attacker-controlled data to root-owned files, leading to privilege escalation to root. lscgid runs as root and, before switching to the unp…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163990"
+    },
+    {
      "id": "CVE-2026-162119",
      "published": "2026-12-29T21:18:45Z",
      "score": 7.8,
@@ -459,19 +472,6 @@
      "kev": false,
      "epss": 0.00959,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157876"
-    },
-    {
-     "id": "CVE-2026-146282",
-     "published": "2026-12-22T14:19:34Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:N",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nselinux: prevent stale AVC insertions after policy changes\n\nA cache miss can compute a decision under the old policy and pass the\nlatest_notif check in avc_insert(), then be delayed until after a policy\nchange has flushed the AVC and updated latest_no…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00149,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146282"
     }
    ],
    "kev": [
@@ -5105,6 +5105,19 @@
    "name": "Apache",
    "cves": [
     {
+     "id": "CVE-2026-156503",
+     "published": "2027-01-01T20:18:34Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset emails being stored in the translation dictionary when the wp…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156503"
+    },
+    {
      "id": "CVE-2026-135460",
      "published": "2026-12-28T14:19:22Z",
      "score": 9.1,
@@ -5350,19 +5363,6 @@
      "kev": false,
      "epss": 0.00625,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158212"
-    },
-    {
-     "id": "CVE-2026-154292",
-     "published": "2026-12-27T20:19:39Z",
-     "score": 7.5,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "description": "Incorrect configuration of blocking transports (ie configured via ssl://, mqtt+ssl://, etc) in ActiveMQ server transports in Apache ActiveMQ 6.4.0 and 5.19.12 on all platforms allows connections without client certificate to establish connection.\n\nNon-blocking transports (aka \"nio\" are not impacted)\n\n\n\n\nThis issue affe…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00428,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154292"
     }
    ],
    "kev": [
@@ -7072,15 +7072,6 @@
      "dateAdded": "2024-01-17",
      "dueDate": "2024-02-07",
      "ransomware": "Unknown"
-    },
-    {
-     "cveID": "CVE-2023-7024",
-     "vendorProject": "Google",
-     "product": "Chromium WebRTC",
-     "vulnerabilityName": "Google Chromium WebRTC Heap Buffer Overflow Vulnerability",
-     "dateAdded": "2024-01-02",
-     "dueDate": "2024-01-23",
-     "ransomware": "Unknown"
     }
    ]
   },
@@ -7582,6 +7573,19 @@
    "name": "Linux Kernel",
    "cves": [
     {
+     "id": "CVE-2026-43923",
+     "published": "2027-01-02T00:19:15Z",
+     "score": 7.0,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The Hare standard library runtime before 0.26.0.1 on Linux does not ensure that file descriptors 0, 1, and 2 were open when starting a program in a privileged context (SUID, SGID, or AT_SECURE). A local attacker able to execute an affected SUID/SGID Hare binary could close one or more of these descriptors before exec, …",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-43923"
+    },
+    {
      "id": "CVE-2026-161722",
      "published": "2026-12-29T16:20:17Z",
      "score": 7.8,
@@ -7827,19 +7831,6 @@
      "kev": false,
      "epss": 0.00268,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157834"
-    },
-    {
-     "id": "CVE-2026-157818",
-     "published": "2026-12-29T12:19:20Z",
-     "score": 7.8,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nvirtiofs: fix DAX range leak on unmount\n\ngeneric_shutdown_super() clears SB_ACTIVE before calling evict_inodes(),\nso at unmount time fuse_evict_inode() skipped fuse_vdax_inode_cleanup()\nfor every remaining inode.  The DAX ranges owned by those inodes …",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00284,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157818"
     }
    ],
    "kev": [
@@ -8038,6 +8029,19 @@
    "key": "wordpress",
    "name": "WordPress",
    "cves": [
+    {
+     "id": "CVE-2026-156503",
+     "published": "2027-01-01T20:18:34Z",
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "description": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset emails being stored in the translation dictionary when the wp…",
+     "vendor": "",
+     "product": "",
+     "kev": false,
+     "epss": null,
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156503"
+    },
     {
      "id": "CVE-2026-159979",
      "published": "2027-01-01T11:17:43Z",
@@ -8284,19 +8288,6 @@
      "kev": false,
      "epss": 0.00623,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100743"
-    },
-    {
-     "id": "CVE-2026-155922",
-     "published": "2026-12-25T06:18:22Z",
-     "score": 7.2,
-     "severity": "HIGH",
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "description": "The WP Database Backup  WordPress plugin before 7.18 does not restrict its database backup, download, restore and deletion features to network Super Admins on multisite, allowing sub-site Administrators to download a dump of the entire network database, including every user's password hash, and to drop every table in i…",
-     "vendor": "",
-     "product": "",
-     "kev": false,
-     "epss": 0.00588,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155922"
     }
    ],
    "kev": [
